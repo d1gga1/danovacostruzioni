@@ -24,7 +24,18 @@
     'belluno':['Belluno',46.1425,12.2167,1],'feltre':['Feltre',46.0180,11.9100],'rovigo':['Rovigo',45.0700,11.7900,1],
     'bassano-del-grappa':['Bassano del Grappa',45.7660,11.7340],'schio':['Schio',45.7120,11.3560],'cittadella':['Cittadella',45.6480,11.7840],
     'chioggia':['Chioggia',45.2190,12.2790],'jesolo':['Jesolo',45.5340,12.6440],'vittorio-veneto':['Vittorio Veneto',45.9870,12.2970],
-    'codroipo':['Codroipo',45.9620,12.9770],'cividale-del-friuli':['Cividale del Friuli',46.0930,13.4320]
+    'codroipo':['Codroipo',45.9620,12.9770],'cividale-del-friuli':['Cividale del Friuli',46.0930,13.4320],
+    /* 29/11/2026: pagine nate dopo la mappa (Lombardia + nuovi comuni) */
+    'milano':['Milano',45.4668,9.1903,1],'bergamo':['Bergamo',45.6944,9.6684,1],'brescia':['Brescia',45.5399,10.2191,1],'como':['Como',45.8100,9.0852,1],
+    'cremona':['Cremona',45.1334,10.0242,1],'lecco':['Lecco',45.8558,9.3934,1],'lodi':['Lodi',45.3144,9.5037,1],'mantova':['Mantova',45.1573,10.7928,1],
+    'monza':['Monza',45.5844,9.2736,1],'pavia':['Pavia',45.1851,9.1602,1],'sondrio':['Sondrio',46.1710,9.8715,1],'varese':['Varese',45.8170,8.8229,1],
+    'busto-arsizio':['Busto Arsizio',45.6151,8.8549],'cantu':['Cantù',45.7394,9.1266],'crema':['Crema',45.3633,9.6874],'desenzano-del-garda':['Desenzano del Garda',45.4686,10.5416],
+    'gallarate':['Gallarate',45.6602,8.7933],'legnano':['Legnano',45.5941,8.9185],'rho':['Rho',45.5289,9.0402],'saronno':['Saronno',45.6237,9.0364],
+    'sesto-san-giovanni':['Sesto San Giovanni',45.5335,9.2365],'treviglio':['Treviglio',45.5218,9.5926],'vigevano':['Vigevano',45.3176,8.8599],'abano-terme':['Abano Terme',45.3594,11.7887],
+    'adria':['Adria',45.0547,12.0564],'arzignano':['Arzignano',45.5210,11.3323],'latisana':['Latisana',45.7760,12.9953],'legnago':['Legnago',45.1914,11.3075],
+    'maniago':['Maniago',46.1710,12.7082],'mirano':['Mirano',45.4929,12.1092],'mogliano-veneto':['Mogliano Veneto',45.5616,12.2365],'piove-di-sacco':['Piove di Sacco',45.2961,12.0352],
+    'san-bonifacio':['San Bonifacio',45.3959,11.2699],'san-vito-al-tagliamento':['San Vito al Tagliamento',45.9150,12.8547],'spilimbergo':['Spilimbergo',46.1121,12.9057],'thiene':['Thiene',45.7073,11.4783],
+    'tolmezzo':['Tolmezzo',46.4058,13.0149],'valdagno':['Valdagno',45.6454,11.2995],'villafranca-di-verona':['Villafranca di Verona',45.3508,10.8467]
   };
   var EXTRA={'bibione':'Bibione','caorle':'Caorle','cavallino-treporti':'Cavallino-Treporti','sottomarina':'Chioggia',
     'lignano':'Lignano Sabbiadoro','grado':'Grado','cortina':'Cortina d’Ampezzo'};
@@ -199,33 +210,33 @@
   ];
   var TF={
     it:{ey:'La tua zona',h:'Dove si trova il tuo immobile?',ld:'Scrivi il comune o tocca la mappa: ti mostriamo la distanza dalla sede, la pagina della tua zona e prenoti il sopralluogo gratuito.',
-        ph:'Es. Conegliano, Mestre, Udine…',geo:'Usa la mia posizione',ge:'Posizione non disponibile: scrivi il comune.',out:'Sei fuori dalla nostra zona: lavoriamo solo in Veneto e Friuli Venezia Giulia.',
-        nf:'Non troviamo “%s” nell’elenco, ma lavoriamo in tutto il Veneto e il Friuli Venezia Giulia: scrivici lo stesso.',pick:'Oppure scegli una città:',
+        ph:'Es. Conegliano, Mestre, Udine…',geo:'Usa la mia posizione',ge:'Posizione non disponibile: scrivi il comune.',out:'Sei fuori dalla nostra zona: lavoriamo in Veneto, Friuli Venezia Giulia e Lombardia.',
+        nf:'Non troviamo “%s” nell’elenco, ma lavoriamo in tutto il Veneto, il Friuli Venezia Giulia e la Lombardia: scrivici lo stesso.',pick:'Oppure scegli una città:',
         t1:'Siamo a due passi',t2:'Zona servita regolarmente',t3:'Zona servita',wk:'Sopralluogo di norma entro una settimana',fr:'Sopralluogo e preventivo gratuiti',
         bf:'Sopralluogo gratuito a %s',bp:'Impresa edile a %s',near:'La pagina più vicina: %s',sea:'Mare Adriatico',rs:'Tutta la mappa'},
     en:{ey:'Your area',h:'Where is your property?',ld:'Type your town or tap the map: see the distance from our base, the page for your area, and book a free survey.',
-        ph:'e.g. Conegliano, Mestre, Udine…',geo:'Use my location',ge:'Location unavailable: please type your town.',out:'You are outside our area: we only work in Veneto and Friuli Venezia Giulia.',
-        nf:'“%s” is not on our list, but we work across Veneto and Friuli Venezia Giulia: get in touch anyway.',pick:'Or pick a city:',
+        ph:'e.g. Conegliano, Mestre, Udine…',geo:'Use my location',ge:'Location unavailable: please type your town.',out:'You are outside our area: we work in Veneto, Friuli Venezia Giulia and Lombardy.',
+        nf:'“%s” is not on our list, but we work across Veneto, Friuli Venezia Giulia and Lombardy: get in touch anyway.',pick:'Or pick a city:',
         t1:'Right around the corner',t2:'An area we cover regularly',t3:'An area we cover',wk:'Survey usually within a week',fr:'Free survey and quote',
         bf:'Free survey in %s',bp:'Builders in %s',near:'Nearest page: %s',sea:'Adriatic Sea',rs:'Whole map'},
     de:{ey:'Ihre Gegend',h:'Wo liegt Ihre Immobilie?',ld:'Ort eingeben oder auf die Karte tippen: Entfernung zu unserem Sitz, die Seite Ihrer Gegend und kostenlose Besichtigung buchen.',
-        ph:'z. B. Conegliano, Mestre, Udine…',geo:'Meinen Standort verwenden',ge:'Standort nicht verfügbar: bitte Ort eingeben.',out:'Außerhalb unseres Gebiets: wir arbeiten nur in Venetien und Friaul-Julisch Venetien.',
-        nf:'„%s“ steht nicht auf unserer Liste, aber wir arbeiten in ganz Venetien und Friaul: schreiben Sie uns trotzdem.',pick:'Oder eine Stadt wählen:',
+        ph:'z. B. Conegliano, Mestre, Udine…',geo:'Meinen Standort verwenden',ge:'Standort nicht verfügbar: bitte Ort eingeben.',out:'Außerhalb unseres Gebiets: wir arbeiten in Venetien, Friaul-Julisch Venetien und der Lombardei.',
+        nf:'„%s“ steht nicht auf unserer Liste, aber wir arbeiten in ganz Venetien, Friaul und der Lombardei: schreiben Sie uns trotzdem.',pick:'Oder eine Stadt wählen:',
         t1:'Direkt bei uns um die Ecke',t2:'Regelmäßig betreutes Gebiet',t3:'Betreutes Gebiet',wk:'Besichtigung meist innerhalb einer Woche',fr:'Kostenlose Besichtigung und Angebot',
         bf:'Kostenlose Besichtigung in %s',bp:'Bauunternehmen in %s',near:'Nächste Seite: %s',sea:'Adria',rs:'Ganze Karte'},
     ro:{ey:'Zona dvs.',h:'Unde se află imobilul dvs.?',ld:'Scrieți localitatea sau atingeți harta: vedeți distanța față de sediu, pagina zonei și programați inspecția gratuită.',
-        ph:'ex. Conegliano, Mestre, Udine…',geo:'Folosiți locația mea',ge:'Locație indisponibilă: scrieți localitatea.',out:'Sunteți în afara zonei noastre: lucrăm doar în Veneto și Friuli Venezia Giulia.',
-        nf:'„%s” nu e pe listă, dar lucrăm în tot Veneto și Friuli Venezia Giulia: scrieți-ne oricum.',pick:'Sau alegeți un oraș:',
+        ph:'ex. Conegliano, Mestre, Udine…',geo:'Folosiți locația mea',ge:'Locație indisponibilă: scrieți localitatea.',out:'Sunteți în afara zonei noastre: lucrăm în Veneto, Friuli Venezia Giulia și Lombardia.',
+        nf:'„%s” nu e pe listă, dar lucrăm în tot Veneto, Friuli Venezia Giulia și Lombardia: scrieți-ne oricum.',pick:'Sau alegeți un oraș:',
         t1:'Chiar lângă noi',t2:'Zonă deservită regulat',t3:'Zonă deservită',wk:'Inspecție de obicei în decurs de o săptămână',fr:'Inspecție și ofertă gratuite',
         bf:'Inspecție gratuită în %s',bp:'Firmă de construcții în %s',near:'Cea mai apropiată pagină: %s',sea:'Marea Adriatică',rs:'Toată harta'},
     sq:{ey:'Zona juaj',h:'Ku ndodhet prona juaj?',ld:'Shkruani komunën ose prekni hartën: shihni distancën nga selia, faqen e zonës suaj dhe rezervoni inspektimin falas.',
-        ph:'p.sh. Conegliano, Mestre, Udine…',geo:'Përdor vendndodhjen time',ge:'Vendndodhja s’është e disponueshme: shkruani komunën.',out:'Jeni jashtë zonës sonë: punojmë vetëm në Veneto dhe Friuli Venezia Giulia.',
-        nf:'“%s” nuk është në listë, por punojmë në gjithë Veneton dhe Friulin: na shkruani gjithsesi.',pick:'Ose zgjidhni një qytet:',
+        ph:'p.sh. Conegliano, Mestre, Udine…',geo:'Përdor vendndodhjen time',ge:'Vendndodhja s’është e disponueshme: shkruani komunën.',out:'Jeni jashtë zonës sonë: punojmë në Veneto, Friuli Venezia Giulia dhe Lombardi.',
+        nf:'“%s” nuk është në listë, por punojmë në gjithë Veneton, Friulin dhe Lombardinë: na shkruani gjithsesi.',pick:'Ose zgjidhni një qytet:',
         t1:'Fare pranë nesh',t2:'Zonë që e mbulojmë rregullisht',t3:'Zonë e mbuluar',wk:'Inspektimi zakonisht brenda një jave',fr:'Inspektim dhe ofertë falas',
         bf:'Inspektim falas në %s',bp:'Kompani ndërtimi në %s',near:'Faqja më e afërt: %s',sea:'Deti Adriatik',rs:'Gjithë harta'},
     hi:{ey:'आपका इलाका',h:'आपकी प्रॉपर्टी कहाँ है?',ld:'शहर लिखें या मैप पर टैप करें: मुख्यालय से दूरी, आपके इलाके का पेज देखें और मुफ़्त साइट सर्वे बुक करें।',
-        ph:'जैसे Conegliano, Mestre, Udine…',geo:'मेरी लोकेशन इस्तेमाल करें',ge:'लोकेशन उपलब्ध नहीं: शहर का नाम लिखें।',out:'आप हमारे क्षेत्र से बाहर हैं: हम केवल Veneto और Friuli Venezia Giulia में काम करते हैं।',
-        nf:'“%s” सूची में नहीं है, लेकिन हम पूरे Veneto और Friuli में काम करते हैं: फिर भी हमें लिखें।',pick:'या कोई शहर चुनें:',
+        ph:'जैसे Conegliano, Mestre, Udine…',geo:'मेरी लोकेशन इस्तेमाल करें',ge:'लोकेशन उपलब्ध नहीं: शहर का नाम लिखें।',out:'आप हमारे क्षेत्र से बाहर हैं: हम Veneto, Friuli Venezia Giulia और Lombardia में काम करते हैं।',
+        nf:'“%s” सूची में नहीं है, लेकिन हम पूरे Veneto, Friuli और Lombardia में काम करते हैं: फिर भी हमें लिखें।',pick:'या कोई शहर चुनें:',
         t1:'हमारे बिल्कुल पास',t2:'नियमित सेवा क्षेत्र',t3:'सेवा क्षेत्र',wk:'साइट सर्वे आमतौर पर एक हफ़्ते के अंदर',fr:'मुफ़्त साइट सर्वे और कोटेशन',
         bf:'%s में मुफ़्त सर्वे',bp:'%s में कंस्ट्रक्शन कंपनी',near:'सबसे नज़दीकी पेज: %s',sea:'एड्रियाटिक सागर',rs:'पूरा मैप'}
   };
@@ -237,15 +248,16 @@
 
   var zone=document.getElementById('dove-lavoriamo');
   var links={};
-  if(zone){ var first=zone.querySelector('.pg-altri');
-    if(first) first.querySelectorAll('a[href]').forEach(function(a){
-      var h=a.getAttribute('href'); for(var s in CITY){ if(h.slice(-(s.length+2))==='-'+s+'/'){ links[s]={href:h,label:a.textContent.trim()}; break; } }
+  if(zone){ /* tutti i blocchi di link (Veneto/FVG + Lombardia + servizi): vince il primo link per città */
+    zone.querySelectorAll('.pg-altri a[href]').forEach(function(a){
+      var h=a.getAttribute('href'), best=''; for(var s in CITY){ if(s.length>best.length && h.slice(-(s.length+2))==='-'+s+'/') best=s; } if(best && !links[best]) links[best]={href:h,label:a.textContent.trim()};
     }); }
   if(zone && Object.keys(links).length>5 && !document.querySelector('.dtf')){
     /* elenco di tutti i luoghi */
     var P=[];
     Object.keys(links).forEach(function(s){ var c=CITY[s]; P.push({id:s,n:links[s].label,it:c[0],lat:c[1],lon:c[2],big:!!c[3],page:links[s]}); });
-    TOWNS.forEach(function(t,i){ P.push({id:'t'+i,n:t[0],it:t[0],lat:t[1],lon:t[2],big:false,page:null}); });
+    var PN={}; P.forEach(function(p){ PN[norm(p.it)]=1; });
+    TOWNS.forEach(function(t,i){ if(PN[norm(t[0])]) return; P.push({id:'t'+i,n:t[0],it:t[0],lat:t[1],lon:t[2],big:false,page:null}); });
     var pagesOnly=P.filter(function(p){ return p.page; });
     P.forEach(function(p){
       p.km=km(HQ,p);
@@ -253,11 +265,11 @@
       p.key=norm(p.n)+' '+norm(p.it);
     });
     var BYID={}; P.forEach(function(p){ BYID[p.id]=p; });
-    /* tutti i comuni di Veneto e FVG (778, dati ISTAT), caricati solo quando serve */
+    /* tutti i comuni di Veneto, FVG e Lombardia (dati ISTAT), caricati solo quando serve */
     var ALL=null, waits=[];
     function loadAll(cb){
       if(ALL){ if(cb) cb(); return; } if(cb) waits.push(cb); if(waits.length>1 && !cb) return; if(loadAll.busy) return; loadAll.busy=1;
-      fetch('/assets/data/comuni-ve-fvg.json?v=2026110302').then(function(r){ return r.json(); }).then(function(list){
+      fetch('/assets/data/comuni-ve-fvg.json?v=2026112901').then(function(r){ return r.json(); }).then(function(list){
         var idx={}; P.forEach(function(p){ idx[norm(p.it)]=p; });
         list.forEach(function(c,i){
           var k=norm(c[0]), ex=idx[k];
@@ -271,8 +283,8 @@
     }
 
     /* proiezione */
-    var K=600, C=Math.cos(45.8*Math.PI/180), LON0=10.55, LAT0=46.64;
-    var W=Math.ceil((13.95-LON0)*C*K), H=Math.ceil((LAT0-44.86)*K);
+    var K=600, C=Math.cos(45.8*Math.PI/180), LON0=8.45, LAT0=46.64;
+    var W=Math.ceil((13.95-LON0)*C*K), H=Math.ceil((LAT0-44.62)*K);
     var X=function(lon){ return (lon-LON0)*C*K; }, Y=function(lat){ return (LAT0-lat)*K; };
     var hx=X(HQ.lon), hy=Y(HQ.lat), u=K/111.2;
 
@@ -313,8 +325,8 @@
        'background:radial-gradient(90% 70% at 62% 30%,rgba(131,176,109,.13),transparent 65%),radial-gradient(60% 50% at 75% 85%,rgba(80,130,150,.10),transparent 70%),#080a07}'+
      '.dtf-m svg{display:block;width:100%;height:auto;touch-action:manipulation}'+
      '.dtf-m .grid{fill:url(#dtf-dots)}.dtf-m .rg{fill:none;stroke:rgba(169,193,159,.20);stroke-dasharray:3 8}.dtf-m .rgl{fill:rgba(169,193,159,.55);font:500 16px Inter,sans-serif}'+
-     '.dtf-m .reg{fill:rgba(236,235,228,.08);font:700 28px Sora,Inter,sans-serif;letter-spacing:.24em;pointer-events:none}'+
-     '.dtf-m .sea{fill:rgba(140,180,200,.22);font:italic 500 22px Inter,sans-serif;letter-spacing:.2em;pointer-events:none}'+
+     '.dtf-m .reg{fill:rgba(236,235,228,.08);font:700 40px Sora,Inter,sans-serif;letter-spacing:.24em;pointer-events:none}'+
+     '.dtf-m .sea{fill:rgba(140,180,200,.22);font:italic 500 30px Inter,sans-serif;letter-spacing:.2em;pointer-events:none}'+
      '.dtf-m .pl{cursor:pointer;outline:none}.dtf-m .pt{fill:#a9c19f;transition:fill .2s}.dtf-m .pl.sm .pt{fill:rgba(169,193,159,.55)}'+
      '.dtf-m .halo{fill:rgba(169,193,159,.20);transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .3s var(--ease,ease)}'+
      '.dtf-m .pl:hover .halo,.dtf-m .pl:focus-visible .halo,.dtf-m .pl.on .halo{transform:scale(1)}.dtf-m .pl:hover .pt,.dtf-m .pl.on .pt{fill:#fff}'+
@@ -358,7 +370,8 @@
     var g='<defs><pattern id="dtf-dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="rgba(236,235,228,.07)"/></pattern>'+
       '<linearGradient id="dtf-grad" x1="0" x2="1"><stop offset="0" stop-color="#83b06d"/><stop offset="1" stop-color="#eaf4e2"/></linearGradient></defs>'+
       '<rect class="grid" x="0" y="0" width="'+W+'" height="'+H+'"/>'+
-      '<text class="reg" x="'+X(11.05).toFixed(0)+'" y="'+Y(45.08).toFixed(0)+'">VENETO</text>'+
+      '<text class="reg" x="'+X(11.05).toFixed(0)+'" y="'+Y(45.0).toFixed(0)+'">VENETO</text>'+
+      '<text class="reg" x="'+X(8.6).toFixed(0)+'" y="'+Y(44.78).toFixed(0)+'">LOMBARDIA</text>'+
       '<text class="reg" text-anchor="end" x="'+(X(13.92)).toFixed(0)+'" y="'+Y(46.55).toFixed(0)+'">FRIULI VENEZIA GIULIA</text>'+
       '<text class="sea" x="'+X(12.62).toFixed(0)+'" y="'+Y(45.24).toFixed(0)+'">'+esc(F.sea)+'</text>';
     [25,50,100].forEach(function(r){ var R=r*u, o=R*0.7071;
@@ -495,7 +508,7 @@
         var me={lat:pos.coords.latitude,lon:pos.coords.longitude};
         loadAll(function(){ geo.classList.remove('busy'); var best=null, bd=1e9;
           P.forEach(function(p){ var d=km(me,p); if(d<bd){ bd=d; best=p; } });
-          if(bd>25 && (me.lat<44.8||me.lat>46.7||me.lon<10.6||me.lon>13.95)) { cardIntro(F.out); return; }
+          if(bd>25 && (me.lat<44.6||me.lat>46.7||me.lon<8.45||me.lon>13.95)) { cardIntro(F.out); return; }
           inp.value=best.n; select(best,true); });
       },function(){ geo.classList.remove('busy'); cardIntro(F.ge); },{enableHighAccuracy:false,timeout:9000,maximumAge:600000});
     });
