@@ -1025,12 +1025,12 @@ URL: https://danovacostruzioni.it/impianti-elettrici-e-idraulici/
 Rifacimento dell’impianto elettrico e idraulico di case, uffici e negozi in Veneto, Friuli e Lombardia: progetto, posa e dichiarazione di conformità. Sopralluogo gratuito.
 Titolo: Impianto elettrico e idraulico nuovo: sicuro, a norma, certificato.
 Rifacciamo l’impianto elettrico e idraulico di case, appartamenti, uffici e negozi: progetto dei punti, posa con tracce o in cartongesso, collaudo e dichiarazione di conformità. Da soli o dentro una ristrutturazione, con un unico referente. Seguiamo anche gli impianti termici di ogni genere: caldaie, pompe di calore, radiatori, pavimento radiante e climatizzazione.
-Ci occupiamo del rifacimento completo o parziale degli impianti elettrici e idraulici, spesso insieme alla ristrutturazione di bagno, cucina o di tutta la casa. Ogni impianto è realizzato da impiantisti abilitati e consegnato con la dichiarazione di conformità prevista dal DM 37/2008. Non facciamo pronto intervento 24 ore: lavoriamo su interventi programmati, con sopralluogo e preventivo.
+Ci occupiamo del rifacimento completo o parziale degli impianti elettrici e idraulici, spesso insieme alla ristrutturazione di bagno, cucina o di tutta la casa. Ogni impianto è realizzato da impiantisti abilitati e consegnato con la dichiarazione di conformità prevista dal DM 37/2008. Per guasti, urgenze e piccoli lavori ci sono le pagine elettricista e idraulico: telefono e WhatsApp attivi 24 ore su 24.
 - Elettrico: Quadro, salvavita, messa a terra, punti luce, prese e dati
 - Idraulico: Carico, scarico, bagni e cucina
 - Riscaldamento: A pavimento, radiatori, pompe di calore
 - Certificazione: Dichiarazione di conformità DM 37/2008
-- Pronto intervento: No: solo lavori programmati
+- Guasti e urgenze: Sì: telefono e WhatsApp 24 ore su 24
 - Preventivo: Gratuito, a prezzo bloccato
 Lavorazioni:
 - Impianto elettrico completo: Nuove linee, punti luce, prese, interruttori e predisposizioni, dimensionati su come usate la casa.
@@ -1047,7 +1047,7 @@ Come lavoriamo:
 5. Documenti: Dichiarazione di conformità e schemi dell’impianto consegnati a fine lavori.
 Domande frequenti:
 D: Fate pronto intervento per guasti?
-R: No. Ci occupiamo di impianti nuovi e rifacimenti programmati, con sopralluogo e preventivo. Per un guasto urgente serve un servizio di pronto intervento.
+R: Sì. Oltre ai rifacimenti programmati interveniamo per guasti, perdite e piccoli lavori: telefono e WhatsApp sono attivi 24 ore su 24 e vi diciamo subito quando possiamo arrivare e quanto costa. Vedete le pagine elettricista e idraulico.
 D: Bisogna rifare tutto l’impianto elettrico?
 R: Non sempre: a volte basta un quadro nuovo, la messa a terra e qualche linea. Al sopralluogo verifichiamo cosa si può tenere e cosa va rifatto.
 D: Si può rifare l’impianto senza rompere tutte le pareti?
@@ -1129,7 +1129,7 @@ R: Sì. Potete affidarci la singola lavorazione oppure l’intera ristrutturazio
 D: Quanto costa un’impresa edile?
 R: Pubblichiamo solo prezzi indicativi «a partire da», nella pagina Prezzi, perché ogni lavoro è diverso. Dopo il sopralluogo gratuito ricevete un preventivo voce per voce, a prezzo bloccato; nelle guide trovate le voci che compongono il prezzo di ogni lavorazione.
 D: Fate pronto intervento idraulico o elettrico?
-R: No: rifacciamo impianti completi, a norma e con dichiarazione di conformità, dentro una ristrutturazione o come lavoro a sé.
+R: Sì: per guasti, perdite e piccoli lavori telefono e WhatsApp sono attivi 24 ore su 24; rifacciamo anche impianti completi, a norma e con dichiarazione di conformità, dentro una ristrutturazione o come lavoro a sé.
 D: Vi occupate delle pratiche e dei bonus?
 R: Sì, con i nostri tecnici prepariamo CILA, SCIA, sanatorie, calcoli strutturali, la documentazione per le detrazioni e, se serve, l’aggiornamento catastale.
 D: In che zone lavorate?
@@ -8700,3 +8700,725 @@ D: Si può mettere il fotovoltaico sulla nuova copertura?
 R: Sì: progettiamo la copertura per portarlo e coordiniamo l’impianto, con la linea vita per la manutenzione.
 D: In quali zone lavorate?
 R: In tutto il Veneto, il Friuli Venezia Giulia e la Lombardia, dalla sede di Mansuè (TV).
+
+## Elettricista in Veneto, Friuli e Lombardia | Guasti e impianti
+URL: https://danovacostruzioni.it/elettricista/
+Elettricista per guasti, piccoli lavori e impianti nuovi in Veneto, Friuli e Lombardia: prese, quadri, salvavita, illuminazione, certificazioni DM 37/2008.
+Titolo: Elettricista: dal salvavita che scatta all’impianto nuovo.
+Elettricisti abilitati per guasti, piccoli lavori e impianti completi in case, condomini, negozi e uffici. Chiamateci o scriveteci su WhatsApp a qualsiasi ora: vi diciamo subito se è un’urgenza e quando possiamo intervenire.
+Danova Costruzioni ha elettricisti abilitati in Veneto, Friuli Venezia Giulia e Lombardia per guasti e urgenze, piccoli lavori (prese, punti luce, quadri, salvavita, citofoni) e impianti elettrici nuovi o rifatti, con dichiarazione di conformità secondo il DM 37/2008. Telefono e WhatsApp attivi 24 ore su 24.
+- Urgenze: Telefono e WhatsApp 24 ore su 24
+- Piccoli lavori: Prese, punti luce, quadri, citofoni
+- Impianti: Nuovi, rifatti o adeguati
+- Certificazioni: Dichiarazione di conformità DM 37/2008
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Il salvavita che scatta, una presa bruciata, mezza casa al buio: sono le chiamate più frequenti. Prima di uscire vi chiediamo qualche informazione e, se serve, cosa fare subito in sicurezza; poi l’elettricista trova il guasto e vi dice il costo prima di ripararlo.
+Facciamo anche i piccoli lavori che spesso nessuno vuole fare: una presa in più, un punto luce, il quadro da sostituire, il citofono o il videocitofono, la linea per il piano a induzione o la colonnina di ricarica.
+Se l’impianto è vecchio, senza messa a terra o con il salvavita che scatta di continuo, conviene rifarlo: vedete rifacimento impianti elettrici e idraulici. Per luci smart e allarmi c’è la pagina domotica e allarmi.
+I lavori che seguiamo:
+- Guasti e salvavita: Ricerca del guasto, dispersioni verso terra, cortocircuiti, interruttori differenziali che scattano.
+- Prese e punti luce: Nuove prese, punti luce, interruttori, linee dedicate per elettrodomestici.
+- Quadro elettrico: Sostituzione o adeguamento del quadro, con differenziali e magnetotermici corretti.
+- Citofoni e videocitofoni: Installazione e sostituzione, anche nei condomini.
+- Piano a induzione e ricarica auto: Linee e potenza adeguate, wallbox in garage o nel posto auto.
+- Certificazioni: Dichiarazione di conformità per i lavori nuovi; verifiche sugli impianti esistenti.
+Dalla chiamata al lavoro finito:
+- Chiamata o WhatsApp: Ci descrivete il problema, meglio con una foto del quadro o della presa.
+- Valutazione: Vi diciamo se è un’urgenza, cosa fare intanto in sicurezza e quando arriviamo.
+- Diagnosi e costo: L’elettricista trova il guasto e vi dice il costo prima di intervenire.
+- Lavoro e documenti: Riparazione o lavoro nuovo, con dichiarazione di conformità quando prevista.
+D: Intervenite anche per urgenze?
+R: Sì. Telefono e WhatsApp sono attivi 24 ore su 24: valutiamo l’urgenza e vi diciamo quando possiamo arrivare, in base alla zona e alle squadre disponibili. Il costo ve lo diciamo prima di iniziare.
+D: Fate anche lavori piccoli, come una presa in più?
+R: Sì: prese, punti luce, interruttori, quadri, citofoni. Se avete più lavoretti conviene raggrupparli in un’unica uscita.
+D: Rilasciate la dichiarazione di conformità?
+R: Sì, per gli impianti nuovi e per le modifiche che la richiedono, come previsto dal DM 37/2008. Serve anche per l’agibilità, le vendite e molte assicurazioni.
+D: Il salvavita scatta sempre: cosa può essere?
+R: Spesso un elettrodomestico con una dispersione, umidità in una scatola o in una presa esterna, oppure un impianto vecchio. Staccate gli apparecchi uno alla volta; se continua, chiamateci.
+D: Lavorate anche per condomini e negozi?
+R: Sì: parti comuni, citofoni, illuminazione delle scale, negozi e uffici, anche dentro una ristrutturazione.
+
+## Idraulico in Veneto, Friuli e Lombardia | Perdite e guasti
+URL: https://danovacostruzioni.it/idraulico/
+Idraulico per perdite, scarichi intasati, rubinetti, sanitari e impianti nuovi in Veneto, Friuli e Lombardia. Telefono e WhatsApp 24 ore su 24.
+Titolo: Idraulico: perdite, scarichi e impianti fatti bene.
+Idraulici per perdite, scarichi intasati, rubinetti e sanitari da cambiare e impianti nuovi, in case, condomini e attività. Chiamateci o scriveteci a qualsiasi ora: valutiamo l’urgenza e vi diciamo il costo prima di iniziare.
+Danova Costruzioni ha idraulici in Veneto, Friuli Venezia Giulia e Lombardia per perdite, scarichi intasati, sostituzione di rubinetti, sanitari, scaldabagni e boiler, e per impianti idraulici nuovi o rifatti con dichiarazione di conformità. Telefono e WhatsApp 24 ore su 24.
+- Urgenze: Telefono e WhatsApp 24 ore su 24
+- Piccoli lavori: Rubinetti, sanitari, scarichi, boiler
+- Impianti: Carico, scarico, bagno e cucina
+- Perdite nascoste: Ricerca strumentale senza rompere
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Con una perdita d’acqua la prima cosa è chiudere il rubinetto generale; poi ci chiamate. Se la perdita non si vede (macchie, bolletta alta, contatore che gira) serve la ricerca perdite strumentale, che trova il punto senza rompere mezzo bagno.
+Per i piccoli lavori (rubinetto, wc, sciacquone, sifone, scaldabagno, lavatrice da collegare) l’idraulico vi dice il costo prima di iniziare. Se il bagno è da rifare, conviene rifare anche l’impianto: vedete ristrutturazione bagno.
+Per caldaie, radiatori e riscaldamento a pavimento c’è la pagina sostituzione caldaia e riscaldamento; per fosse biologiche e allacciamenti la pagina fognature e fosse biologiche.
+I lavori che seguiamo:
+- Perdite d’acqua: Riparazione di tubi, raccordi e valvole; ricerca strumentale per le perdite nascoste.
+- Scarichi intasati: Lavandini, wc, docce e colonne di scarico, anche nei condomini.
+- Rubinetti e sanitari: Sostituzione di rubinetterie, wc, bidet, lavabi, cassette e piatti doccia.
+- Boiler e scaldabagni: Sostituzione di scaldabagni elettrici e a gas e boiler a pompa di calore.
+- Elettrodomestici: Allacciamento di lavatrice, lavastoviglie, addolcitori e filtri.
+- Impianti nuovi: Carico e scarico di bagni e cucine, con dichiarazione di conformità.
+Dalla chiamata al lavoro finito:
+- Chiamata o WhatsApp: Ci dite cosa succede, con una foto se possibile.
+- Messa in sicurezza: Vi diciamo cosa chiudere e quando arriviamo.
+- Diagnosi e costo: L’idraulico individua il problema e vi dice il costo prima di intervenire.
+- Riparazione: Lavoro fatto, prova di tenuta e, per gli impianti nuovi, dichiarazione di conformità.
+D: Intervenite per una perdita urgente?
+R: Sì. Telefono e WhatsApp sono attivi 24 ore su 24: valutiamo l’urgenza e vi diciamo quando possiamo arrivare. Nel frattempo chiudete il rubinetto generale dell’acqua.
+D: Quanto costa chiamare l’idraulico?
+R: Dipende dal lavoro e dal materiale. Vi diciamo il costo prima di iniziare; per i lavori più grandi facciamo un preventivo scritto a prezzo bloccato.
+D: L’assicurazione paga la perdita?
+R: Molte polizze casa coprono la ricerca del guasto e i danni da acqua. Vi lasciamo la documentazione dell’intervento per la pratica.
+D: Cambiate solo il wc o il lavabo?
+R: Sì, anche un solo sanitario o un rubinetto. Se volete rinnovare il bagno senza rifarlo tutto, valutiamo insieme cosa conviene.
+D: Lavorate nei condomini?
+R: Sì: colonne di scarico, perdite nelle parti comuni e lavori su richiesta dell’amministratore.
+
+## Sostituzione caldaia e riscaldamento a pavimento | Veneto e FVG
+URL: https://danovacostruzioni.it/sostituzione-caldaia-e-riscaldamento-a-pavimento/
+Sostituzione caldaia a condensazione, riscaldamento a pavimento, radiatori e termostati in Veneto, Friuli e Lombardia, con pratiche e detrazioni 2026.
+Titolo: Sostituzione caldaia e riscaldamento: casa calda, bollette più basse.
+Sostituiamo caldaie vecchie con modelli a condensazione o con sistemi ibridi, posiamo riscaldamento a pavimento e radiatori nuovi e mettiamo termostati e valvole che fanno risparmiare. Con libretto d’impianto, pratiche e documenti per le detrazioni.
+Danova Costruzioni sostituisce caldaie (a condensazione, ibride con pompa di calore), installa riscaldamento a pavimento, radiatori e termoregolazione in Veneto, Friuli Venezia Giulia e Lombardia, con libretto d’impianto, registrazione al catasto regionale degli impianti termici e documenti per le detrazioni.
+- Caldaie: A condensazione, ibride, a pompa di calore
+- Riscaldamento: A pavimento, radiatori, scaldasalviette
+- Regolazione: Termostati, valvole termostatiche, cronotermostati
+- Documenti: Libretto, catasto impianti, detrazioni
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Una caldaia con più di 15 anni consuma di più e si guasta più spesso. Oggi si sceglie tra caldaia a condensazione, sistema ibrido (caldaia più pompa di calore) e pompa di calore da sola: dipende da isolamento della casa, terminali e uso. Per la pompa di calore e il fotovoltaico vedete fotovoltaico e pompa di calore.
+Il riscaldamento a pavimento lavora a bassa temperatura, scalda in modo uniforme e libera le pareti dai radiatori; si fa bene dentro una ristrutturazione, insieme al nuovo pavimento. Dove il pavimento non si tocca, si cambiano radiatori e valvole.
+Nel 2026 la sostituzione dell’impianto di riscaldamento può rientrare nelle detrazioni per ristrutturazione (50% prima casa, 36% altri immobili) o negli incentivi per l’efficienza energetica, se rispetta i requisiti; per alcuni casi c’è il Conto Termico 3.0. Le caldaie solo a combustibili fossili hanno regole più strette: le verifichiamo caso per caso.
+I lavori che seguiamo:
+- Sostituzione caldaia: Smontaggio, nuova caldaia, scarico fumi a norma, prima accensione e libretto.
+- Sistemi ibridi: Caldaia e pompa di calore che lavorano insieme per spendere meno.
+- Riscaldamento a pavimento: Isolante, tubazioni, collettori e massetto, con il pavimento nuovo sopra.
+- Radiatori e scaldasalviette: Sostituzione, spostamento, valvole termostatiche.
+- Termoregolazione: Cronotermostati e zone, anche gestiti dallo smartphone.
+- Manutenzione straordinaria: Lavaggio dell’impianto, sostituzione di pompe, vasi d’espansione e valvole.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Caldaia, impianto, casa e consumi: cosa conviene davvero.
+- Proposta e preventivo: Soluzione, modelli e costi voce per voce, a prezzo bloccato.
+- Installazione: Lavori in giornata per la sola caldaia, cantiere programmato per il pavimento radiante.
+- Documenti: Dichiarazione di conformità, libretto, catasto impianti e pratiche per le detrazioni.
+D: Quando conviene cambiare la caldaia?
+R: Quando ha più di 12-15 anni, si guasta spesso, i fumi non sono a norma o consumate troppo. Una caldaia nuova, con una buona regolazione, consuma sensibilmente meno.
+D: Meglio caldaia a condensazione o pompa di calore?
+R: Dipende dalla casa: con radiatori ad alta temperatura e casa poco isolata spesso conviene il sistema ibrido; con riscaldamento a pavimento e casa isolata la pompa di calore. Lo valutiamo al sopralluogo.
+D: Si può fare il riscaldamento a pavimento senza rifare tutta la casa?
+R: Servono qualche centimetro di spessore e il rifacimento del pavimento. Esistono sistemi ribassati per le ristrutturazioni; vi diciamo se la vostra casa li permette.
+D: Ci sono detrazioni per la caldaia nel 2026?
+R: Sì, se l’intervento rispetta i requisiti: detrazione per ristrutturazione o incentivi per l’efficienza energetica, e in alcuni casi il Conto Termico 3.0. Le regole sulle caldaie a gas sono più strette: le verifichiamo prima.
+D: Vi occupate anche del libretto e del catasto impianti?
+R: Sì: libretto d’impianto, dichiarazione di conformità e registrazione nel catasto regionale degli impianti termici.
+
+## Installazione climatizzatori | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/installazione-climatizzatori/
+Installazione climatizzatori a pompa di calore mono e multisplit e canalizzati, con tecnici F-gas e detrazioni 2026. Veneto, Friuli e Lombardia.
+Titolo: Installazione climatizzatori: fresco d’estate, caldo d’inverno.
+Installiamo climatizzatori a pompa di calore mono e multisplit e impianti canalizzati, con tecnici certificati F-gas, tracce e fori fatti puliti e unità esterne posizionate nel rispetto delle regole del condominio. Con documenti per le detrazioni.
+Danova Costruzioni installa climatizzatori e condizionatori a pompa di calore (mono, multisplit, canalizzati) in Veneto, Friuli Venezia Giulia e Lombardia, con tecnici certificati F-gas, opere murarie incluse e documenti per le detrazioni 2026. Marchi come Daikin e Mitsubishi Electric.
+- Impianti: Mono, multisplit, canalizzati
+- Tecnici: Certificati F-gas
+- Opere: Fori, tracce e ripristini inclusi
+- Detrazione 2026: 50% prima casa, 36% altri
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Un climatizzatore a pompa di calore raffresca d’estate e scalda nelle mezze stagioni con consumi bassi. Scegliamo potenza e numero di unità in base a stanze, esposizione e isolamento: un apparecchio troppo piccolo non basta, uno troppo grande consuma e fa rumore.
+Il lavoro buono si vede nei dettagli: linee frigorifere nascoste o in canalina ordinata, scarico della condensa che non gocciola, unità esterna in un punto ammesso dal regolamento condominiale e dal Comune. Se state ristrutturando, predisponiamo tutto prima delle finiture.
+L’installazione di un climatizzatore a pompa di calore può rientrare nella detrazione per ristrutturazione o negli incentivi per l’efficienza energetica, se rispetta i requisiti. Per un impianto completo con fotovoltaico vedete fotovoltaico e pompa di calore.
+I lavori che seguiamo:
+- Monosplit: Una stanza, un’unità interna: la soluzione più semplice.
+- Multisplit: Più stanze con una sola unità esterna.
+- Canalizzati: Unità nascosta nel controsoffitto, diffusori discreti in ogni stanza.
+- Predisposizione: Linee e scarichi durante la ristrutturazione, per montare le macchine dopo.
+- Sostituzione: Smontaggio del vecchio impianto e recupero del gas a norma.
+- Manutenzione: Pulizia, controlli e verifica delle perdite di gas dove previsto.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Stanze, percorsi delle linee, posizione dell’unità esterna.
+- Proposta e preventivo: Modelli, potenze e costi, a prezzo bloccato.
+- Installazione: Fori, linee, unità, collaudo e spiegazione dell’uso.
+- Documenti: Dichiarazione di conformità, registrazione F-gas e documenti per la detrazione.
+D: Che potenza mi serve?
+R: Dipende da superficie, esposizione e isolamento. Non basta il calcolo a metri quadri: lo facciamo al sopralluogo.
+D: Si può mettere l’unità esterna sulla facciata del condominio?
+R: Dipende dal regolamento condominiale e dalle regole del Comune, soprattutto nei centri storici. Cerchiamo la posizione ammessa e meno visibile.
+D: C’è una detrazione per il condizionatore nel 2026?
+R: Sì, se è a pompa di calore e rispetta i requisiti: detrazione per ristrutturazione o incentivi per l’efficienza energetica. Prepariamo i documenti.
+D: Il climatizzatore può scaldare la casa?
+R: Sì, a pompa di calore scalda bene nelle mezze stagioni e in molte case anche d’inverno. Per scaldare tutta la casa valutiamo anche altre soluzioni.
+D: I vostri tecnici sono certificati?
+R: Sì: chi lavora sui circuiti con gas refrigeranti deve avere la certificazione F-gas, e i nostri tecnici ce l’hanno.
+
+## Stufe a pellet, camini e canne fumarie | Veneto e Friuli
+URL: https://danovacostruzioni.it/camini-canne-fumarie-e-stufe-a-pellet/
+Installazione di stufe a pellet e a legna, caminetti e canne fumarie a norma UNI 10683 in Veneto, Friuli e Lombardia, con pratiche e incentivi.
+Titolo: Camini, canne fumarie e stufe a pellet: il calore del fuoco, in sicurezza.
+Installiamo stufe a pellet e a legna, termostufe, caminetti e inserti, e realizziamo o risaniamo canne fumarie con le opere murarie e di tetto che servono. Tutto secondo la norma UNI 10683, con i documenti per gli incentivi.
+Danova Costruzioni installa stufe a pellet e a legna, termostufe, caminetti e canne fumarie in Veneto, Friuli Venezia Giulia e Lombardia, con opere murarie, attraversamento del tetto, dichiarazione di conformità secondo UNI 10683 e documenti per Conto Termico e detrazioni.
+- Generatori: Stufe a pellet e legna, termostufe, caminetti, inserti
+- Canne fumarie: Nuove, intubate o risanate
+- Norma: UNI 10683, dichiarazione di conformità
+- Incentivi: Conto Termico 3.0, detrazioni
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Una stufa scalda bene solo se tiraggio, canna fumaria e presa d’aria sono giusti. Per questo partiamo dal sopralluogo: dove passa la canna, come attraversa solai e tetto, distanze dai materiali infiammabili e aria comburente.
+Molte canne fumarie vecchie non sono adatte alla stufa a pellet: si intubano con un condotto in acciaio o si rifanno. Sul tetto curiamo comignolo, scossaline e impermeabilizzazione, per non creare infiltrazioni (vedete riparazione tetto).
+Sostituire un vecchio generatore a legna con uno nuovo ad alta efficienza può rientrare nel Conto Termico 3.0 o nelle detrazioni, se l’apparecchio ha i requisiti richiesti (anche ambientali). Lo verifichiamo prima dell’acquisto.
+I lavori che seguiamo:
+- Stufe a pellet: Ad aria o canalizzate, programmabili anche dallo smartphone.
+- Termostufe: Collegate all’impianto, scaldano anche i radiatori e l’acqua.
+- Caminetti e inserti: Nuovi o inserti chiusi nel caminetto esistente, che rendono molto di più.
+- Canne fumarie: Nuove, intubate in acciaio o risanate, con attraversamento del tetto.
+- Opere murarie: Rivestimenti, cappe in cartongesso ignifugo, prese d’aria.
+- Documenti: Dichiarazione di conformità e libretto dell’impianto.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Stanza, canna fumaria, tetto e prese d’aria.
+- Proposta e preventivo: Apparecchio, percorso della canna e opere, a prezzo bloccato.
+- Installazione: Canna fumaria, opere murarie e di tetto, montaggio e prima accensione.
+- Documenti: Conformità, libretto e documenti per gli incentivi.
+D: Posso usare la canna fumaria del vecchio camino per la stufa a pellet?
+R: A volte sì, ma quasi sempre va intubata con un condotto adatto. La verifichiamo al sopralluogo.
+D: Serve un permesso per la canna fumaria esterna?
+R: Dipende dal Comune e, nei condomini, dal regolamento. Verifichiamo noi le regole e prepariamo la pratica se serve.
+D: Ci sono incentivi per la stufa a pellet?
+R: Se sostituisce un vecchio generatore e ha i requisiti, può rientrare nel Conto Termico 3.0 o nelle detrazioni. Vi diciamo prima quali apparecchi li permettono.
+D: Meglio stufa ad aria o termostufa?
+R: La stufa ad aria scalda bene una zona; la termostufa si collega ai radiatori e scalda tutta la casa. Dipende dalla casa e dall’impianto che avete.
+D: Fate anche la pulizia della canna fumaria?
+R: Facciamo verifiche e risanamenti; per le pulizie periodiche vi indichiamo come programmarle in base alla norma.
+
+## Domotica e impianti di allarme | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/domotica-e-impianti-di-allarme/
+Domotica per luci, tapparelle e riscaldamento, impianti di allarme e videosorveglianza in Veneto, Friuli e Lombardia. Detrazione 2026 per l’antifurto.
+Titolo: Domotica e allarmi: casa comoda e protetta, anche da lontano.
+Installiamo domotica per luci, tapparelle, riscaldamento e clima, impianti di allarme antintrusione e videosorveglianza, gestibili dallo smartphone. Si fanno al meglio durante una ristrutturazione, ma molti sistemi si aggiungono anche senza rompere.
+Danova Costruzioni installa domotica (luci, tapparelle, riscaldamento, clima, carichi), impianti di allarme antintrusione e videosorveglianza in case, negozi e uffici in Veneto, Friuli Venezia Giulia e Lombardia, cablati o senza fili, con detrazioni 2026 dove previste.
+- Domotica: Luci, tapparelle, clima, riscaldamento, carichi
+- Sicurezza: Allarme antintrusione, videosorveglianza
+- Sistemi: Cablati o senza fili
+- Detrazione 2026: Antifurto: 50% prima casa, 36% altri
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+La domotica non è un lusso: serve a spegnere tutto uscendo, abbassare le tapparelle all’ora giusta, gestire il riscaldamento stanza per stanza e controllare i consumi. Si può partire con poco e ampliare dopo.
+Per la sicurezza progettiamo l’allarme con sensori su porte e finestre, volumetrici interni e, se serve, telecamere con registrazione e accesso dal telefono, nel rispetto delle regole sulla privacy per le riprese.
+Le misure contro furti e intrusioni rientrano nella detrazione per ristrutturazione (nel 2026 50% sull’abitazione principale, 36% sugli altri immobili). Con le tapparelle motorizzate e le porte blindate la casa è protetta anche fisicamente.
+I lavori che seguiamo:
+- Luci e scenari: Comandi smart, scenari, spegnimento generale.
+- Tapparelle e tende: Motorizzate e programmate, anche in base al sole.
+- Clima e riscaldamento: Termostati per stanza, gestione da app.
+- Allarme antintrusione: Sensori perimetrali e volumetrici, sirena, notifiche sul telefono.
+- Videosorveglianza: Telecamere interne ed esterne con registrazione.
+- Videocitofoni: Risposta dallo smartphone, anche fuori casa.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Cosa volete controllare, punti critici, impianto esistente.
+- Progetto e preventivo: Sistema, componenti e costi, a prezzo bloccato.
+- Installazione: Cablaggio o dispositivi senza fili, configurazione dell’app.
+- Consegna: Prova, spiegazione d’uso e documenti per la detrazione.
+D: Si può fare la domotica senza rompere i muri?
+R: Sì: molti sistemi senza fili si installano nelle scatole esistenti. Il cablato conviene quando si rifà l’impianto elettrico.
+D: C’è una detrazione per l’allarme?
+R: Sì: le misure antifurto rientrano nella detrazione per ristrutturazione, nel 2026 del 50% sull’abitazione principale e del 36% sugli altri immobili.
+D: Le telecamere possono riprendere la strada?
+R: Le riprese devono limitarsi alla vostra proprietà, salvo casi particolari; vi aiutiamo a posizionarle nel rispetto della privacy.
+D: Posso controllare tutto dal telefono?
+R: Sì: luci, tapparelle, clima, allarme e telecamere si gestiscono da app, anche fuori casa.
+D: Installate allarmi anche in negozi e uffici?
+R: Sì, con sistemi adatti agli orari e agli accessi dell’attività.
+
+## Posa pavimenti, parquet e piastrelle | Veneto, Friuli, Lombardia
+URL: https://danovacostruzioni.it/posa-pavimenti-parquet-e-piastrelle/
+Posa di pavimenti in gres e piastrelle, parquet e laminato, levigatura parquet, massetti e rivestimenti bagno in Veneto, Friuli e Lombardia.
+Titolo: Posa pavimenti, parquet e piastrelle: dal massetto all’ultimo battiscopa.
+Piastrellisti e parquettisti per pavimenti e rivestimenti in gres, ceramica, parquet e laminato, levigatura e verniciatura del parquet esistente, massetti e autolivellanti. Anche solo una stanza, anche sopra il pavimento vecchio quando si può.
+Danova Costruzioni posa pavimenti e rivestimenti (gres porcellanato, grandi lastre, ceramica, parquet, laminato, LVT), leviga e rinnova parquet, realizza massetti tradizionali, alleggeriti e autolivellanti in Veneto, Friuli Venezia Giulia e Lombardia, con materiali Mapei e Kerakoll.
+- Pavimenti: Gres, grandi lastre, ceramica, parquet, laminato, LVT
+- Rivestimenti: Bagno e cucina
+- Parquet: Posa, levigatura, verniciatura, oliatura
+- Sottofondi: Massetti, autolivellanti, impermeabilizzazioni
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Un pavimento bello dura solo se il sottofondo è giusto: massetto piano, asciutto e della giusta resistenza, giunti di dilatazione e colle adatte al formato. Le grandi lastre richiedono distanziatori livellanti e doppia spalmatura; il parquet un massetto con umidità controllata.
+Spesso si può posare sopra il pavimento esistente con gres sottile o laminato, senza demolire: si risparmiano tempo, polvere e smaltimento, ma vanno verificate porte e soglie. Il parquet vecchio si può levigare e verniciare o oliare e torna come nuovo.
+Se cambiate anche le finestre, vedete sostituzione infissi; per resina e microcemento le pagine pavimenti in resina e microcemento; per terrazzi e cortili pavimentazioni esterne.
+I lavori che seguiamo:
+- Gres e grandi lastre: Posa a colla con livellanti, fughe minime, effetto legno, pietra o cemento.
+- Piastrelle e rivestimenti: Bagni e cucine, mosaici, profili e angoli finiti bene.
+- Parquet e laminato: Incollato o flottante, a spina di pesce, a correre, prefinito o grezzo.
+- Levigatura parquet: Levigatura, stuccatura, verniciatura o oliatura del parquet esistente.
+- Massetti: Tradizionali, alleggeriti, autolivellanti, anche sopra il riscaldamento a pavimento.
+- Sopra l’esistente: Gres sottile o laminato sul vecchio pavimento, senza demolire.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Misure, stato del sottofondo, porte e soglie.
+- Scelta e preventivo: Materiale, formato e posa, con prezzo bloccato.
+- Preparazione: Demolizione o pulizia, massetto o rasatura, protezioni.
+- Posa e consegna: Posa, fughe, battiscopa, pulizia finale.
+D: Si può posare il nuovo pavimento sopra quello vecchio?
+R: Spesso sì, se il vecchio è ben ancorato e piano: con gres sottile o laminato si alza di pochi millimetri. Controlliamo porte, soglie e riscaldamento.
+D: Quanto deve asciugare il massetto prima del parquet?
+R: Dipende da spessore, tipo di massetto e stagione: misuriamo l’umidità prima di posare. Con massetti a rapida asciugatura i tempi si riducono.
+D: Conviene levigare il parquet o cambiarlo?
+R: Se lo spessore lo permette, levigarlo costa molto meno e lo rende come nuovo. Se è rovinato in profondità o staccato, si cambia.
+D: Posate anche solo una stanza o il bagno?
+R: Sì, anche solo una stanza o i rivestimenti del bagno.
+D: Si può mettere il parquet con il riscaldamento a pavimento?
+R: Sì, scegliendo legni e spessori adatti e posandolo incollato. Vi consigliamo i prodotti giusti.
+
+## Intonaci e rasature pareti | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/intonaci-e-rasature/
+Intonaci civili, deumidificanti e a calce, rasature di pareti e soffitti, ripristino di muri rovinati in Veneto, Friuli e Lombardia. Pareti pronte da pitturare.
+Titolo: Intonaci e rasature: pareti dritte, sane e pronte da pitturare.
+Rifacciamo intonaci interni ed esterni, intonaci deumidificanti e a calce, rasature di pareti e soffitti e ripristini di muri crepati o dopo le tracce degli impianti. Il risultato sono pareti pronte per la tinteggiatura.
+Danova Costruzioni esegue intonaci civili, premiscelati, a calce e deumidificanti, rasature di pareti e soffitti, ripristini dopo tracce e demolizioni e la successiva tinteggiatura, in Veneto, Friuli Venezia Giulia e Lombardia.
+- Intonaci: Civili, premiscelati, a calce, deumidificanti
+- Rasature: Pareti e soffitti, anche su piastrelle
+- Ripristini: Crepe, tracce, spigoli
+- Finitura: Pittura con la stessa squadra
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Su una parete con intonaco che si stacca o suona vuoto, la pittura dura poco. Prima si demolisce la parte ammalorata, poi si rifà l’intonaco con il prodotto giusto per il muro: calce per le murature vecchie, deumidificante dove c’è umidità di risalita.
+La rasatura serve a rendere liscia una parete irregolare, a coprire vecchie pitture a buccia d’arancia o a lavorare sopra le piastrelle senza toglierle. Con rete di armatura si evitano le microcrepe.
+Se il muro è bagnato, l’intonaco nuovo non basta: prima va risolta la causa (vedete umidità di risalita e muffa e infiltrazioni). Dopo la rasatura passa l’imbianchino, anche per le facciate.
+I lavori che seguiamo:
+- Intonaci interni: Rifacimento totale o parziale, spigoli e raccordi.
+- Intonaci esterni: Facciate e muri di cinta, con finitura colorata.
+- Intonaci deumidificanti: Macroporosi, per murature umide dopo il trattamento della causa.
+- Intonaci a calce: Per case vecchie e rustici, traspiranti.
+- Rasature: Pareti e soffitti lisci, anche sopra le piastrelle.
+- Ripristini: Crepe, tracce degli impianti, aperture chiuse.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Stato del muro, umidità, superfici.
+- Preventivo: Lavorazioni e prodotti voce per voce, a prezzo bloccato.
+- Lavoro: Demolizione, intonaco o rasatura, protezione degli ambienti.
+- Finitura: Pittura o rivestimento, pulizia finale.
+D: Quando l’intonaco va rifatto e quando basta rasare?
+R: Se l’intonaco è ben attaccato basta rasare; se si stacca, suona vuoto o si sbriciola, va rifatto almeno nella parte rovinata.
+D: Si può rasare sopra le piastrelle?
+R: Sì, con prodotti di aggrappo e rete, se le piastrelle sono ben ancorate. È una soluzione rapida per cucine e bagni.
+D: L’intonaco deumidificante risolve l’umidità?
+R: Aiuta a far asciugare il muro, ma va usato dopo aver trattato la causa, per esempio con una barriera chimica contro la risalita.
+D: Fate anche la tinteggiatura dopo?
+R: Sì, con la stessa squadra, interni ed esterni.
+D: Lavorate anche su case vecchie e rustici?
+R: Sì, con intonaci a calce traspiranti adatti alle murature in pietra o mattoni.
+
+## Zanzariere, tapparelle motorizzate e persiane | Veneto e Friuli
+URL: https://danovacostruzioni.it/zanzariere-tapparelle-motorizzate-e-persiane/
+Zanzariere su misura, tapparelle motorizzate, persiane in alluminio e tende da sole in Veneto, Friuli e Lombardia, con detrazione per le schermature solari.
+Titolo: Zanzariere, tapparelle e persiane: luce, aria e privacy su misura.
+Forniamo e posiamo zanzariere su misura, tapparelle nuove o motorizzate, persiane in alluminio e tende da sole, anche senza cambiare le finestre. Le schermature solari possono rientrare nelle detrazioni.
+Danova Costruzioni fornisce e posa zanzariere su misura (a rullo, plissé, fisse), tapparelle in alluminio e PVC, motorizzazioni, persiane in alluminio e tende da sole in Veneto, Friuli Venezia Giulia e Lombardia, con documenti per la detrazione delle schermature solari.
+- Zanzariere: A rullo, plissé, laterali, fisse
+- Tapparelle: Alluminio, PVC, motorizzate
+- Persiane: Alluminio effetto legno, a battente o scorrevoli
+- Detrazioni: Schermature solari, se con i requisiti
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Le zanzariere si fanno su misura per ogni finestra e portafinestra: plissé per le porte con soglia bassa, a rullo per le finestre, laterali per i passaggi frequenti.
+Una tapparella vecchia si può sostituire o motorizzare senza rompere: il motore va nel rullo e si comanda con pulsante, telecomando o app, anche insieme alla domotica. Le persiane in alluminio sostituiscono quelle in legno senza manutenzione.
+Tapparelle, persiane e tende da sole possono rientrare nelle detrazioni per le schermature solari se rispettano i requisiti tecnici; con la sostituzione delle finestre vedete sostituzione infissi e serramenti.
+I lavori che seguiamo:
+- Zanzariere su misura: Rullo, plissé, laterali, fisse, anche per lucernari.
+- Tapparelle nuove: Alluminio coibentato o PVC, cinghie e rulli nuovi.
+- Motorizzazione: Motori nel rullo, comandi singoli o centralizzati.
+- Persiane: In alluminio effetto legno, a battente o scorrevoli.
+- Tende da sole: A bracci, a caduta, cappottine, motorizzate.
+- Riparazioni: Cinghie, rulli, stecche, cassonetti.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Misure di ogni apertura e stato di cassonetti e guide.
+- Scelta e preventivo: Modelli, colori e comandi, a prezzo bloccato.
+- Produzione: Su misura per ogni finestra.
+- Posa: Montaggio, regolazione e documenti per la detrazione.
+D: Si possono motorizzare le tapparelle esistenti?
+R: Quasi sempre sì: il motore entra nel rullo e serve un punto elettrico vicino. Lo verifichiamo al sopralluogo.
+D: Le zanzariere si montano senza forare?
+R: Alcuni modelli sì, ma per durare vanno fissate al telaio o al muro. Scegliamo il modello giusto per ogni apertura.
+D: C’è una detrazione per tapparelle e persiane?
+R: Sì, come schermature solari, se rispettano i requisiti tecnici; prepariamo i documenti.
+D: Si possono cambiare le persiane in un condominio?
+R: Sì, rispettando colori e modelli previsti dal regolamento condominiale e dal Comune.
+D: Riparate anche tapparelle bloccate?
+R: Sì: cinghie, rulli, stecche e cassonetti.
+
+## Doccia filo pavimento e box doccia | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/doccia-filo-pavimento-e-box-doccia/
+Doccia filo pavimento e walk-in, sostituzione piatto doccia e box doccia, impermeabilizzazione e scarichi in Veneto, Friuli e Lombardia. Prezzo bloccato.
+Titolo: Doccia filo pavimento e box doccia: la doccia nuova senza rifare il bagno.
+Rifacciamo docce a filo pavimento e walk-in, sostituiamo piatti doccia vecchi o rotti, montiamo box doccia su misura e rifacciamo impermeabilizzazione e scarichi, anche senza toccare il resto del bagno.
+Danova Costruzioni realizza docce a filo pavimento e walk-in, sostituisce piatti doccia, monta box doccia su misura e rifà impermeabilizzazioni e scarichi in Veneto, Friuli Venezia Giulia e Lombardia, anche come lavoro singolo senza rifare il bagno.
+- Docce: Filo pavimento, walk-in, con canalina
+- Piatti: Resina, ceramica, su misura
+- Box: Cristallo temperato, su misura
+- Impermeabilizzazione: Guaine liquide e bandelle certificate
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+La doccia filo pavimento è comoda, sicura e facile da pulire, ma richiede uno scarico con pendenza: a volte si abbassa il massetto, a volte si alza leggermente il pavimento del bagno. Lo verifichiamo prima di tutto.
+Il punto critico è l’impermeabilizzazione: sotto le piastrelle va una guaina continua con bandelle negli angoli, altrimenti l’acqua passa e rovina il soffitto di sotto. È il lavoro che non si vede ma fa la differenza.
+Se avete ancora la vasca, vedete trasformazione vasca in doccia; per un bagno accessibile bagno per disabili e anziani; per il bagno completo ristrutturazione bagno.
+I lavori che seguiamo:
+- Doccia filo pavimento: Senza gradino, con canalina o piletta, pavimento continuo.
+- Walk-in: Con una sola parete in cristallo, senza porte.
+- Sostituzione piatto doccia: Piatto vecchio o crepato sostituito, scarico verificato.
+- Box doccia su misura: Nicchia, angolo o parete, cristallo anticalcare.
+- Impermeabilizzazione: Guaina continua, bandelle, raccordi agli scarichi.
+- Rivestimento: Piastrelle, grandi lastre o pannelli senza fughe.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Scarichi, pendenze, impianto e misure.
+- Scelta e preventivo: Piatto, box e rivestimento, a prezzo bloccato.
+- Lavoro: Demolizione, scarico, impermeabilizzazione, posa.
+- Consegna: Prova di tenuta, sigillature, pulizia.
+D: Si può fare la doccia filo pavimento in un appartamento?
+R: Spesso sì, ma dipende da dove passa lo scarico e da quanto spazio c’è sotto il pavimento. Esistono piatti e sistemi ribassati: lo verifichiamo al sopralluogo.
+D: Si può cambiare il piatto doccia senza rompere le piastrelle?
+R: A volte sì, con piatti su misura che coprono il vecchio; spesso conviene togliere la prima fila di piastrelle per impermeabilizzare bene.
+D: Il box doccia si fa su misura?
+R: Sì, per nicchie, sottotetti e misure particolari, in cristallo temperato.
+D: Ci sono detrazioni?
+R: Se l’intervento è parte di una manutenzione straordinaria o elimina barriere architettoniche può rientrare nelle detrazioni; vi diciamo come.
+D: Rifate solo la doccia, non tutto il bagno?
+R: Sì, è uno dei lavori singoli che facciamo più spesso.
+
+## Bagno per disabili e anziani | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/bagno-per-disabili-e-anziani/
+Bagno per disabili e anziani: doccia a filo, sanitari e maniglioni, porte larghe, spazi a norma. Veneto, Friuli e Lombardia, con detrazioni 2026.
+Titolo: Bagno per disabili e anziani: sicuro, comodo e a norma.
+Trasformiamo il bagno in un bagno accessibile: doccia a filo pavimento con seduta, sanitari all’altezza giusta, maniglioni, porta più larga o scorrevole, pavimento antiscivolo e spazi per muoversi anche in carrozzina.
+Danova Costruzioni realizza bagni per disabili e anziani in Veneto, Friuli Venezia Giulia e Lombardia: doccia a filo pavimento, sanitari sospesi e ausili, maniglioni, porte scorrevoli o allargate e spazi secondo il DM 236/1989, con pratiche e documenti per le detrazioni 2026.
+- Doccia: A filo pavimento, seduta ribaltabile
+- Sanitari: Sospesi, altezze adatte, lavabo accessibile
+- Ausili: Maniglioni, corrimano, antiscivolo
+- Norma: Spazi secondo DM 236/1989
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Un bagno accessibile non deve sembrare un ospedale. Con doccia a filo pavimento, maniglioni ben scelti e sanitari sospesi si ottiene un bagno sicuro e bello, utile anche a chi oggi non ne ha bisogno.
+Contano gli spazi di manovra (per la carrozzina servono indicativamente 150 cm di diametro libero), la porta larga almeno 80 cm o scorrevole, il lavabo senza colonna e il pavimento antiscivolo. I riferimenti tecnici sono quelli del DM 236/1989.
+Nel 2026 il bonus barriere al 75% non c’è più (è scaduto a fine 2025): l’intervento può rientrare nella detrazione per ristrutturazione, 50% sull’abitazione principale e 36% sugli altri immobili. Per montascale, rampe e ascensori vedete abbattimento barriere architettoniche.
+I lavori che seguiamo:
+- Doccia a filo pavimento: Senza gradino, con seduta ribaltabile e scarico a pavimento.
+- Sanitari accessibili: Wc e lavabo sospesi all’altezza giusta, lavabo senza colonna.
+- Maniglioni e corrimano: Fissati su supporti solidi, nelle posizioni giuste.
+- Porte: Allargate o scorrevoli, apertura verso l’esterno.
+- Pavimento antiscivolo: Piastrelle con classe di scivolosità adatta.
+- Rubinetteria e chiamata: Miscelatori a leva, termostatici, campanello d’allarme.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Esigenze della persona, spazi, impianti.
+- Progetto e preventivo: Disposizione, ausili e costi, a prezzo bloccato.
+- Lavori: Demolizione, impianti, impermeabilizzazione, posa e montaggio ausili.
+- Consegna e documenti: Prova, pulizia e documenti per la detrazione.
+D: Quanto spazio serve per un bagno per disabili?
+R: Dipende da chi lo usa: per la carrozzina servono indicativamente 150 cm di diametro libero e accostamenti laterali al wc e alla doccia. Studiamo la disposizione sul vostro bagno.
+D: C’è ancora il bonus barriere al 75%?
+R: No, è scaduto il 31/12/2025. Nel 2026 l’intervento rientra nella detrazione per ristrutturazione: 50% sull’abitazione principale, 36% sugli altri immobili.
+D: Si può fare senza rifare tutto il bagno?
+R: A volte sì: si trasforma la vasca in doccia a filo, si montano maniglioni e si cambia la porta. Vi diciamo cosa basta.
+D: Fate anche bagni accessibili per negozi e uffici?
+R: Sì, con le dimensioni richieste per i locali aperti al pubblico.
+D: Quanto tempo resta inutilizzabile il bagno?
+R: Dipende dal lavoro: ve lo diciamo nel preventivo e organizziamo il cantiere per ridurre i disagi.
+
+## Ristrutturazione soggiorno e open space | Veneto e Friuli
+URL: https://danovacostruzioni.it/ristrutturazione-soggiorno/
+Ristrutturazione soggiorno e salotto: open space con la cucina, pareti abbattute, pavimenti, luci, cartongesso e impianti in Veneto, Friuli e Lombardia.
+Titolo: Ristrutturazione soggiorno: il cuore della casa, rifatto su misura.
+Rinnoviamo soggiorno e salotto: open space con la cucina, pareti da abbattere o spostare, controsoffitti con luci, pareti attrezzate, pavimenti, impianti e pittura. Con render 3D per vedere il risultato prima di iniziare.
+Danova Costruzioni ristruttura soggiorni e salotti in Veneto, Friuli Venezia Giulia e Lombardia: apertura verso la cucina, demolizione o spostamento di pareti (anche portanti, con cerchiatura), controsoffitti con illuminazione, pareti attrezzate, pavimenti, impianti e tinteggiatura, con un unico referente.
+- Lavori: Pareti, controsoffitti, pavimenti, impianti, pittura
+- Open space: Unione con la cucina, anche con muro portante
+- Arredo: Pareti attrezzate, librerie, boiserie
+- Progetto: Render 3D prima di iniziare
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Il soggiorno è la stanza in cui si vive di più, e spesso quella più sacrificata dalla pianta della casa. Con un open space verso la cucina si guadagnano luce e spazio; se il muro è portante si apre con una cerchiatura, con calcolo strutturale e pratica.
+La differenza la fanno le luci: un controsoffitto con faretti e strisce LED, prese e punti TV nel posto giusto, una parete attrezzata che nasconde cavi e disordine.
+Si può rifare solo il soggiorno, ma spesso conviene farlo insieme a cucina o corridoio per un unico cantiere. Il progetto parte dai render 3D, così vedete il risultato prima di spendere.
+I lavori che seguiamo:
+- Open space: Apertura o demolizione di pareti, anche portanti con cerchiatura.
+- Controsoffitti e luci: Ribassi, gole luminose, faretti e LED.
+- Pareti attrezzate: Su misura in cartongesso o legno, con TV e librerie.
+- Pavimenti: Parquet, gres o resina, anche continui con la cucina.
+- Impianti: Prese, punti luce, TV, rete, climatizzazione.
+- Pittura e finiture: Tinteggiatura, stucco veneziano, carta da parati.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Misure, muri, impianti, idee.
+- Render e preventivo: Vedete il soggiorno finito; prezzo bloccato.
+- Pratiche: CILA o SCIA se si spostano pareti o si toccano strutture.
+- Cantiere e consegna: Lavori coordinati, pulizia, consegna chiavi in mano.
+D: Si può abbattere il muro tra cucina e soggiorno?
+R: Se non è portante sì, con una CILA; se è portante si apre con una cerchiatura in acciaio, calcolo strutturale e pratica. Lo verifichiamo con il tecnico.
+D: Serve un permesso per ristrutturare il soggiorno?
+R: Per pittura e pavimenti no; se si spostano pareti o impianti di solito serve la CILA, che prepariamo noi.
+D: Si può vivere in casa durante i lavori?
+R: Spesso sì, chiudendo la zona di cantiere. Ve lo diciamo nel preventivo.
+D: Ci sono detrazioni?
+R: Se l’intervento è manutenzione straordinaria (per esempio con impianti o pareti spostate) rientra nella detrazione per ristrutturazione, nel 2026 del 50% sull’abitazione principale.
+D: Fate anche l’arredo su misura?
+R: Sì: pareti attrezzate, librerie, mobili TV e boiserie con i nostri falegnami.
+
+## Ristrutturazione mansarda e recupero sottotetto | Veneto, FVG
+URL: https://danovacostruzioni.it/ristrutturazione-mansarda-e-recupero-sottotetto/
+Ristrutturazione mansarda e recupero del sottotetto abitabile in Veneto, Friuli e Lombardia: verifica altezze, isolamento, lucernari, pratiche regionali.
+Titolo: Mansarda e recupero sottotetto: una stanza in più sotto il tetto.
+Trasformiamo sottotetti e mansarde in camere, studi o bagni veri: verifica delle altezze e delle norme regionali sul recupero dei sottotetti, isolamento del tetto, lucernari, scala, impianti e finiture. Con le pratiche.
+Danova Costruzioni ristruttura mansarde e recupera sottotetti a fini abitativi in Veneto (L.R. 51/2019), Lombardia (L.R. 12/2005) e Friuli Venezia Giulia (Codice regionale dell’edilizia, L.R. 19/2009): verifica dei requisiti, progetto, isolamento, lucernari Velux, scale, impianti e finiture.
+- Recupero: Sottotetti esistenti a fini abitativi
+- Leggi regionali: Veneto L.R. 51/2019, Lombardia L.R. 12/2005, FVG L.R. 19/2009
+- Comfort: Isolamento del tetto, lucernari, clima
+- Accesso: Scale interne su misura
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Un sottotetto diventa abitabile solo se rispetta i requisiti: altezza media, altezza minima, rapporto tra finestre e pavimento e isolamento. Le regioni hanno leggi apposite sul recupero dei sottotetti (Veneto L.R. 51/2019, Lombardia L.R. 12/2005, in Friuli il Codice regionale dell’edilizia) e ogni Comune può avere regole in più: il tecnico le verifica prima di tutto.
+Sotto il tetto d’estate fa caldo: servono isolamento del tetto (dall’interno o rifacendo la copertura, vedete rifacimento tetto), lucernari che fanno uscire l’aria calda e, spesso, un climatizzatore.
+Se il sottotetto non può diventare abitabile resta un ottimo spazio di servizio, isolato e luminoso: vedete isolamento sottotetto. Per salire servono una scala interna o un soppalco ben progettati.
+I lavori che seguiamo:
+- Verifica dei requisiti: Altezze, superfici, aperture e norme regionali e comunali.
+- Isolamento e tetto: Pannelli tra e sotto le travi o tetto rifatto e ventilato.
+- Lucernari: Finestre per tetti Velux, anche motorizzate.
+- Scale e accessi: Scale interne su misura, botole e soppalchi.
+- Impianti: Elettrico, riscaldamento, clima, bagno in mansarda.
+- Finiture: Cartongesso, pavimenti, pittura, armadi sotto falda.
+Dalla chiamata al lavoro finito:
+- Sopralluogo e verifica: Misure, altezze e verifica delle norme con il tecnico.
+- Progetto e preventivo: Distribuzione, isolamento, aperture, prezzo bloccato.
+- Pratiche: Titolo edilizio, eventuali oneri e aggiornamento catastale.
+- Cantiere e consegna: Lavori coordinati, collaudi, documenti.
+D: Il mio sottotetto può diventare abitabile?
+R: Dipende da altezze medie e minime, superfici e aperture previste dalla legge regionale e dal regolamento del Comune. Il tecnico lo verifica al sopralluogo.
+D: Che permesso serve per recuperare il sottotetto?
+R: Di solito un titolo edilizio (SCIA o permesso di costruire) e possono esserci oneri da pagare al Comune. Seguiamo tutte le pratiche.
+D: In mansarda fa troppo caldo: come si risolve?
+R: Con un buon isolamento del tetto, lucernari che aprono in alto per far uscire l’aria calda e un climatizzatore. Spesso basta isolare bene.
+D: Si può fare un bagno in mansarda?
+R: Sì, verificando scarichi e pendenze. Con le altezze basse si sfruttano le zone sotto falda per sanitari e mobili.
+D: Ci sono detrazioni?
+R: Le opere di ristrutturazione e l’isolamento possono rientrare nelle detrazioni 2026, se rispettano i requisiti. Vi diciamo quali.
+
+## Ristrutturazione cantina e taverna | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/ristrutturazione-cantina-e-taverna/
+Ristrutturazione di cantine, taverne e seminterrati in Veneto, Friuli e Lombardia: umidità risolta, impermeabilizzazione, vespaio, impianti e finiture.
+Titolo: Ristrutturazione cantina e taverna: prima asciutta, poi bella.
+Trasformiamo cantine, taverne e seminterrati in spazi asciutti e vivibili: prima risolviamo l’umidità (impermeabilizzazione, vespaio, barriere contro la risalita), poi impianti, pavimenti, luci, cucina o angolo bar.
+Danova Costruzioni ristruttura cantine, taverne e seminterrati in Veneto, Friuli Venezia Giulia e Lombardia: diagnosi dell’umidità, impermeabilizzazione dei muri controterra, vespaio aerato, deumidificazione, impianti, pavimenti, cucine e angoli bar.
+- Umidità: Diagnosi, impermeabilizzazione, vespaio, deumidificazione
+- Uso: Taverna, lavanderia, palestra, studio
+- Impianti: Elettrico, ventilazione, riscaldamento
+- Finiture: Pavimenti, intonaci deumidificanti, cucina
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+In cantina e in taverna il primo problema è quasi sempre l’umidità: dal terreno (risalita), dai muri controterra o dalla condensa. Prima la diagnosi, poi la soluzione giusta: impermeabilizzazione, vespaio aerato, barriere contro la risalita, ventilazione meccanica.
+Attenzione all’uso: una taverna o un locale accessorio non è un’abitazione. Per renderlo abitabile servono altezze, aperture e requisiti igienici previsti dalle norme e dal regolamento del Comune; vi diciamo prima cosa è possibile e cosa no.
+Con il locale asciutto si scelgono finiture resistenti (gres, resina, intonaci deumidificanti), luci, una piccola cucina o un angolo bar e, se serve, un bagno di servizio.
+I lavori che seguiamo:
+- Diagnosi dell’umidità: Misure e individuazione della causa.
+- Impermeabilizzazione: Muri controterra e pavimenti, dall’interno o dall’esterno.
+- Vespaio aerato: Pavimento rifatto su igloo ventilati contro l’umidità.
+- Ventilazione: VMC o deumidificazione per evitare condensa e muffa.
+- Impianti: Luci, prese, riscaldamento, scarichi per cucina o bagno.
+- Finiture e taverna: Pavimenti, intonaci, cucina, angolo bar, camino.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Umidità, altezze, accessi, impianti.
+- Progetto e preventivo: Soluzione per l’umidità e finiture, a prezzo bloccato.
+- Risanamento: Prima si toglie l’umidità.
+- Finiture e consegna: Impianti, pavimenti, arredo, pulizia.
+D: La cantina può diventare abitabile?
+R: Solo se rispetta altezze, aperture e requisiti igienici previsti dalle norme e dal Comune. Spesso resta un locale accessorio (taverna, lavanderia) e va bene così.
+D: Come si risolve l’umidità in cantina?
+R: Dipende dalla causa: impermeabilizzazione dei muri controterra, vespaio aerato, barriera contro la risalita o ventilazione. Prima si misura, poi si interviene.
+D: Che pavimento mettere in taverna?
+R: Gres porcellanato o resina, che non temono l’umidità; il parquet solo se il locale è davvero asciutto.
+D: Si può fare un bagno in cantina?
+R: Sì se gli scarichi arrivano alla fognatura, a volte con una pompa di sollevamento.
+D: Serve un permesso?
+R: Per lavori interni senza cambio d’uso spesso basta la CILA; per cambiare destinazione d’uso servono altre pratiche. Le seguiamo noi.
+
+## Ristrutturazione villa | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/ristrutturazione-villa/
+Ristrutturazione completa di ville in Veneto, Friuli e Lombardia: progetto, strutture, cappotto, tetto, impianti, interni ed esterni, prezzo bloccato.
+Titolo: Ristrutturazione villa: dentro, fuori e sopra, con un solo contratto.
+Ristrutturiamo ville e villette dalla struttura alle finiture: progetto e render, adeguamento sismico, tetto e cappotto, impianti e domotica, bagni e cucina, serramenti, esterni, piscina e recinzioni. Un unico referente, prezzo e date nel contratto.
+Danova Costruzioni ristruttura ville e villette chiavi in mano in Veneto, Friuli Venezia Giulia e Lombardia come general contractor: progetto, pratiche, strutture, tetto, cappotto, impianti, domotica, interni su misura, serramenti, giardino, piscina e recinzioni, con prezzo bloccato e detrazioni.
+- Interventi: Strutture, tetto, cappotto, impianti, interni, esterni
+- Modo: General contractor, un solo contratto
+- Progetto: Render 3D e pratiche
+- Esterni: Pavimentazioni, piscina, recinzioni, pergole
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Una villa degli anni ’70-’90 ha quasi sempre gli stessi punti deboli: nessun isolamento, impianti vecchi, tetto da rifare, serramenti che disperdono. Rifarla tutta insieme costa meno che a pezzi e permette di sfruttare al meglio le detrazioni e la classe energetica.
+Lavoriamo come general contractor: un solo contratto per progetto, pratiche, strutture, tetto, cappotto, impianti e finiture, con date e prezzo bloccati.
+Fuori casa curiamo pavimentazioni, piscine e recinzioni, pergole e verande. Per le case di campagna vedete anche casali e rustici.
+I lavori che seguiamo:
+- Progetto e pratiche: Rilievo, render, titolo edilizio, calcoli.
+- Strutture e tetto: Consolidamenti, adeguamento sismico, tetto ventilato.
+- Involucro: Cappotto, serramenti, schermature.
+- Impianti: Pompa di calore, fotovoltaico, pavimento radiante, domotica.
+- Interni: Bagni, cucina, pavimenti, arredo su misura.
+- Esterni: Giardino, pavimentazioni, piscina, recinzioni, pergole.
+Dalla chiamata al lavoro finito:
+- Sopralluogo e rilievo: Stato della villa, desideri, budget.
+- Progetto e preventivo: Render, scelte e preventivo voce per voce, prezzo bloccato.
+- Pratiche e bonus: Titoli edilizi, calcoli, documenti per le detrazioni.
+- Cantiere e consegna: Squadre coordinate, aggiornamenti con foto, consegna chiavi in mano.
+D: Conviene ristrutturare una villa o demolirla e ricostruirla?
+R: Dipende da struttura, posizione e regole urbanistiche. A volte la demolizione e ricostruzione conviene; lo valutiamo con il tecnico confrontando costi e possibilità.
+D: Quanto costa ristrutturare una villa?
+R: Dipende da metri quadri e interventi. Pubblichiamo prezzi indicativi nella pagina Prezzi; dopo il sopralluogo ricevete un preventivo voce per voce a prezzo bloccato.
+D: Si possono usare le detrazioni?
+R: Sì: ristrutturazione, efficienza energetica e sismabonus, nei limiti e con i requisiti previsti nel 2026. Prepariamo noi i documenti.
+D: Vi occupate anche del giardino e della piscina?
+R: Sì: pavimentazioni esterne, recinzioni, piscine, pergole e verande.
+D: Si può fare una villa a lotti, in più anni?
+R: Sì, con un progetto unico e lavori a fasi, così ogni fase non disfa la precedente.
+
+## Verande e vetrate per balconi | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/verande-e-vetrate/
+Verande, vetrate panoramiche scorrevoli (VEPA), chiusure di terrazzi, balconi e porticati in Veneto, Friuli e Lombardia, con verifica dei permessi.
+Titolo: Verande e vetrate: il terrazzo vissuto tutto l’anno.
+Chiudiamo terrazzi, balconi, logge e porticati con vetrate panoramiche scorrevoli o verande in alluminio e vetro, su misura. Prima verifichiamo cosa permettono la legge, il Comune e il condominio.
+Danova Costruzioni realizza verande in alluminio e vetro e vetrate panoramiche amovibili (VEPA) per terrazzi, balconi, logge e porticati in Veneto, Friuli Venezia Giulia e Lombardia, verificando titoli edilizi, regolamento condominiale e vincoli.
+- Soluzioni: Vetrate panoramiche scorrevoli, verande, giardini d’inverno
+- Dove: Balconi, logge, terrazzi, porticati
+- Materiali: Alluminio, vetro temperato o stratificato
+- Permessi: Verifica prima di iniziare
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Le vetrate panoramiche amovibili (VEPA), senza telaio verticale e scorrevoli, su balconi, logge e porticati possono rientrare nell’edilizia libera se rispettano le condizioni di legge (protezione da agenti atmosferici, nessun nuovo volume abitabile, impatto visivo ridotto), con eventuali comunicazioni al Comune.
+Una veranda chiusa e stabile che crea volume è un’altra cosa: di solito serve un titolo edilizio e possono esserci limiti di volumetria, distanze e vincoli. Nei condomini contano anche il regolamento e il decoro della facciata. Lo verifichiamo prima di farvi spendere.
+D’estate una veranda esposta al sole diventa una serra: prevediamo tende e schermature, aperture e vetri adatti. Per coperture aperte vedete pergole e tettoie.
+I lavori che seguiamo:
+- Vetrate panoramiche: Scorrevoli e impacchettabili, senza profili verticali.
+- Verande in alluminio: A taglio termico, con vetri isolanti.
+- Giardini d’inverno: Ambienti vetrati collegati alla casa.
+- Chiusure di porticati: Vetrate e serramenti su misura.
+- Schermature: Tende, frangisole, vetri selettivi.
+- Opere accessorie: Pavimenti, impermeabilizzazioni, luci.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Misure, esposizione, vincoli e regolamento.
+- Verifica e preventivo: Cosa si può fare, soluzione e costi, prezzo bloccato.
+- Pratiche: Comunicazioni o titoli edilizi dove servono.
+- Produzione e posa: Su misura, montaggio e regolazione.
+D: Serve un permesso per chiudere il balcone?
+R: Dipende: le vetrate panoramiche amovibili possono essere edilizia libera se rispettano le condizioni di legge; una veranda che crea volume di solito richiede un titolo edilizio. Verifichiamo caso per caso.
+D: In condominio si può fare la veranda?
+R: Bisogna rispettare il regolamento condominiale e il decoro della facciata; a volte serve un modello comune per tutti. Ve lo verifichiamo.
+D: D’estate la veranda diventa troppo calda?
+R: Senza schermature sì: con tende, vetri selettivi e aperture si evita l’effetto serra.
+D: Le vetrate panoramiche sono sicure?
+R: Sì, con vetro temperato e guide certificate; resistono a vento e pioggia se posate bene.
+D: Fate anche la pavimentazione del terrazzo?
+R: Sì, con impermeabilizzazione e pavimento nuovo prima di chiudere.
+
+## Casette in legno da giardino | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/casette-in-legno-da-giardino/
+Casette in legno da giardino, ricoveri attrezzi, garage e carport in legno con basamento, montaggio e verifica dei permessi in Veneto, Friuli e Lombardia.
+Titolo: Casette in legno da giardino: spazio in più, montato bene.
+Realizziamo casette in legno per attrezzi, legnaia, studio o lavanderia, garage e carport in legno, con basamento in cemento o su plinti, montaggio, guaina e, se serve, impianto elettrico. Prima verifichiamo cosa permette il Comune.
+Danova Costruzioni fornisce e monta casette in legno da giardino, ricoveri attrezzi, legnaie, garage e carport in legno in Veneto, Friuli Venezia Giulia e Lombardia, con basamento, impermeabilizzazione, impianto elettrico e verifica di titoli edilizi e distanze.
+- Tipi: Ricoveri attrezzi, studio, legnaie, garage, carport
+- Basamento: Platea in cemento o plinti
+- Finiture: Guaina, impregnante, porte e finestre
+- Permessi: Verifica con il Comune
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Molti pensano che la casetta in legno non richieda mai permessi: non è così. Le strutture piccole, amovibili e senza fondazioni stabili in molti Comuni sono edilizia libera, ma dimensioni, distanze dai confini e regolamento comunale decidono caso per caso. Verifichiamo prima di ordinare.
+La durata dipende dal basamento e dall’acqua: platea o plinti in piano, legno sollevato da terra, guaina sul tetto e grondaie. Con un impianto elettrico a norma la casetta diventa un laboratorio o uno studio.
+Per una vera casa o un ampliamento in legno vedete costruzione case e ampliamenti; per coperture aperte pergole e tettoie; per i garage in muratura box auto.
+I lavori che seguiamo:
+- Ricoveri attrezzi: Da pochi metri quadri, con porta doppia.
+- Casette multiuso: Studio, lavanderia, laboratorio, con finestre.
+- Legnaie: Aperte o semichiuse, ventilate.
+- Garage e carport: In legno lamellare, con copertura impermeabile.
+- Basamento: Platea in cemento o plinti, scavo e livellamento.
+- Impianto elettrico: Luce e prese a norma.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Spazio, terreno, accessi e regole del Comune.
+- Scelta e preventivo: Modello, misure, basamento, prezzo bloccato.
+- Basamento: Scavo, platea o plinti.
+- Montaggio: Struttura, tetto, guaina, trattamento del legno.
+D: Serve un permesso per la casetta in legno?
+R: Dipende da dimensioni, ancoraggio, distanze e regolamento del Comune: alcune sono edilizia libera, altre richiedono un titolo. Lo verifichiamo prima.
+D: Che basamento serve?
+R: Una platea in cemento o dei plinti in piano; il legno non deve toccare il terreno.
+D: Quanto dura una casetta in legno?
+R: Molti anni se è sollevata da terra, con guaina sul tetto e trattata periodicamente con impregnante.
+D: Montate anche casette comprate altrove?
+R: Sì, possiamo fare basamento e montaggio di kit acquistati dal cliente, dopo averli visti.
+D: Fate garage e carport in legno?
+R: Sì, in legno lamellare, con copertura e grondaie.
+
+## Allacciamento fognatura, fosse biologiche e vespaio | Veneto, FVG
+URL: https://danovacostruzioni.it/allacciamento-fognatura-e-fosse-biologiche/
+Allacciamento alla fognatura, fosse biologiche Imhoff, condensagrassi, reti di scarico e vespaio aerato in Veneto, Friuli e Lombardia, con pratiche.
+Titolo: Fognatura, fosse biologiche e vespaio: quello che sta sotto, fatto bene.
+Facciamo allacciamenti alla fognatura pubblica, reti di scarico esterne, fosse biologiche Imhoff e condensagrassi, pozzetti e drenaggi, e vespai aerati contro l’umidità, con scavi, ripristini e pratiche con il gestore e il Comune.
+Danova Costruzioni esegue allacciamenti alla fognatura, reti di scarico, fosse biologiche Imhoff, condensagrassi, pozzetti, drenaggi e vespai aerati con igloo in Veneto, Friuli Venezia Giulia e Lombardia, con scavi, ripristini e pratiche presso gestore del servizio idrico e Comune.
+- Allacciamenti: Fognatura pubblica, con pratica al gestore
+- Trattamento: Fosse Imhoff, condensagrassi, degrassatori
+- Reti: Tubazioni, pozzetti, drenaggi, pompe di sollevamento
+- Vespaio: Igloo ventilati sotto i pavimenti
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+L’allacciamento alla fognatura si fa con l’autorizzazione del gestore del servizio idrico e, per i lavori su strada, del Comune: prepariamo la domanda, scaviamo, posiamo tubi e pozzetti con le pendenze giuste e ripristiniamo il manto.
+Dove la fognatura non c’è, gli scarichi passano per fosse biologiche Imhoff e condensagrassi, con lo smaltimento autorizzato previsto dalle regole regionali e comunali. Una fossa vecchia o rotta inquina e puzza: si sostituisce.
+Il vespaio aerato con igloo in plastica crea una camera d’aria sotto il pavimento del piano terra e ferma l’umidità dal terreno: si fa quando si rifà il pavimento, spesso con il risanamento dei muri. Per gli scavi grandi vedete demolizioni e scavi.
+I lavori che seguiamo:
+- Allacciamento in fognatura: Domanda, scavo, tubi, pozzetto d’ispezione, ripristino.
+- Fosse biologiche Imhoff: Fornitura, posa e sostituzione delle vecchie fosse.
+- Condensagrassi: Per gli scarichi della cucina, anche per ristoranti.
+- Reti di scarico e drenaggi: Acque nere e bianche separate, pozzetti, pompe di sollevamento.
+- Vespaio aerato: Igloo ventilati e massetto, sotto pavimenti nuovi.
+- Riparazioni: Tubi rotti o intasati, cedimenti, radici.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Reti esistenti, quote, punto di allacciamento.
+- Pratiche e preventivo: Domande al gestore e al Comune, prezzo bloccato.
+- Scavo e posa: Tubi, pozzetti, fosse, prove di tenuta.
+- Ripristino: Rinterro, pavimentazione, documenti finali.
+D: Chi autorizza l’allacciamento alla fognatura?
+R: Il gestore del servizio idrico della vostra zona; per i lavori su suolo pubblico serve anche il Comune. Prepariamo noi le domande.
+D: La fossa biologica va svuotata?
+R: Sì, periodicamente, da ditte autorizzate allo smaltimento. Se è rotta o sottodimensionata va sostituita.
+D: Il vespaio aerato si può fare in una casa esistente?
+R: Sì, demolendo il pavimento del piano terra: si scava, si posano gli igloo e si rifà massetto e pavimento.
+D: Le acque piovane vanno in fognatura?
+R: Dipende dal regolamento del gestore e del Comune: spesso vanno separate o disperse nel terreno. Lo verifichiamo.
+D: Fate anche lo scavo per la piscina o il box?
+R: Sì, con i nostri mezzi; vedete demolizioni e scavi e piscine e box auto.
+
+## Ricerca perdite acqua senza rompere | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/ricerca-perdite-acqua/
+Ricerca perdite d’acqua con termocamera, gas tracciante e geofono in case e condomini di Veneto, Friuli e Lombardia. Riparazione e relazione tecnica.
+Titolo: Ricerca perdite acqua: trovare il punto senza rompere tutto.
+Troviamo le perdite d’acqua nascoste con termocamera, gas tracciante e geofono, apriamo solo dove serve, ripariamo e ripristiniamo. Con relazione tecnica per l’assicurazione o il condominio.
+Danova Costruzioni esegue la ricerca perdite d’acqua non distruttiva (termocamera, gas tracciante, geofono, prove di pressione) in case, condomini e attività in Veneto, Friuli Venezia Giulia e Lombardia, poi ripara la tubazione e ripristina muri e pavimenti, con relazione per l’assicurazione.
+- Strumenti: Termocamera, gas tracciante, geofono, prove di pressione
+- Dove: Impianti idrici, riscaldamento, scarichi, terrazzi
+- Dopo: Riparazione e ripristino
+- Documenti: Relazione per assicurazione e condominio
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+I segnali di una perdita nascosta: bolletta più alta, contatore che gira con i rubinetti chiusi, macchie sul soffitto del vicino, pressione della caldaia che cala, piastrelle che si gonfiano. Prima di rompere bisogna sapere dove.
+Con la termocamera si vedono le zone umide o i tubi caldi che perdono; il gas tracciante (una miscela innocua) esce dal punto rotto e si rileva in superficie; il geofono ascolta il rumore dell’acqua. Così si apre una sola piastrella invece di mezzo bagno.
+Non tutte le macchie sono perdite di tubi: possono essere infiltrazioni dal tetto o dal terrazzo, o condensa. In quei casi vedete muffa e infiltrazioni e impermeabilizzazioni. Per i guasti urgenti chiamate l’idraulico.
+I lavori che seguiamo:
+- Termocamera: Mappa delle zone umide e dei tubi caldi.
+- Gas tracciante: Individua il punto esatto anche sotto i pavimenti.
+- Geofono: Ascolta la perdita nelle tubazioni in pressione.
+- Prove di pressione: Verifica di quale circuito perde.
+- Riparazione: Apertura mirata, sostituzione del tratto, ripristino.
+- Relazione tecnica: Foto e descrizione per assicurazione e condominio.
+Dalla chiamata al lavoro finito:
+- Chiamata: Ci descrivete i sintomi; vi diciamo cosa chiudere subito.
+- Ricerca strumentale: Individuazione del punto con gli strumenti.
+- Riparazione: Apertura mirata e sostituzione del tratto rotto.
+- Ripristino e relazione: Muri e pavimenti sistemati, documenti per la pratica.
+D: Come capisco se ho una perdita nascosta?
+R: Chiudete tutti i rubinetti e guardate il contatore: se gira, c’è una perdita. Altri segnali sono bollette alte, macchie e pressione della caldaia che scende.
+D: Bisogna rompere il pavimento?
+R: Solo nel punto trovato con gli strumenti: di solito una piastrella o poco più, non tutto il bagno.
+D: L’assicurazione paga la ricerca guasto?
+R: Molte polizze casa e condominiali coprono ricerca del guasto e danni da acqua. Vi lasciamo la relazione tecnica per la pratica.
+D: Cercate perdite anche nel riscaldamento a pavimento?
+R: Sì, con termocamera e prove di pressione sui circuiti.
+D: La macchia sul soffitto è una perdita o un’infiltrazione?
+R: Lo capiamo con le misure: può essere un tubo del piano di sopra, il terrazzo, il tetto o la condensa.
