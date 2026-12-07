@@ -1,0 +1,33 @@
+# Dopo ogni push su main avvisa Bing (IndexNow) delle sole pagine cambiate.
+# Non serve nessun segreto: la chiave e' il file pubblico nella radice del sito.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+      - name: Avvisa Bing
+        env:
+          PRIMA: ${{ github.event.before }}
+        run: |
+          sleep 180   # aspetta che GitHub Pages abbia pubblicato
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          host = "danovacostruzioni.it"; key = "7d3f9a2c6e1b4f08a5c9d2e7b3f6a1c4"
+          sm = set(re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read()))
+          r = subprocess.run(["git", "diff", "--name-only", os.environ["PRIMA"], "HEAD"], capture_output=True, text=True)
+          if r.returncode: print("Confronto non possibile:", r.stderr[:200]); urls = sorted(sm)
+          else: urls = [u for u in ("https://%s/%s" % (host, f[:-len("index.html")]) for f in r.stdout.splitlines() if f.endswith("index.html")) if u in sm]
+          if not urls: print("Nessuna pagina cambiata"); raise SystemExit
+          b = json.dumps({"host": host, "key": key, "keyLocation": "https://%s/%s.txt" % (host, key), "urlList": urls}).encode()
+          q = urllib.request.Request("https://api.indexnow.org/indexnow", data=b, headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(q, timeout=30) as x: print("IndexNow", x.status, len(urls), "URL")
+          PY
