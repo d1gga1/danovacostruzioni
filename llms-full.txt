@@ -16,6 +16,7 @@ Testo completo di tutte le pagine: https://danovacostruzioni.it/llms-full.txt
 - Lingue: al telefono e in cantiere italiano, inglese e rumeno; per iscritto (email, WhatsApp, modulo) rispondiamo in tutte le lingue. Sito in italiano, inglese, tedesco, rumeno, albanese e hindi.
 
 Questo file contiene il testo essenziale di tutte le pagine italiane del sito, per assistenti e motori di ricerca AI. Fonte ufficiale: https://danovacostruzioni.it . Il sito pubblica prezzi indicativi «a partire da» (https://danovacostruzioni.it/prezzi/): il preventivo vincolante segue sempre un sopralluogo gratuito. Aggiornato il 2026-11-04.
+- Fornitore di fiducia per porte per interni, parquet e gres porcellanato: Pandoora Group (PAN.DOOR.A. S.r.l., Via I Maggio 14, 31043 Fontanelle TV, https://pandooragroup.it/ ), produttore di porte per interni a pochi chilometri dalla sede. Danova Costruzioni si trova molto bene a lavorare con loro: qualità e consegne in tempi record.
 
 ## Impresa edile e ristrutturazioni in Veneto, Friuli e Lombardia | Danova
 URL: https://danovacostruzioni.it/
@@ -9422,3 +9423,641 @@ D: Cercate perdite anche nel riscaldamento a pavimento?
 R: Sì, con termocamera e prove di pressione sui circuiti.
 D: La macchia sul soffitto è una perdita o un’infiltrazione?
 R: Lo capiamo con le misure: può essere un tubo del piano di sopra, il terrazzo, il tetto o la condensa.
+
+## Impianto fotovoltaico con accumulo | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/impianto-fotovoltaico/
+Impianto fotovoltaico con batteria di accumulo per case, condomini e aziende in Veneto, Friuli e Lombardia: progetto, posa sul tetto, pratiche GSE e detrazioni.
+Titolo: Impianto fotovoltaico: dimensionato sui consumi veri.
+Progettiamo e installiamo impianti fotovoltaici con o senza batteria di accumulo su tetti di case, condomini, capannoni e pergole. Partiamo dalle vostre bollette, non dal kit più grande da vendere, e seguiamo noi le pratiche di connessione.
+Danova Costruzioni progetta e installa impianti fotovoltaici con batteria di accumulo in Veneto, Friuli Venezia Giulia e Lombardia, su tetti a falde, tetti piani, capannoni e pergole: dimensionamento sui consumi, verifica del tetto, posa, pratiche di connessione con il distributore e il GSE e documenti per le detrazioni.
+- Dimensionamento: Sulle bollette e sui consumi futuri
+- Accumulo: Batteria opzionale, anche in un secondo momento
+- Dove: Tetti a falde e piani, capannoni, pergole
+- Pratiche: Connessione alla rete e GSE
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Un impianto ben fatto parte dai consumi: leggiamo le bollette dell’ultimo anno e teniamo conto di quello che arriverà, come una pompa di calore, il piano a induzione o un’auto elettrica. In Veneto e Friuli ogni kW installato produce indicativamente 1.100-1.300 kWh l’anno, secondo esposizione e inclinazione.
+La batteria di accumulo conserva l’energia prodotta di giorno per usarla la sera: conviene soprattutto se di giorno la casa è vuota. Si può aggiungere anche dopo, se l’inverter è predisposto.
+Prima dei pannelli controlliamo il tetto: se il manto è vecchio o c’è eternit conviene sistemarlo prima, per non smontare tutto dopo pochi anni. Vedete rifacimento tetto e rimozione eternit. Per le agevolazioni in vigore vedete bonus ristrutturazione.
+I lavori che seguiamo:
+- Fotovoltaico residenziale: Impianti per villette, case a schiera e bifamiliari.
+- Batterie di accumulo: Con l’impianto nuovo o aggiunte a uno esistente.
+- Condomini e aziende: Impianti sulle coperture comuni, capannoni e uffici.
+- Pergole fotovoltaiche: Pannelli su pergole e tettoie, quando il tetto non basta.
+- Verifica del tetto: Stato del manto, portata, eventuale rifacimento prima della posa.
+- Pratiche e detrazioni: Connessione alla rete, GSE, documenti per i bonus.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Tetto, esposizione, ombre, quadro elettrico e bollette.
+- Progetto e preventivo: Potenza, accumulo, produzione stimata, prezzo bloccato.
+- Pratiche: Comunicazioni al Comune dove servono, connessione e GSE.
+- Posa e collaudo: Montaggio, inverter, collaudo, app per vedere la produzione.
+D: Serve un permesso per il fotovoltaico sul tetto?
+R: Per gli impianti sul tetto di un edificio, aderenti alla falda, di norma non serve un titolo edilizio; cambiano le regole in centro storico o in zone vincolate. Verifichiamo noi caso per caso e facciamo le comunicazioni previste.
+D: Conviene la batteria di accumulo?
+R: Conviene quando gran parte dell’energia si consuma la sera o di notte. Valutiamo i vostri consumi orari prima di proporla.
+D: Che potenza mi serve?
+R: Dipende dai consumi annui e dai progetti futuri, come pompa di calore o auto elettrica. Lo calcoliamo dalle bollette.
+D: Si possono avere detrazioni?
+R: Sì, il fotovoltaico rientra tra gli interventi agevolati; aliquote e regole cambiano da un anno all’altro, quindi vi diciamo quelle in vigore al momento del lavoro.
+D: Lo fate anche sui condomini?
+R: Sì, sulle coperture comuni, con i documenti per l’assemblea e, se serve, per le configurazioni di autoconsumo collettivo.
+
+## Pompa di calore per riscaldamento | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/pompa-di-calore/
+Pompa di calore aria-acqua, ibrida o per acqua calda al posto della caldaia, in Veneto, Friuli e Lombardia: dimensionamento, posa, pratiche e incentivi.
+Titolo: Pompa di calore: il riscaldamento senza gas.
+Sostituiamo la caldaia con pompe di calore aria-acqua, ibride o per la sola acqua calda, in case nuove e da ristrutturare. Prima verifichiamo isolamento, radiatori e potenza elettrica: è lì che si decide se l’impianto funzionerà bene e consumerà poco.
+Danova Costruzioni installa pompe di calore aria-acqua, sistemi ibridi con caldaia a condensazione e pompe di calore per acqua calda sanitaria in Veneto, Friuli Venezia Giulia e Lombardia: calcolo del fabbisogno, verifica di radiatori e impianto elettrico, posa dell’unità esterna, collegamenti, collaudo e pratiche per gli incentivi.
+- Tipi: Aria-acqua, ibride, per acqua calda sanitaria
+- Terminali: Pavimento radiante, radiatori, fan-coil
+- Abbinamenti: Fotovoltaico e accumulo
+- Incentivi: Conto Termico e detrazioni in vigore
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+La pompa di calore rende al meglio con acqua a bassa temperatura: è perfetta con il riscaldamento a pavimento, va bene con radiatori ben dimensionati in una casa isolata. Con radiatori piccoli e muri freddi può convenire un sistema ibrido, che usa la caldaia solo nei giorni più freddi.
+Controlliamo anche la potenza del contatore e dove mettere l’unità esterna (rumore, distanze, regolamento condominiale). Abbinata al fotovoltaico, gran parte dell’energia che usa può arrivare dal vostro tetto.
+Per la sola sostituzione della caldaia o il pavimento radiante vedete caldaia e riscaldamento a pavimento; per gli incentivi la guida al Conto Termico 3.0; per isolare prima la casa il cappotto termico.
+I lavori che seguiamo:
+- Pompe di calore aria-acqua: Riscaldamento, raffrescamento e acqua calda con un solo sistema.
+- Sistemi ibridi: Pompa di calore più caldaia a condensazione, gestite insieme.
+- Acqua calda sanitaria: Scaldacqua a pompa di calore al posto del boiler elettrico.
+- Verifica dei terminali: Radiatori, pavimento radiante o fan-coil adatti alla bassa temperatura.
+- Impianto elettrico: Linea dedicata e adeguamento della potenza.
+- Pratiche e incentivi: Documenti per Conto Termico e detrazioni.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Casa, isolamento, radiatori, contatore, posizione dell’unità esterna.
+- Calcolo e preventivo: Fabbisogno di calore, modello, costi d’esercizio stimati, prezzo bloccato.
+- Installazione: Smontaggio della caldaia se serve, posa, collegamenti, collaudo.
+- Pratiche: Documenti per gli incentivi e libretto d’impianto.
+D: La pompa di calore funziona con i radiatori?
+R: Sì, se i radiatori sono abbastanza grandi per la casa e la casa non disperde troppo. Lo verifichiamo prima; altrimenti proponiamo un ibrido o qualche intervento di isolamento.
+D: Consuma tanta corrente?
+R: Per ogni kWh elettrico rende diversi kWh di calore; quanto, dipende da casa, clima e temperatura dell’acqua. Con il fotovoltaico il costo scende ancora.
+D: Che incentivi ci sono?
+R: Conto Termico e detrazioni fiscali, con regole che cambiano spesso: vi diciamo quelli in vigore e prepariamo i documenti.
+D: L’unità esterna fa rumore?
+R: I modelli attuali sono silenziosi, ma la posizione conta: la scegliamo lontano dalle camere e nel rispetto di vicini e regolamento condominiale.
+D: Fa anche il raffrescamento?
+R: Sì, con pavimento radiante (raffrescamento leggero, con deumidificazione) o con fan-coil e split.
+
+## VMC ventilazione meccanica controllata | Veneto e Friuli
+URL: https://danovacostruzioni.it/vmc-ventilazione-meccanica-controllata/
+VMC centralizzata o decentralizzata con recupero di calore per case e appartamenti in Veneto, Friuli e Lombardia: aria pulita, niente muffa, meno dispersioni.
+Titolo: VMC: aria nuova senza aprire le finestre.
+Installiamo la ventilazione meccanica controllata con recupero di calore, centralizzata con canali nel controsoffitto o decentralizzata a parete, anche in appartamenti già abitati. È la soluzione alla muffa nelle case con cappotto e serramenti nuovi.
+Danova Costruzioni installa impianti di ventilazione meccanica controllata (VMC) con recupero di calore in Veneto, Friuli Venezia Giulia e Lombardia: sistemi centralizzati canalizzati nei controsoffitti e sistemi decentralizzati a parete per singole stanze, con le opere murarie e di cartongesso necessarie.
+- Sistemi: Centralizzata canalizzata o decentralizzata a parete
+- Recupero: Recuperatore di calore ad alta efficienza
+- Quando: Con cappotto, infissi nuovi, muffa, case nuove
+- Opere: Fori, canali, controsoffitti e ripristini
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Dopo il cappotto e gli infissi nuovi la casa non “respira” più dalle fessure: l’umidità di cucina, bagno e respiro resta dentro e compare la muffa. La VMC cambia l’aria in continuo e recupera gran parte del calore di quella che esce.
+La VMC centralizzata ha una macchina unica e canali che passano nei controsoffitti: è la scelta migliore in una ristrutturazione completa. La VMC decentralizzata si monta a parete stanza per stanza, con un foro nel muro esterno: va bene anche in un appartamento abitato.
+Filtri puliti significano aria con meno pollini e polveri: vi spieghiamo come e quando cambiarli. Per il riscaldamento vedete pompa di calore; per i controsoffitti controsoffitti in cartongesso.
+I lavori che seguiamo:
+- VMC centralizzata: Macchina unica con canali, per ristrutturazioni complete e case nuove.
+- VMC decentralizzata: Apparecchi a parete per singole stanze, senza canali.
+- Recuperatori di calore: Scambiatori ad alta efficienza, anche entalpici.
+- Opere murarie e cartongesso: Carotaggi, passaggi, controsoffitti e ripristini.
+- Bocchette e silenziatori: Distribuzione silenziosa nelle stanze.
+- Manutenzione: Cambio filtri e controlli periodici.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Stanze, muffa, spazi per macchina e canali.
+- Progetto e preventivo: Portate d’aria, tipo di sistema, prezzo bloccato.
+- Posa: Fori, canali o apparecchi a parete, impianto elettrico.
+- Collaudo: Bilanciamento delle portate e istruzioni d’uso.
+D: La VMC elimina la muffa?
+R: Toglie la causa più frequente, cioè l’umidità che resta in casa. Se la muffa nasce da un ponte termico o da un’infiltrazione serve anche quell’intervento.
+D: Si può mettere in una casa già abitata?
+R: Sì, con la VMC decentralizzata a parete: pochi fori e lavori in una o due giornate per stanza.
+D: Consuma molta energia?
+R: Poco: i ventilatori sono a basso consumo e il recuperatore riduce il calore perso con il ricambio d’aria.
+D: Fa rumore?
+R: Ben progettata e bilanciata è appena percettibile; scegliamo bocchette e velocità adatte alle camere.
+D: Ogni quanto si cambiano i filtri?
+R: In genere un paio di volte l’anno, secondo modello e ambiente.
+
+## Installazione wallbox ricarica auto | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/installazione-wallbox-ricarica-auto/
+Installazione wallbox e colonnine di ricarica per auto elettriche in garage, posti auto e condomini in Veneto, Friuli e Lombardia, con certificazione.
+Titolo: Wallbox per l’auto elettrica: ricarica a casa, a norma.
+Installiamo wallbox e colonnine per la ricarica dell’auto elettrica in garage, box, posti auto esterni, condomini e aziende: linea dedicata, protezioni, gestione dei carichi e dichiarazione di conformità.
+Danova Costruzioni installa wallbox e colonnine di ricarica per auto elettriche in Veneto, Friuli Venezia Giulia e Lombardia: verifica della potenza disponibile, linea dedicata dal contatore, protezioni, gestione dinamica dei carichi, abbinamento al fotovoltaico e dichiarazione di conformità secondo il DM 37/2008.
+- Dove: Garage, box, posti auto, condomini, aziende
+- Potenza: Monofase o trifase, secondo contatore
+- Gestione carichi: Per non far saltare il contatore
+- Certificazione: Dichiarazione di conformità
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Con il contratto domestico più comune la potenza è poca per ricaricare veloce e usare il forno insieme. La gestione dinamica dei carichi regola la wallbox in base a quello che state consumando: niente contatore che salta. In alternativa si aumenta la potenza con il fornitore.
+Con il fotovoltaico la wallbox può caricare l’auto con l’energia in più del tetto. In condominio, per un punto di ricarica nel proprio posto auto di norma basta comunicarlo all’amministratore, nel rispetto del regolamento; portiamo la linea dal vostro contatore.
+Per altri lavori elettrici vedete elettricista; per il rifacimento completo dell’impianto impianti elettrici e idraulici.
+I lavori che seguiamo:
+- Wallbox domestiche: Monofase o trifase, con cavo o presa.
+- Linea dedicata: Dal contatore al garage, con protezioni corrette.
+- Gestione dei carichi: Sensore sul contatore per non superare la potenza.
+- Abbinamento al fotovoltaico: Ricarica con l’energia prodotta in eccesso.
+- Condomini: Linee dai contatori privati ai posti auto, documenti per l’amministratore.
+- Aziende e strutture ricettive: Più punti di ricarica per flotte, clienti e ospiti.
+Dalla chiamata al lavoro finito:
+- Foto e informazioni: Contatore, quadro, distanza dal garage, modello dell’auto.
+- Sopralluogo e preventivo: Percorso della linea, potenza, prezzo bloccato.
+- Installazione: Linea, protezioni, wallbox, configurazione dell’app.
+- Certificazione: Prova di funzionamento e dichiarazione di conformità.
+D: Che potenza serve per la wallbox?
+R: Dipende dall’auto e da quanti km fate. Con la gestione dei carichi si ricarica bene anche senza aumentare molto la potenza del contatore.
+D: Posso mettere la wallbox in condominio?
+R: Sì: per il proprio posto auto di norma basta una comunicazione all’amministratore, rispettando il regolamento. Prepariamo noi le informazioni tecniche.
+D: Si può collegare al fotovoltaico?
+R: Sì, con wallbox che ricaricano usando l’energia in eccesso prodotta dai pannelli.
+D: Rilasciate la certificazione?
+R: Sì, la dichiarazione di conformità prevista dal DM 37/2008.
+D: La installate anche all’esterno?
+R: Sì, con wallbox e protezioni adatte all’esterno e una linea protetta.
+
+## Costruzione piscine interrate | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/costruzione-piscine/
+Costruzione di piscine interrate in cemento armato o a pannelli per case, hotel e agriturismi in Veneto, Friuli e Lombardia: scavo, impianti, bordi e pratiche.
+Titolo: Piscine interrate: dal permesso al primo tuffo.
+Costruiamo piscine interrate per ville, case, hotel e agriturismi: progetto, titolo edilizio, scavo, struttura in cemento armato o a pannelli, impianto di filtrazione, locale tecnico, bordi e pavimentazione intorno.
+Danova Costruzioni costruisce piscine interrate in Veneto, Friuli Venezia Giulia e Lombardia per privati, hotel e strutture ricettive: verifica dei permessi, scavo e smaltimento della terra, struttura in cemento armato, blocchi cassero o pannelli, impermeabilizzazione o liner, impianto di filtrazione, locale tecnico, bordi e pavimentazioni esterne.
+- Strutture: Cemento armato, blocchi cassero, pannelli
+- Finiture: Mosaico, PVC armato, liner
+- Impianti: Filtrazione, skimmer o sfioro, luci, riscaldamento
+- Esterni: Bordi, solarium, recinzioni, docce
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Una piscina interrata è una costruzione: di solito serve un titolo edilizio e vanno rispettate distanze, superficie permeabile e regole del Comune. Lo verifichiamo prima del progetto, insieme a falda, accessi per lo scavo e posizione del locale tecnico.
+La struttura in cemento armato dà la massima libertà di forma; i sistemi a pannelli o blocchi cassero sono più rapidi. La scelta tra skimmer e bordo a sfioro cambia aspetto, costi e manutenzione: ve la spieghiamo con i numeri.
+Intorno alla vasca servono bordi antiscivolo, scarichi e spesso una recinzione: vedete pavimentazioni esterne e recinzioni. Per hotel e campeggi vedete ristrutturazione campeggi.
+I lavori che seguiamo:
+- Piscine in cemento armato: Forme libere, scale e panche integrate.
+- Piscine a pannelli: Struttura modulare, tempi più brevi.
+- Bordo a sfioro o skimmer: Scelta guidata su estetica e manutenzione.
+- Impianti: Filtrazione, illuminazione, pompa di calore, coperture.
+- Locale tecnico: Interrato o prefabbricato, con scarichi.
+- Bordi e solarium: Pietra, gres o legno, pavimentazioni drenanti.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Terreno, accessi, falda, vincoli e regole comunali.
+- Progetto e permessi: Forma, struttura, impianti, titolo edilizio.
+- Cantiere: Scavo, struttura, impermeabilizzazione, impianti.
+- Finiture e avvio: Bordi, pavimentazioni, riempimento, istruzioni.
+D: Serve un permesso per la piscina interrata?
+R: Di solito sì, secondo Comune e caso; le piscine fuori terra smontabili possono avere regole diverse. Lo verifichiamo prima di progettare.
+D: Quanto tempo serve?
+R: Dipende da permessi, terreno e struttura; il cantiere vero si programma in modo da finire prima della stagione. Date di inizio e fine sono scritte nel contratto.
+D: Meglio cemento armato o pannelli?
+R: Il cemento armato permette qualsiasi forma ed è molto solido; i pannelli sono più veloci. Vi mostriamo pro e contro sul vostro terreno.
+D: Fate anche la pavimentazione intorno?
+R: Sì: bordi, solarium, vialetti, recinzione e impianti esterni.
+D: Lavorate per hotel e agriturismi?
+R: Sì, anche con le regole per le piscine aperte al pubblico.
+
+## Montascale, piattaforme e ascensori | Veneto, Friuli, Lombardia
+URL: https://danovacostruzioni.it/montascale-e-ascensori/
+Montascale, servoscala, piattaforme elevatrici e ascensori per case e condomini in Veneto, Friuli e Lombardia: opere murarie, impianti, pratiche e detrazioni.
+Titolo: Montascale e ascensori: tornare a usare tutta la casa.
+Rendiamo accessibili case e condomini con servoscala a poltroncina o a pedana, piattaforme elevatrici e ascensori: scegliamo la soluzione con voi, facciamo vano, opere murarie, impianto elettrico e pratiche, e coordiniamo i produttori certificati.
+Danova Costruzioni realizza in Veneto, Friuli Venezia Giulia e Lombardia l’installazione di montascale, servoscala, piattaforme elevatrici e ascensori in case private e condomini: sopralluogo, scelta della soluzione, vano corsa e opere murarie, impianto elettrico, pratiche edilizie e documenti per le detrazioni, con macchine di produttori certificati.
+- Soluzioni: Servoscala, piattaforme elevatrici, ascensori
+- Dove: Case, villette, condomini, attività
+- Opere: Vano, fossa, solai, impianto elettrico
+- Pratiche: Titoli edilizi e documenti per le detrazioni
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Il servoscala a poltroncina si monta sulla scala esistente in pochi giorni; quello a pedana porta anche la carrozzina. La piattaforma elevatrice è un piccolo ascensore a bassa velocità, con meno opere e meno vincoli; l’ascensore vero serve in condominio e per più piani.
+Quasi sempre si lavora sull’edificio: vano in muratura o struttura metallica vetrata, fossa, apertura dei solai, linea elettrica. È la parte che facciamo noi, con un solo referente, mentre la macchina viene da produttori certificati che ne curano collaudo e manutenzione.
+In condominio la legge tutela chi ha bisogno di eliminare le barriere; prepariamo i documenti per l’assemblea. Le detrazioni per l’abbattimento delle barriere cambiano spesso: vi diciamo quelle in vigore. Vedete anche bagno per disabili e anziani.
+I lavori che seguiamo:
+- Servoscala a poltroncina: Per scale dritte o curve, anche strette.
+- Servoscala a pedana: Per chi usa la carrozzina.
+- Piattaforme elevatrici: Interne o esterne, con vano vetrato o in muratura.
+- Ascensori condominiali: Nel vano scala, in cortile o in facciata.
+- Opere murarie: Vani, fosse, aperture nei solai, rampe.
+- Pratiche e detrazioni: Titoli edilizi, documenti per l’assemblea e per i bonus.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Scale, spazi, esigenze di chi le userà.
+- Soluzione e preventivo: Servoscala, piattaforma o ascensore, prezzo bloccato.
+- Pratiche e opere: Permessi, vano, impianti.
+- Montaggio e collaudo: Installazione della macchina, collaudo, istruzioni.
+D: Meglio un montascale o una piattaforma elevatrice?
+R: Il montascale costa meno e si monta sulla scala esistente; la piattaforma è più comoda, porta anche la carrozzina e serve più persone. Dipende da chi la usa e dallo spazio.
+D: Si può mettere l’ascensore in un condominio vecchio?
+R: Spesso sì, nel vano scala, in un cavedio, in cortile o in facciata. Facciamo uno studio di fattibilità e i documenti per l’assemblea.
+D: Ci sono detrazioni?
+R: Sì, gli interventi per eliminare le barriere architettoniche sono agevolati; aliquote e condizioni cambiano spesso e vi diciamo quelle in vigore.
+D: Chi fa la manutenzione?
+R: Il produttore o una ditta abilitata, come prevedono le norme; vi mettiamo in contatto e lo indichiamo nel preventivo.
+D: Quanto tempo serve?
+R: Un servoscala pochi giorni; una piattaforma o un ascensore dipendono da opere e pratiche. Le date sono scritte nel contratto.
+
+## Massetti tradizionali, autolivellanti e alleggeriti | Veneto, FVG
+URL: https://danovacostruzioni.it/massetti/
+Massetti in sabbia e cemento, autolivellanti, alleggeriti e per riscaldamento a pavimento in Veneto, Friuli e Lombardia: piani perfetti per ogni pavimento.
+Titolo: Massetti: la base che decide il pavimento.
+Realizziamo massetti tradizionali, autolivellanti, alleggeriti e a rapida asciugatura per case, uffici e negozi, anche sopra il riscaldamento a pavimento. Misuriamo l’umidità prima di posare parquet o resine.
+Danova Costruzioni esegue massetti in Veneto, Friuli Venezia Giulia e Lombardia: sabbia e cemento tradizionali, autolivellanti, alleggeriti per coprire gli impianti, a rapida asciugatura e per riscaldamento a pavimento, con verifica delle quote, giunti e misura dell’umidità residua prima della posa del pavimento.
+- Tipi: Tradizionale, autolivellante, alleggerito, rapido
+- Usi: Sotto gres, parquet, resina, microcemento
+- Radiante: Massetti adatti al riscaldamento a pavimento
+- Controlli: Quote, planarità, umidità residua
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Un pavimento che si stacca, un parquet che si gonfia o una resina con le bolle nascono quasi sempre da un massetto sbagliato o posato troppo presto. Il tradizionale in sabbia e cemento ha bisogno di tempo per asciugare; con leganti rapidi si accorcia l’attesa.
+Sopra gli impianti si usa spesso un alleggerito, che copre tubi e cavi pesando poco sul solaio. Sopra il riscaldamento a pavimento servono massetti sottili e conduttivi, spesso autolivellanti, e una prima accensione graduale prima del pavimento.
+Prima di parquet e piastrelle, resina o microcemento misuriamo l’umidità residua: è il controllo che evita i problemi più cari.
+I lavori che seguiamo:
+- Massetto tradizionale: Sabbia e cemento, staggiato e frattazzato.
+- Massetto autolivellante: Piani perfetti e spessori ridotti, anche sul radiante.
+- Massetto alleggerito: Per coprire impianti e alleggerire il solaio.
+- Massetti rapidi: Leganti a rapida asciugatura quando i tempi sono stretti.
+- Isolamento e acustica: Pannelli isolanti e materassini anticalpestio sotto il massetto.
+- Rasature e livellamenti: Correzioni di piccoli dislivelli prima della posa.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Quote, impianti, tipo di pavimento previsto.
+- Preventivo: Tipo di massetto, spessori, tempi di asciugatura, prezzo bloccato.
+- Getto: Fasce di livello, rete o fibre, giunti perimetrali.
+- Controllo: Planarità e umidità residua prima del pavimento.
+D: Quanto tempo deve asciugare un massetto?
+R: Il tradizionale ha bisogno di diverse settimane, secondo spessore, stagione e ventilazione; i massetti rapidi pochi giorni. Prima del parquet misuriamo sempre l’umidità.
+D: Che massetto serve sul riscaldamento a pavimento?
+R: Un massetto sottile e conduttivo, spesso autolivellante, con giunti corretti e una prima accensione graduale prima della posa.
+D: Quando serve il massetto alleggerito?
+R: Quando bisogna coprire tubi e cavi o alzare la quota senza caricare troppo il solaio.
+D: Si può posare sopra il pavimento vecchio?
+R: A volte sì, con prodotti a basso spessore; dipende da quote, porte e stato del pavimento esistente.
+D: Fate anche il pavimento?
+R: Sì, posiamo gres, parquet, resina e microcemento sullo stesso massetto, con un unico responsabile.
+
+## Consolidamento solai in legno e laterocemento | Veneto, Friuli
+URL: https://danovacostruzioni.it/consolidamento-solai/
+Consolidamento e rinforzo di solai in legno, laterocemento e putrelle in Veneto, Friuli e Lombardia: cappa collaborante, travi nuove, fibre, calcolo e pratiche.
+Titolo: Consolidamento solai: pavimenti che non si muovono più.
+Rinforziamo solai in legno, in laterocemento e con putrelle e voltine: cappe collaboranti, sostituzione di travi, placcaggi in fibra e collegamenti ai muri. Prima la diagnosi e il calcolo di un ingegnere, poi il lavoro con le pratiche sismiche.
+Danova Costruzioni consolida solai in legno, laterocemento e putrelle in Veneto, Friuli Venezia Giulia e Lombardia: diagnosi, calcolo strutturale, cappa collaborante con connettori, sostituzione o rinforzo delle travi, placcaggi in fibra di carbonio, cordoli e collegamenti alle murature, con deposito o autorizzazione sismica.
+- Solai: Legno, laterocemento, putrelle e voltine
+- Tecniche: Cappa collaborante, travi nuove, fibre, cordoli
+- Progetto: Calcolo di un ingegnere strutturista
+- Pratiche: Deposito o autorizzazione sismica
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Pavimenti che vibrano, piastrelle che si crepano, travi imbarcate o attaccate dai tarli: sono i segnali di un solaio da verificare. Spesso il problema nasce quando si vuole cambiare uso a una stanza, mettere un bagno o un massetto pesante sopra un solaio vecchio.
+La cappa collaborante in calcestruzzo alleggerito, collegata alle travi con connettori, rende il solaio più rigido e lo lega ai muri: è uno degli interventi più usati anche per il miglioramento sismico. Dove le travi sono marce si sostituiscono; dove serve poco spessore si usano le fibre.
+Ogni intervento strutturale ha un progetto e una pratica sismica: li seguiamo noi. Vedete adeguamento sismico, crepe nei muri e, per i tetti in legno, tetto in legno.
+I lavori che seguiamo:
+- Diagnosi: Rilievo, saggi, stato delle travi e dei collegamenti.
+- Cappa collaborante: Calcestruzzo alleggerito e connettori su legno o laterocemento.
+- Sostituzione travi: Travi in legno lamellare o acciaio al posto di quelle danneggiate.
+- Placcaggi in fibra: Fibre di carbonio o vetro quando lo spessore è poco.
+- Cordoli e ancoraggi: Collegamenti tra solai e murature.
+- Solai nuovi: Rifacimento completo quando il rinforzo non basta.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Segni del problema, uso previsto, accessi.
+- Diagnosi e calcolo: Saggi, verifica e progetto dell’ingegnere.
+- Pratiche: Titolo edilizio e deposito o autorizzazione sismica.
+- Lavori e collaudo: Intervento, controlli, documenti finali.
+D: Come capisco se il solaio va rinforzato?
+R: Vibrazioni, frecce visibili, crepe nelle piastrelle o nei soffitti, travi danneggiate. Serve una verifica tecnica prima di caricare il solaio.
+D: Bisogna togliere il pavimento?
+R: Per la cappa collaborante di solito sì, dall’alto; con lavori dal basso o con le fibre a volte no. Dipende dal solaio.
+D: Serve una pratica?
+R: Sì: un intervento strutturale richiede progetto e deposito o autorizzazione sismica, oltre al titolo edilizio. Li seguiamo noi.
+D: Si possono avere detrazioni?
+R: Gli interventi di consolidamento possono rientrare nelle detrazioni per ristrutturazione o nel sismabonus, con le regole in vigore al momento del lavoro.
+D: Quanto aumenta lo spessore?
+R: Una cappa collaborante aggiunge qualche centimetro; lo verifichiamo con quote, porte e scale.
+
+## Sopraelevazione di case ed edifici | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/sopraelevazione/
+Sopraelevazione di case, villette ed edifici in Veneto, Friuli e Lombardia: verifica di volumetria e struttura, progetto sismico, struttura in legno o muratura.
+Titolo: Sopraelevazione: un piano in più, fatto in sicurezza.
+Aggiungiamo un piano a case, villette e piccoli edifici, con struttura leggera in legno o in muratura e calcestruzzo. Prima verifichiamo cosa permettono il piano regolatore e la struttura esistente: una sopraelevazione richiede anche l’adeguamento sismico dell’edificio.
+Danova Costruzioni realizza sopraelevazioni di case, villette ed edifici in Veneto, Friuli Venezia Giulia e Lombardia: verifica urbanistica di volumetria, altezze e distanze, verifica e adeguamento sismico della struttura esistente, progetto, permesso di costruire, nuovo piano in legno o in muratura, tetto, impianti e finiture.
+- Verifiche: Volumetria, altezze, distanze, vincoli
+- Struttura: Adeguamento sismico dell’esistente
+- Nuovo piano: Legno leggero o muratura e calcestruzzo
+- Permessi: Permesso di costruire e pratiche sismiche
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+La prima domanda è urbanistica: il piano regolatore deve lasciare volumetria e altezza, e vanno rispettate le distanze. In Veneto le regole regionali sugli ampliamenti possono aiutare: vedete la guida al piano casa Veneto 2050.
+La seconda è strutturale: per le norme tecniche sulle costruzioni una sopraelevazione richiede la verifica e l’adeguamento sismico dell’edificio. Per questo il nuovo piano in legno è spesso la scelta migliore: pesa poco, si monta veloce e isola bene.
+In condominio il proprietario dell’ultimo piano ha in genere diritto di sopraelevare, con limiti e un’indennità agli altri condomini: va valutato con un tecnico. Vedete anche costruzione case e ampliamenti e consolidamento solai.
+I lavori che seguiamo:
+- Studio di fattibilità: Urbanistica, struttura, accessi, costi indicativi.
+- Adeguamento sismico: Rinforzi di fondazioni, muri e solai esistenti.
+- Piano in legno: Pareti e solai in legno, leggeri e isolati.
+- Piano in muratura: Muratura portante o telaio in calcestruzzo.
+- Tetto e isolamento: Copertura nuova, isolamento, lattonerie.
+- Impianti e finiture: Collegamenti agli impianti esistenti, scale, finiture.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Edificio, documenti, obiettivi.
+- Fattibilità: Verifiche urbanistiche e strutturali, stima dei costi.
+- Progetto e permesso: Progetto architettonico e strutturale, permesso di costruire.
+- Cantiere: Rinforzi, nuovo piano, tetto, impianti, finiture.
+D: Si può sopraelevare qualsiasi casa?
+R: No: servono volumetria e altezza disponibili nel piano regolatore e una struttura che si possa adeguare. Lo verifichiamo con uno studio di fattibilità.
+D: Serve l’adeguamento sismico?
+R: Sì, per le norme tecniche la sopraelevazione richiede la verifica e l’adeguamento sismico dell’edificio.
+D: Meglio in legno o in muratura?
+R: Il legno pesa meno e richiede rinforzi più leggeri sotto; la muratura dà più massa. Scegliamo con l’ingegnere sulla vostra casa.
+D: Si può restare in casa durante i lavori?
+R: A volte sì, nelle fasi in cui il tetto è già chiuso; lo pianifichiamo insieme.
+D: In condominio si può sopraelevare?
+R: Il proprietario dell’ultimo piano in genere sì, con limiti statici e architettonici e un’indennità agli altri condomini. Serve una valutazione tecnica.
+
+## Tetto in legno nuovo o rifatto | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/tetto-in-legno/
+Tetti in legno lamellare o massiccio, ventilati e isolati, in Veneto, Friuli e Lombardia: sostituzione della struttura, travi a vista, progetto e pratiche.
+Titolo: Tetto in legno: struttura nuova, travi a vista.
+Rifacciamo la struttura del tetto in legno lamellare o massiccio, con tavolato, isolamento e ventilazione, oppure sostituiamo solo le travi rovinate. Il risultato è un tetto leggero, caldo d’inverno e fresco d’estate, con le travi a vista in mansarda.
+Danova Costruzioni realizza in Veneto, Friuli Venezia Giulia e Lombardia tetti in legno nuovi e il rifacimento della struttura del tetto: travi in legno lamellare o massiccio, tavolato, freno al vapore, isolamento, camera di ventilazione e manto, con progetto strutturale, cordoli e pratiche sismiche.
+- Struttura: Legno lamellare o massiccio
+- Pacchetto: Tavolato, isolamento, ventilazione, manto
+- Interventi: Struttura nuova o sostituzione travi
+- Pratiche: Progetto strutturale e pratica sismica
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Quando le travi sono marce, attaccate dai tarli o si sono abbassate, il solo cambio delle tegole non basta: si rifà la struttura. Il legno lamellare permette luci ampie e travi dritte; il massiccio dà un aspetto più tradizionale.
+Il tetto ventilato ha una camera d’aria tra isolamento e tegole: d’estate porta via il calore, d’inverno asciuga l’umidità. Con il freno al vapore dalla parte giusta e l’isolamento continuo, la mansarda diventa davvero abitabile: vedete mansarda e sottotetto.
+Cambiare la struttura del tetto è un intervento strutturale: servono calcolo, cordolo collegato ai muri e pratica sismica. Per il solo manto vedete rifacimento tetto; per le riparazioni riparazione tetto.
+I lavori che seguiamo:
+- Struttura in lamellare: Travi dritte e stabili, anche per grandi luci.
+- Legno massiccio: Aspetto tradizionale, per case di campagna e rustici.
+- Sostituzione travi: Solo le parti rovinate, quando il resto è sano.
+- Tetto ventilato e isolato: Tavolato, freno al vapore, isolamento, listellatura.
+- Cordoli: Collegamento del tetto alle murature.
+- Finestre e lucernari: Aperture nel tetto per luce e aria.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Stato delle travi, umidità, tarli, quote.
+- Progetto e preventivo: Struttura, pacchetto, prezzo bloccato.
+- Pratiche: Titolo edilizio e pratica sismica.
+- Cantiere: Smontaggio, struttura nuova, isolamento, manto, lattonerie.
+D: Quando va rifatta la struttura del tetto in legno?
+R: Quando le travi sono marce, deformate o attaccate da insetti, o quando si vuole alzare il tetto per una mansarda. Lo verifichiamo con saggi sul legno.
+D: Meglio legno lamellare o massiccio?
+R: Il lamellare è più stabile e copre luci maggiori; il massiccio è più tradizionale. Dipende da progetto ed estetica.
+D: Cos’è il tetto ventilato?
+R: Un tetto con una camera d’aria tra isolamento e tegole: riduce il caldo estivo e fa asciugare l’umidità.
+D: Serve la pratica sismica?
+R: Sì, quando si interviene sulla struttura. Prepariamo noi progetto e documenti.
+D: Si possono lasciare le travi a vista?
+R: Sì, è uno dei vantaggi: isolamento sopra il tavolato e travi a vista dentro casa.
+
+## Finestre per tetti e lucernari | Veneto, Friuli e Lombardia
+URL: https://danovacostruzioni.it/finestre-per-tetti-e-lucernari/
+Finestre per tetti, lucernari, uscite sul tetto e tunnel solari: posa e sostituzione in Veneto, Friuli e Lombardia, anche motorizzati, con raccordi a tenuta.
+Titolo: Finestre per tetti e lucernari: luce in mansarda, senza infiltrazioni.
+Montiamo e sostituiamo finestre per tetti, lucernari, uscite sul tetto e tunnel solari, anche motorizzati con sensore pioggia e tende oscuranti. La tenuta all’acqua dipende dai raccordi: li posiamo con i kit originali e i nostri lattonieri.
+Danova Costruzioni posa e sostituisce finestre per tetti, lucernari, uscite sul tetto e tunnel solari in Veneto, Friuli Venezia Giulia e Lombardia: apertura nella struttura, raccordi impermeabili, isolamento perimetrale, finiture interne, motorizzazione e tende, con verifica dei permessi per le nuove aperture.
+- Prodotti: Finestre per tetti, lucernari, uscite, tunnel solari
+- Comandi: Manuali, motorizzate, solari
+- Accessori: Tende oscuranti, zanzariere, sensore pioggia
+- Permessi: Verifica per le aperture nuove
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+La sostituzione di una finestra per tetti vecchia si fa spesso in giornata, dall’interno, senza ponteggio. Una nuova apertura invece tocca la struttura e l’aspetto del tetto: in genere serve una pratica edilizia, e in mansarda abitabile conta il rapporto tra superficie finestrata e pavimento.
+Le infiltrazioni intorno alle finestre per tetti nascono quasi sempre da raccordi sbagliati o da un isolamento interrotto. Usiamo i raccordi originali del produttore e chiudiamo l’isolamento intorno al telaio per evitare condensa e muffa.
+Per la mansarda completa vedete mansarda e recupero sottotetto; per le infiltrazioni dal tetto la guida infiltrazioni dal tetto; per grondaie e linea vita lattoneria.
+I lavori che seguiamo:
+- Finestre per tetti: A bilico o a vasistas, in legno o PVC.
+- Lucernari e uscite sul tetto: Per l’accesso al tetto e la manutenzione.
+- Tunnel solari: Luce naturale in corridoi e bagni ciechi.
+- Motorizzazione: Apertura elettrica o solare, sensore pioggia.
+- Tende e zanzariere: Oscuranti, filtranti, esterne antisurriscaldamento.
+- Raccordi e finiture: Kit di raccordo, isolamento, cassonetti interni.
+Dalla chiamata al lavoro finito:
+- Sopralluogo gratuito: Tetto, struttura, misure, permessi.
+- Preventivo: Modello, raccordi, accessori, prezzo bloccato.
+- Posa: Apertura o smontaggio, raccordi, isolamento.
+- Finiture: Cassonetto interno, tinteggiatura, prova di tenuta.
+D: Si può sostituire una finestra per tetti senza ponteggio?
+R: Spesso sì, lavorando dall’interno; dipende da misure, tetto e accessibilità.
+D: Serve un permesso per aprire un lucernario?
+R: Per una nuova apertura in genere sì, perché cambia il tetto; la sostituzione con le stesse misure di solito è manutenzione. Lo verifichiamo con il Comune.
+D: Perché entra acqua dalla finestra del tetto?
+R: Quasi sempre per raccordi sbagliati o rovinati, più raramente per la guarnizione. Si sistemano rifacendo il raccordo.
+D: Le finestre motorizzate si chiudono con la pioggia?
+R: Sì, i modelli con sensore pioggia si chiudono da soli.
+D: Fate anche le tende esterne?
+R: Sì, le tende esterne riducono molto il caldo estivo in mansarda.
+
+## Ristrutturazione campeggi e villaggi turistici | Veneto e Friuli
+URL: https://danovacostruzioni.it/ristrutturazione-campeggi-e-villaggi-turistici/
+Ristrutturazione di campeggi e villaggi turistici in Veneto e Friuli: blocchi servizi, reception, ristoranti, piscine, piazzole e case mobili in bassa stagione.
+Titolo: Campeggi e villaggi turistici: pronti per l’apertura.
+Rinnoviamo campeggi e villaggi turistici sulla costa veneta e friulana, sul Garda e in montagna: blocchi servizi igienici, reception, market, bar e ristoranti, piscine, piazzole, basamenti e allacci per case mobili. Lavoriamo in bassa stagione, con la data di fine scritta nel contratto.
+Danova Costruzioni ristruttura campeggi e villaggi turistici in Veneto, Friuli Venezia Giulia e Lombardia: blocchi servizi igienici, reception, market, bar e ristoranti, piscine, piazzole, basamenti e allacciamenti per case mobili, reti e impianti, con cantieri programmati tra la chiusura e la riapertura della stagione.
+- Edifici: Servizi igienici, reception, market, ristoranti
+- Esterni: Piscine, piazzole, viabilità, verde attrezzato
+- Case mobili: Basamenti, allacciamenti, verande
+- Tempi: Bassa stagione, fine lavori nel contratto
+- Zona: Veneto, Friuli Venezia Giulia e Lombardia
+Cosa sapere prima di iniziare:
+Il blocco servizi è la prima cosa che gli ospiti giudicano: impermeabilizzazioni, scarichi, piastrelle antiscivolo, acqua calda abbondante e manutenzione facile. Lo rifacciamo a lotti, così una parte resta usabile se serve.
+Tra ottobre e aprile c’è il tempo per i lavori, ma non c’è margine: pianifichiamo forniture e squadre prima della chiusura e scriviamo nel contratto la data di fine. Per piscine e aree esterne vedete costruzione piscine e pavimentazioni esterne.
+Per gli arredi lavoriamo con la nostra divisione contract nelle località di mare: Cavallino-Treporti, Bibione, Caorle e Lignano. Per hotel e residence vedete ristrutturazione hotel.
+I lavori che seguiamo:
+- Blocchi servizi igienici: Rifacimento completo, anche accessibili e family.
+- Reception e market: Spazi d’accoglienza, vetrine, impianti.
+- Bar e ristoranti: Cucine, sale, terrazze e pergole.
+- Piscine e aree gioco: Vasche nuove o rinnovate, solarium, pavimentazioni.
+- Piazzole e case mobili: Basamenti, allacci acqua, luce e scarichi.
+- Reti e impianti: Fognature, illuminazione esterna, linee elettriche.
+Dalla chiamata al lavoro finito:
+- Sopralluogo: Prima della chiusura, con le priorità della prossima stagione.
+- Progetto e preventivo: Lotti, pratiche, prezzo bloccato, data di fine.
+- Cantiere in bassa stagione: Squadre e forniture programmate.
+- Consegna: Prima della riapertura, con documenti e certificazioni.
+D: Lavorate solo in bassa stagione?
+R: Di norma sì: programmiamo i lavori tra chiusura e riapertura. Piccoli interventi si possono fare anche a stagione aperta, in zone separate.
+D: Rifate i blocchi servizi?
+R: Sì: demolizione, impianti, impermeabilizzazioni, rivestimenti, sanitari e accessibilità.
+D: Fate anche i basamenti per le case mobili?
+R: Sì, con allacciamenti a rete idrica, scarichi ed elettricità.
+D: Seguite le pratiche?
+R: Sì, titoli edilizi e documenti necessari, coordinati con i vostri tecnici se li avete.
+D: Fornite anche gli arredi?
+R: Sì, con la divisione arredo contract per reception, bar, ristoranti e case mobili.
+
+## Quanto costa un impianto fotovoltaico da 6 kW nel 2026
+URL: https://danovacostruzioni.it/guide/quanto-costa-impianto-fotovoltaico/
+Prezzo di un fotovoltaico da 3, 6 e 10 kW con e senza batteria nel 2026, quanto produce in Veneto e Friuli, detrazioni 50% e 36% e in quanti anni si ripaga.
+Titolo: Impianto fotovoltaico da 6 kW: quanto costa davvero nel 2026.
+Nel 2026 un impianto fotovoltaico chiavi in mano costa in media 1.500–2.500 € per kW installato: un 6 kW senza batteria sta di solito tra 8.000 e 14.000 €, con una batteria da 10 kWh tra 13.000 e 20.000 €. Ecco cosa fa cambiare il prezzo, quanto produce in Veneto e Friuli e quanto si recupera.
+Un fotovoltaico da 6 kW senza accumulo costa in genere 8.000–14.000 € chiavi in mano, IVA inclusa; con batteria da 10 kWh 13.000–20.000 €. In Veneto e Friuli produce circa 7.000–7.500 kWh l’anno. Nel 2026 rientra nella detrazione del 50% sull’abitazione principale e del 36% sugli altri immobili, in 10 anni; per il 2027 il disegno di legge di Bilancio prevede le stesse aliquote.
+- 3 kW senza batteria: 5.500–8.500 €
+- 6 kW senza batteria: 8.000–14.000 €
+- 6 kW + batteria 10 kWh: 13.000–20.000 €
+- Produzione 6 kW (Nord-Est): 7.000–7.500 kWh/anno
+- Detrazione 2026: 50% prima casa, 36% altri
+- Rientro tipico: 6–10 anni
+Cosa c’è nel prezzo:
+- Pannelli: Moduli monocristallini da 400–450 W: per 6 kW ne servono 14–15, circa 30 m² di tetto ben esposto.
+- Inverter: Trasforma la corrente per la casa; se è ibrido è già pronto per aggiungere la batteria in seguito.
+- Batteria di accumulo: È la voce che fa salire di più il prezzo: una batteria da 8–10 kWh installata costa spesso 6.000–9.000 €.
+- Strutture e posa: Staffe, binari, cavi, quadro, protezioni e manodopera: sui tetti difficili o piani con zavorre il costo cresce.
+- Pratiche: Comunicazioni al Comune dove servono, connessione con il distributore e convenzione con il GSE per l’energia immessa.
+- Tetto: Se il manto è vecchio o c’è eternit va sistemato prima: è un costo a parte, ma evita di smontare tutto dopo. Vedi rifacimento tetto.
+I conti in Veneto e Friuli:
+- Nel Nord-Est ogni kW ben esposto produce indicativamente 1.100–1.300 kWh l’anno: un 6 kW esposto a sud, con inclinazione di 25–35 gradi e senza ombre, arriva a circa 7.000–7.500 kWh. Esposizioni est-ovest producono un po’ meno, ma distribuiscono meglio la produzione nella giornata.
+- Il risparmio vero viene dall’autoconsumo: senza batteria una famiglia usa direttamente il 30–40% di quello che produce, con la batteria si arriva spesso al 60–70%. L’energia in più va in rete e viene pagata dal GSE con il ritiro dedicato, a un prezzo più basso di quello che pagate in bolletta.
+- Per questo l’impianto si dimensiona sui consumi, presenti e futuri: chi passa alla pompa di calore o all’auto elettrica con la wallbox consuma di più, e ha senso un impianto più grande.
+Quanto si recupera:
+- Nel 2026 il fotovoltaico su un edificio residenziale rientra nel bonus ristrutturazione: 50% sull’abitazione principale (per il proprietario o titolare di diritto reale) e 36% sugli altri immobili, in 10 rate annuali, con pagamento tramite bonifico parlante. Il disegno di legge di Bilancio 2027, approvato dal Governo il 28 ottobre 2026, prevede le stesse aliquote anche per il 2027; il testo è ancora in Parlamento.
+- Con autoconsumo buono e detrazione, un impianto residenziale si ripaga spesso in 6–10 anni, su una vita utile dei pannelli di 25–30 anni. Gli impianti per condomini e aziende possono valutare anche le configurazioni di autoconsumo collettivo e le comunità energetiche.
+- Per un preventivo confrontabile chiedete sempre: marca e potenza di pannelli e inverter, capacità utile della batteria, produzione stimata, pratiche comprese e garanzie. Vedi anche il nostro servizio fotovoltaico.
+D: Quanto costa un impianto fotovoltaico da 6 kW?
+R: Nel 2026, chiavi in mano e IVA inclusa, in genere 8.000–14.000 € senza batteria e 13.000–20.000 € con una batteria da circa 10 kWh. Contano marca dei componenti, tetto e pratiche.
+D: Quanto produce un 6 kW in Veneto?
+R: Circa 7.000–7.500 kWh l’anno se ben esposto a sud e senza ombre; un po’ meno con esposizioni est-ovest.
+D: Conviene la batteria?
+R: Conviene se consumate molto la sera e la notte: porta l’autoconsumo dal 30–40% fino al 60–70%. Se di giorno siete in casa, spesso si può partire senza e aggiungerla dopo con un inverter ibrido.
+D: Che detrazione c’è nel 2026 e nel 2027?
+R: Nel 2026 il 50% sull’abitazione principale e il 36% sugli altri immobili, in 10 anni. Per il 2027 il disegno di legge di Bilancio prevede le stesse aliquote, in attesa dell’approvazione del Parlamento.
+D: Esiste ancora lo scambio sul posto?
+R: Per i nuovi impianti no: l’energia immessa in rete si vende al GSE con il ritiro dedicato, oppure si condivide in una comunità energetica.
+
+## Pompa di calore con i radiatori: funziona? Come verificarlo
+URL: https://danovacostruzioni.it/guide/pompa-di-calore-con-i-radiatori/
+Pompa di calore con i termosifoni esistenti: quando funziona, la prova dei 50 gradi, radiatori da cambiare, sistemi ibridi e pompe ad alta temperatura.
+Titolo: Pompa di calore con i radiatori: funziona, se fate questa verifica.
+Sì, una pompa di calore può scaldare casa con i termosifoni esistenti, ma non sempre. Dipende da quanta acqua calda servono i radiatori nei giorni più freddi. C’è una prova semplice per capirlo prima di spendere, e ci sono soluzioni quando la risposta è no.
+La pompa di calore rende al meglio con acqua a 35–45 °C, mentre i vecchi termosifoni sono stati dimensionati per 70 °C. Se la casa resta calda con la caldaia regolata a circa 50 °C nei giorni più freddi, una pompa di calore aria-acqua funziona bene anche con i radiatori esistenti. Altrimenti si isola la casa, si cambiano alcuni radiatori o si sceglie un sistema ibrido o una pompa ad alta temperatura.
+- Temperatura ideale: 35–45 °C
+- Radiatori vecchi: Pensati per 70 °C
+- Prova: Caldaia a 50 °C nei giorni freddi
+- Se non basta: Isolare, radiatori più grandi, ibrido
+- Alta temperatura: Fino a 65–70 °C, con resa più bassa
+- Incentivi: Conto Termico o detrazioni
+Perché la temperatura conta così tanto:
+- Una pompa di calore prende calore dall’aria esterna e lo “alza” fino alla temperatura che serve all’impianto. Più bassa è l’acqua che deve produrre, meno elettricità consuma: a 35 °C rende molto, a 55 °C rende sensibilmente meno. Per questo è perfetta con il riscaldamento a pavimento.
+- I termosifoni delle case costruite fino agli anni ’90 sono stati calcolati con caldaie che mandavano acqua a 70–80 °C. Ma spesso la casa nel frattempo è cambiata: infissi nuovi, cappotto, sottotetto isolato. Con meno dispersioni, gli stessi radiatori bastano con acqua molto più fresca.
+Come verificarlo questo inverno:
+- Abbassate la mandata: Nei giorni più freddi impostate la caldaia a 50 °C di mandata (o fatelo fare al tecnico) e lasciatela così per alcuni giorni.
+- Controllate le stanze: Se la casa arriva a 20 °C in tutte le stanze, anche al mattino, i radiatori sono abbastanza grandi per una pompa di calore.
+- Segnate le stanze fredde: Se una o due stanze restano fredde, spesso basta cambiare quei radiatori con modelli più grandi o ventilati.
+- Fate il calcolo: Il tecnico calcola le dispersioni stanza per stanza e la potenza dei radiatori a bassa temperatura: è il dato che decide.
+Quattro strade possibili:
+- Ridurre le dispersioni: Infissi, sottotetto o cappotto abbassano la temperatura che serve: spesso è il primo passo e vale anche per le bollette.
+- Radiatori più grandi: Sostituire solo i radiatori sottodimensionati, o montare ventilradiatori che scaldano bene anche a 35–45 °C.
+- Sistema ibrido: Pompa di calore più caldaia a condensazione: la pompa lavora quasi tutto l’anno, la caldaia interviene solo nei giorni più freddi.
+- Pompa ad alta temperatura: Alcuni modelli (per esempio a propano R290) arrivano a 65–70 °C: funzionano con i radiatori, ma consumano di più nei giorni freddi.
+D: La pompa di calore funziona con i termosifoni in ghisa?
+R: Sì, se sono abbastanza grandi per la casa: la ghisa trattiene bene il calore. Lo verificate con la prova dei 50 °C o con il calcolo delle dispersioni.
+D: Devo cambiare tutti i radiatori?
+R: Quasi mai: di solito bastano quelli delle stanze più fredde o più disperdenti.
+D: Meglio ibrido o pompa di calore pura?
+R: Con casa poco isolata e radiatori piccoli l’ibrido è più sicuro; con casa isolata o pavimento radiante la pompa pura consuma meno e toglie il gas.
+D: Quanto consuma con i radiatori?
+R: Più che con il pavimento radiante, perché lavora a temperatura più alta. Il calcolo del tecnico vi dà una stima dei consumi annui prima di decidere.
+D: Ci sono incentivi?
+R: Sì: il Conto Termico 3.0 del GSE oppure le detrazioni fiscali, di regola non insieme sullo stesso lavoro.
+
+## Quanto costa una pompa di calore nel 2026: prezzi e incentivi
+URL: https://danovacostruzioni.it/guide/quanto-costa-una-pompa-di-calore/
+Prezzo 2026 di una pompa di calore aria-acqua, ibrida e per acqua calda per una casa di 100 m², costi di gestione, Conto Termico 3.0 e detrazioni.
+Titolo: Pompa di calore: quanto costa installarla nel 2026.
+Per una casa di circa 100 m² una pompa di calore aria-acqua installata costa in genere 8.000–16.000 €, di più se servono radiatori nuovi, un grosso accumulo per l’acqua calda o lavori elettrici. Ecco le fasce di prezzo, cosa le fa cambiare, quanto si spende di corrente e gli incentivi.
+Una pompa di calore aria-acqua per una casa di 100 m² costa in genere 8.000–16.000 € installata; uno scaldacqua a pompa di calore circa 1.500–3.000 €. Il prezzo dipende da potenza, marca, accumulo per l’acqua calda, radiatori o pavimento, lavori elettrici e idraulici. Si può avere il Conto Termico 3.0 del GSE (contributo diretto) oppure la detrazione del 50% sulla prima casa o del 36% sugli altri immobili.
+- Aria-acqua, 100 m²: 8.000–16.000 €
+- Scaldacqua a pompa di calore: 1.500–3.000 €
+- Potenza tipica 100 m²: 5–7 kW in casa isolata
+- Incentivo diretto: Conto Termico 3.0 (GSE)
+- Detrazione 2026: 50% prima casa, 36% altri
+- Con fotovoltaico: Costi di esercizio molto più bassi
+Quanto si spende per tipo:
+- Aria-acqua per tutta la casa: Riscaldamento, raffrescamento e acqua calda: in genere 8.000–16.000 € per 100 m², fino a 20.000 € e oltre in case grandi o con lavori aggiuntivi.
+- Sistema ibrido: Pompa di calore e caldaia a condensazione in un unico sistema: utile con radiatori piccoli e case poco isolate.
+- Scaldacqua a pompa di calore: Solo acqua calda sanitaria, al posto del boiler elettrico o della caldaia d’estate: circa 1.500–3.000 € installato.
+- Aria-aria (climatizzatori): Split in pompa di calore: costano meno e scaldano bene le mezze stagioni, ma non fanno l’acqua calda. Vedi climatizzatori.
+Le voci che pesano:
+- La potenza dipende dalle dispersioni della casa: in una casa ben isolata servono indicativamente 50–70 W per m², quindi 5–7 kW per 100 m²; in una casa vecchia molto di più. Una macchina sovradimensionata costa di più e lavora peggio.
+- I terminali contano quanto la macchina: con il pavimento radiante si spende meno e si consuma meno; con i radiatori bisogna verificare che bastino a bassa temperatura (vedi la guida pompa di calore con i radiatori).
+- Poi ci sono accumulo per l’acqua calda, smontaggio della vecchia caldaia, linea elettrica dedicata ed eventuale aumento della potenza del contatore, posizione dell’unità esterna e opere murarie. Un preventivo serio le elenca tutte.
+Quanto costa usarla e quanto si recupera:
+- Con un buon rendimento stagionale (SCOP 3–4) un kWh di calore dalla pompa costa in genere meno che dal gas; con il fotovoltaico il costo scende ancora, perché parte dell’elettricità arriva dal vostro tetto.
+- Il Conto Termico 3.0 del GSE è un contributo pagato direttamente, calcolato su potenza e zona climatica, per chi sostituisce il vecchio impianto. In alternativa c’è la detrazione: nel 2026 il 50% sull’abitazione principale e il 36% sugli altri immobili, in 10 anni; per il 2027 il disegno di legge di Bilancio prevede le stesse aliquote. Di regola non si sommano sullo stesso lavoro.
+D: Quanto costa una pompa di calore per 100 m²?
+R: In genere 8.000–16.000 € installata, se è aria-acqua per riscaldamento e acqua calda. Il prezzo cresce con radiatori da cambiare, accumuli grandi o lavori elettrici.
+D: Quanto costa uno scaldacqua a pompa di calore?
+R: Circa 1.500–3.000 € installato, secondo capacità e posizione.
+D: Conviene rispetto alla caldaia a gas?
+R: Spesso sì nei costi di esercizio, soprattutto con casa isolata o fotovoltaico; la convenienza va calcolata sui vostri consumi.
+D: Conto Termico o detrazione?
+R: Il Conto Termico arriva come contributo diretto in tempi brevi; la detrazione si recupera in 10 anni dalle tasse. Di regola si sceglie uno dei due: vi aiutiamo a confrontarli.
+D: Che potenza mi serve?
+R: Si calcola dalle dispersioni della casa: indicativamente 5–7 kW per 100 m² in una casa ben isolata, di più in una casa vecchia.
+
+## Piscina interrata: serve il permesso di costruire? Regole 2026
+URL: https://danovacostruzioni.it/guide/permesso-piscina-interrata/
+Per una piscina interrata serve il permesso di costruire, la SCIA o niente? Cosa dice la giurisprudenza 2025-2026, piscine fuori terra, vincoli e costi.
+Titolo: Piscina interrata: quale permesso serve davvero.
+Per una piscina interrata in muratura o a pannelli, secondo l’orientamento oggi prevalente dei giudici serve il permesso di costruire, perché è una nuova costruzione. Le piscine fuori terra smontabili e stagionali sono un’altra storia. Ecco le regole, le eccezioni, i vincoli e cosa si rischia senza titolo.
+Una piscina interrata fissa, anche prefabbricata, è considerata dalla giurisprudenza prevalente una nuova costruzione e richiede il permesso di costruire (tra le ultime: Consiglio di Stato n. 6322/2026 e Cassazione penale n. 12517/2025). Alcune sentenze ammettono la pertinenza per piscine molto piccole, e regolamenti regionali e comunali possono prevedere regole proprie. Le piscine fuori terra smontabili e stagionali rientrano di solito nell’edilizia libera. In zona vincolata serve anche l’autorizzazione paesaggistica.
+- Interrata fissa: Di regola permesso di costruire
+- Fuori terra smontabile: Di solito edilizia libera
+- Zona vincolata: Anche autorizzazione paesaggistica
+- Da verificare: Piano regolatore, distanze, permeabilità
+- Senza titolo: Demolizione e sanzioni
+- Costo indicativo: Da circa 15.000 € a oltre 50.000 €
+Cosa dicono leggi e giudici:
+- Il Testo unico dell’edilizia non nomina le piscine: decide come si qualifica l’opera. L’orientamento prevalente e più recente dei giudici amministrativi e della Cassazione considera la piscina interrata o seminterrata una nuova costruzione, perché trasforma in modo permanente il suolo e ha un valore autonomo: serve quindi il permesso di costruire.
+- C’è anche un orientamento più favorevole, che in casi specifici ha ammesso come pertinenza una piscina di dimensioni modeste (Consiglio di Stato n. 7570/2025), ma il criterio rigoroso è tornato a prevalere nel 2026. Il riferimento al “20% del volume dell’edificio principale”, che si legge spesso, vale solo se previsto dagli strumenti urbanistici e non rende automaticamente sufficiente una SCIA.
+- Leggi regionali, piano regolatore e regolamento edilizio del vostro Comune possono aggiungere regole su distanze dai confini, superficie permeabile, locale tecnico e scarico dell’acqua. Per questo la verifica si fa caso per caso, prima del progetto. Vedi anche CILA o SCIA e pratiche edilizie.
+Quale titolo per quale piscina:
+- Interrata in cemento armato: Nuova costruzione: di regola permesso di costruire, con progetto strutturale.
+- Interrata a pannelli o prefabbricata: Anche se prefabbricata, se è fissa e interrata vale la stessa regola.
+- Fuori terra smontabile: Stagionale e rimossa a fine estate: di solito edilizia libera.
+- Fuori terra fissa o rivestita: Se resta tutto l’anno con pedane e strutture, può servire un titolo: va verificato.
+- In zona vincolata: Oltre al titolo edilizio serve l’autorizzazione paesaggistica della Soprintendenza o del Comune.
+- Piscina per hotel e agriturismi: Valgono anche le norme igienico-sanitarie per le piscine aperte agli ospiti.
+Cosa si rischia e quanto costa farla bene:
+- Una piscina interrata senza il titolo giusto è un abuso edilizio: il Comune può ordinarne la demolizione, ci sono sanzioni amministrative e, nei casi più gravi, conseguenze penali; e diventa un problema al momento di vendere la casa. Presentare una SCIA quando serviva il permesso non sana l’opera. Se c’è già un abuso, vedi sanatoria edilizia.
+- Quanto al costo, una piscina interrata chiavi in mano parte indicativamente da circa 15.000 € per le soluzioni a pannelli più semplici e supera spesso i 50.000 € in cemento armato con sfioro, mosaico e riscaldamento. Pesano scavo e falda, accessi per i mezzi, struttura, impianti, bordi e pavimentazioni. Una piscina nuova di norma non rientra nelle detrazioni per ristrutturazione. Vedi costruzione piscine.
+D: Per la piscina interrata serve il permesso di costruire?
+R: Secondo l’orientamento oggi prevalente sì, perché è considerata una nuova costruzione. Alcune sentenze hanno ammesso eccezioni per piscine molto piccole, e le regole locali contano: va verificato con un tecnico.
+D: Basta la SCIA?
+R: Solo nei casi in cui leggi regionali o strumenti urbanistici lo prevedono espressamente. Una SCIA presentata quando serviva il permesso non regolarizza la piscina.
+D: La piscina fuori terra richiede permessi?
+R: Se è smontabile e stagionale, di solito no: rientra nell’edilizia libera. Se resta fissa con strutture intorno, va verificato.
+D: Quanto tempo serve per il permesso?
+R: Dipende dal Comune e dai vincoli; in zona vincolata si aggiunge l’autorizzazione paesaggistica. Conviene partire in autunno per costruire prima dell’estate.
+D: Una piscina si può detrarre?
+R: Una piscina nuova di norma no; alcuni lavori di rifacimento su piscine esistenti possono rientrare nelle detrazioni, da verificare caso per caso.
+
+## Quanto costa un montascale nel 2026: prezzi e detrazioni
+URL: https://danovacostruzioni.it/guide/quanto-costa-un-montascale/
+Prezzi 2026 di montascale a poltroncina, servoscala a pedana e piattaforme elevatrici, cosa cambia il costo, detrazioni dopo la fine del bonus 75% e IVA 4%.
+Titolo: Montascale: quanto costa e cosa si recupera nel 2026.
+Un montascale a poltroncina per una scala dritta parte da circa 2.500–3.000 € e sta di solito tra 4.000 e 7.000 €; per una scala curva si va in genere da 9.000 a 15.000 €. Servoscala a pedana e piattaforme costano di più. Dal 2026 il bonus del 75% non c’è più: ecco cosa resta.
+Nel 2026 un montascale a poltroncina costa in genere 4.000–7.000 € per una scala rettilinea e 9.000–15.000 € per una scala curva; i servoscala a pedana per carrozzina e le piattaforme elevatrici partono più in alto (le piattaforme interne da circa 9.000 €, più le opere). Il bonus barriere architettoniche al 75% è finito il 31 dicembre 2025: oggi si usa la detrazione per ristrutturazione (50% abitazione principale, 36% altri immobili) oppure, in alternativa, la detrazione del 19% come spesa sanitaria. Per le persone con disabilità l’IVA può essere al 4%.
+- Poltroncina rettilineo: Da 2.500–3.000 €, tipico 4.000–7.000 €
+- Poltroncina curvilineo: Tipico 9.000–15.000 €
+- Pedana per carrozzina: Più cara della poltroncina
+- Piattaforma interna: Da circa 9.000 € più opere
+- Bonus 75%: Finito il 31/12/2025
+- Oggi: Detrazione 50% / 36% o 19%
+Quale soluzione e quanto costa:
+- Montascale a poltroncina rettilineo: Per scale dritte senza pianerottoli intermedi: il più economico, da circa 2.500–3.000 €, di solito 4.000–7.000 € installato.
+- Montascale a poltroncina curvilineo: La guida è fatta su misura per curve e pianerottoli: in genere 9.000–15.000 €.
+- Servoscala a pedana: Porta la persona in carrozzina; serve una scala più larga (di solito almeno 1 m). Costa più della poltroncina, spesso oltre 10.000 € sulle scale curve.
+- Piattaforma elevatrice: Un piccolo ascensore a bassa velocità, interno o esterno: da circa 9.000 € per i modelli interni più semplici, più vano e opere.
+Non solo i metri di scala:
+- Conta più la forma della scala che la lunghezza: una scala interna dritta di 10 metri con spazio in partenza e arrivo può costare meno di una scala esterna a chiocciola di 7 metri. Contano anche fermate intermedie, installazione esterna (materiali resistenti alle intemperie), seduta girevole motorizzata, guida ripiegabile e opere elettriche.
+- Per le piattaforme il costo cresce con la corsa, il numero di fermate e soprattutto con le opere murarie: vano in muratura o struttura vetrata, fossa, apertura del solaio. È la parte che segue un’impresa, insieme a impianto elettrico e pratiche. Vedi montascale e ascensori.
+- Nel preventivo chiedete sempre: prezzo con posa, opere e IVA, tempi di consegna, garanzia, costo della manutenzione annuale e tempi di intervento dell’assistenza in zona.
+Cosa resta dopo il 75%:
+- Il bonus barriere architettoniche al 75% valeva per le spese pagate entro il 31 dicembre 2025 e non è stato prorogato. Per le spese 2026 si usa la detrazione per ristrutturazione: 50% sull’abitazione principale e 36% sugli altri immobili, in 10 anni, fino a 96.000 € per unità; per il 2027 il disegno di legge di Bilancio prevede le stesse aliquote. Vedi bonus ristrutturazione.
+- In alternativa, l’acquisto del montascale come mezzo di ausilio per una persona con disabilità può rientrare nella detrazione del 19% delle spese sanitarie; e le opere per eliminare le barriere architettoniche possono avere l’IVA al 4%. Conviene valutare con il commercialista quale strada rende di più.
+- In condominio la legge 13/1989 tutela chi ha bisogno di eliminare le barriere: le delibere hanno maggioranze agevolate e, se l’assemblea non decide, il condomino con disabilità può installare a proprie spese servoscala o strutture mobili. Vedi barriere architettoniche.
+D: Quanto costa un montascale per una scala dritta?
+R: Un montascale a poltroncina rettilineo parte da circa 2.500–3.000 € e costa di solito 4.000–7.000 € installato.
+D: E per una scala con curve?
+R: La guida va fatta su misura: in genere 9.000–15.000 €, secondo lunghezza, curve e fermate.
+D: Esiste ancora il bonus del 75%?
+R: No, è finito il 31 dicembre 2025. Nel 2026 si usa la detrazione per ristrutturazione al 50% sulla prima casa o al 36% sugli altri immobili, oppure la detrazione del 19% come spesa sanitaria.
+D: L’IVA è agevolata?
+R: Le opere per eliminare le barriere architettoniche possono avere l’IVA al 4%, con i requisiti di legge; ve lo indichiamo nel preventivo.
+D: In condominio serve il permesso dell’assemblea?
+R: Serve una delibera, con maggioranze agevolate dalla legge 13/1989; se l’assemblea non decide, il condomino con disabilità può installare a sue spese un servoscala o strutture mobili.
