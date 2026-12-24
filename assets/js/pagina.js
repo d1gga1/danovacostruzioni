@@ -146,3 +146,19 @@ $$('.faq details').forEach(d=>{
 const yy=$('#yy'); if(yy) yy.textContent=new Date().getFullYear();
 onScroll();
 })();
+
+/* ---------- pagina successiva gia' pronta (24/12/2026) ----------
+   Quando si passa sopra a un link del sito (o si appoggia il dito) il browser scarica in anticipo quella pagina: si apre subito.
+   Solo la pagina, senza eseguirla: le visite contate restano quelle vere. Niente se il telefono e' in risparmio dati. */
+(function(){
+  const c=navigator.connection; if(c&&(c.saveData||/2g/.test(c.effectiveType||''))) return;
+  if(window.HTMLScriptElement&&HTMLScriptElement.supports&&HTMLScriptElement.supports('speculationrules')){
+    const s=document.createElement('script'); s.type='speculationrules';
+    s.textContent=JSON.stringify({prefetch:[{where:{and:[{href_matches:'/*'},{not:{href_matches:'/private_area/*'}},{not:{href_matches:'/render/*'}},{not:{href_matches:'/assets/*'}},{not:{selector_matches:'[download],[target=_blank]'}}]},eagerness:'moderate'}]});
+    document.head.appendChild(s); return;
+  }
+  const visti=new Set([location.pathname]);
+  const pronta=e=>{ const a=e.target&&e.target.closest?e.target.closest('a[href]'):null; if(!a||a.origin!==location.origin||a.target==='_blank'||a.hasAttribute('download')||/^\/(private_area|render|assets)\//.test(a.pathname)||visti.has(a.pathname)) return;
+    visti.add(a.pathname); const l=document.createElement('link'); l.rel='prefetch'; l.href=a.pathname; document.head.appendChild(l); };
+  document.addEventListener('mouseover',pronta,{passive:true}); document.addEventListener('touchstart',pronta,{passive:true});
+})();

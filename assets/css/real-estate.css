@@ -1107,3 +1107,15 @@ html[lang="hi"] .eyebrow,html[lang="hi"] .re-badges span,html[lang="hi"] .re-et{
 
 /* ds-a11y-link: i link dentro i paragrafi si riconoscono anche senza colore (accessibilita) */
 main p a:not([class]){text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+
+/* 24/12/2026: listino sul telefono piu' corto: lavoro a sinistra, prezzo a destra, il resto sotto */
+@media (max-width:640px){
+  .price-table tbody tr:has(.pt-dn){display:grid;grid-template-columns:1fr auto;column-gap:14px;align-items:start}
+  .price-table tr:has(.pt-dn) th{grid-column:1;grid-row:1;margin:0}
+  .price-table tr .pt-dn{grid-column:2;grid-row:1/3;text-align:right;font-size:20px;line-height:1.2;white-space:nowrap}
+  .price-table tr .pt-dn::before{font-size:10px;letter-spacing:.04em;white-space:normal;max-width:96px;margin:0 0 3px auto;line-height:1.3}
+  .price-table tr .pt-mkt{grid-column:1;grid-row:2;font-size:13.5px}
+  .price-table tr .pt-mkt::before{margin:0;letter-spacing:.02em;text-transform:none;font-size:12.5px}
+  .price-table tr:has(.pt-dn) td:last-child{grid-column:1/-1;font-size:13.5px;line-height:1.45}
+  .price-table tr:has(.pt-dn) td:last-child::before{display:none}
+}

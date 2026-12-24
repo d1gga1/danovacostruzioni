@@ -1,9 +1,10 @@
 /* Danova — statistiche visite per l'area privata danovastand.com/private_area/ (solo uso interno).
-   STESSO FILE su danovastand.com, danovacostruzioni.it e danova-tech.com: il sito si riconosce dal dominio.
+   STESSO FILE su danovastand.com, danovacostruzioni.it, danova-tech.com e newstandsallestimenti.com: il sito si riconosce dal dominio.
    Stesso sistema di pandooragroup.it (pd-live.js), con database Supabase e funzione "ds".
    Per tutti: conteggi anonimi (pagine viste, provenienza, dispositivo, zona approssimativa; nessun indirizzo IP salvato).
-   Solo per chi accetta il banner: clic, sezioni lette, moduli iniziati / inviati / lasciati a metà (mai quello che si scrive).
-   Le richieste inviate dai moduli (FormSubmit) vengono copiate anche nel database: scheda "Richieste" della dashboard.
+   Solo per chi accetta il banner: clic, sezioni lette, moduli iniziati / inviati / lasciati a metà (mai quello che si scrive),
+   difficoltà incontrate (clic a vuoto, errori), velocità della pagina e sezione da cui si lascia il sito.
+   Chi è entrato nell'area privata da questo browser non viene contato (falserebbe i numeri).
    Per escludere il proprio browser dalle statistiche: aprire una volta danovastand.com/?dslive=no
    Per riaprire la scelta dei cookie: link con href="#cookie" oppure window.dsCookie(). */
 (function () {
@@ -12,6 +13,7 @@
   var BASE = window.DS_LIVE_BASE || 'https://hqodsztwzcofdsunnpxa.supabase.co/functions/v1/ds';   // impostato da strumenti/attiva-area-privata.py
   if (/TUO-PROGETTO/.test(BASE)) return;   // area privata non ancora collegata a Supabase: non si fa nulla
   var URL_ = BASE + '/s';
+  var uscendo = false; addEventListener('pagehide', function () { uscendo = true; }); addEventListener('pageshow', function () { uscendo = false; });   // mentre si lascia la pagina il primo invio parte lo stesso: niente doppioni
   var LS = null; try { LS = window.localStorage; LS.setItem('ds_t', '1'); LS.removeItem('ds_t'); } catch (e) { LS = null; }
   var get = function (k) { try { return LS ? LS.getItem(k) : null; } catch (e) { return null; } };
   var set = function (k, v) { try { if (LS) LS.setItem(k, v); } catch (e) {} };
@@ -20,13 +22,27 @@
   var q = location.search;
   if (/[?&]dslive=no\b/.test(q)) set('ds_live_off', '1');
   if (/[?&]dslive=si\b/.test(q)) del('ds_live_off');
-  if (get('ds_live_off') || navigator.webdriver) return;
-  var SITI = { 'danovastand.com': 'stand', 'danovacostruzioni.it': 'costruzioni', 'danova-tech.com': 'tech' };
-  var NOMI = { stand: 'Danova Stand', costruzioni: 'Danova Costruzioni', tech: 'Danova Tech' };
+  /* chi è entrato nell'area privata da questo browser è dello staff: non lo contiamo. Per contarlo di nuovo: ?dslive=si */
+  if (get('dsAdmT') && !/[?&]dslive=si\b/.test(q)) set('ds_live_off', '1');
+  var STAFF = !!get('ds_live_off');
+  var SITI = { 'danovastand.com': 'stand', 'danovacostruzioni.it': 'costruzioni', 'danova-tech.com': 'tech', 'newstandsallestimenti.com': 'newstand' };
+  var NOMI = { stand: 'Danova Stand', costruzioni: 'Danova Costruzioni', tech: 'Danova Tech', newstand: 'Newstands' };
   var DOMINIO = location.hostname.replace(/^www\./, '');
   var SITO = window.DS_SITO || SITI[DOMINIO] || '';
   if (!SITO || (!window.DS_LIVE_BASE && !SITI[DOMINIO])) return;   // niente statistiche in locale o in anteprima
   var NOME = NOMI[SITO];
+  /* domanda "Hai trovato quello che cercavi?" in fondo alla pagina e "Ti chiamiamo noi": si caricano quando la pagina è pronta, senza rallentarla */
+  var LINGUA = String(document.documentElement.lang || 'it').slice(0, 2).toLowerCase();
+  var LEGALI = /^\/(private_area|render)(\/|$)|(^|\/)(privacy|privacidad|confidentialite|datenschutz|cookie-policy|cookie-richtlinie|cookies|termini|agb|terms|politica-cookie|politika-e-cookie-ve|privatesia|confidentialitate)(\/|$)/;
+  var carica = function (f) { try { var x = document.createElement('script'); x.src = '/assets/js/' + f; x.defer = true; (document.head || document.documentElement).appendChild(x); } catch (e) {} };
+  var quandoPronta = function (f) { var g = function () { (window.requestIdleCallback || function (h) { setTimeout(h, 300); })(f, { timeout: 2500 }); }; if (document.readyState === 'complete') g(); else addEventListener('load', g); };
+  if ((SITO === 'stand' || SITO === 'costruzioni') && !LEGALI.test(location.pathname) && !navigator.webdriver) quandoPronta(function () {
+    if (/^(it|en|ro)$/.test(LINGUA)) carica('ds-richiamo.js?v=1');
+    if (/^(it|en|de|fr|es|ro|sq)$/.test(LINGUA)) carica('ds-voce.js?v=1');
+  });
+  /* più richieste: popup sconto newsletter, fascia preventivo, fumetto WhatsApp */
+  if (SITO !== 'newstand' && !LEGALI.test(location.pathname) && !navigator.webdriver) quandoPronta(function () { carica('ds-conversioni.js?v=5'); });
+  if (STAFF || navigator.webdriver) return;
 
   var rid = function () {
     var a = new Uint8Array(12);
@@ -72,10 +88,15 @@
     var d = { e: e, si: SITO, v: vid, s: sess.id, p: percorso(), t: (document.title || '').slice(0, 200) };
     if (extra) for (var k in extra) d[k] = extra[k];
     var body = JSON.stringify(d);
+    /* prima fetch, poi sendBeacon: i blocca-pubblicità fermano i "beacon" verso altri domini senza dirlo al sito e quelle visite andavano perse */
+    var beacon = function () { try { navigator.sendBeacon && navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' })); } catch (x) {} };
     try {
-      if (navigator.sendBeacon && navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }))) return;
+      if (window.fetch && window.Request && 'keepalive' in Request.prototype) {
+        fetch(URL_, { method: 'POST', body: body, mode: 'no-cors', credentials: 'omit', keepalive: true, headers: { 'Content-Type': 'text/plain' } }).catch(function () { if (!uscendo) beacon(); });
+        return;
+      }
     } catch (x) {}
-    try { fetch(URL_, { method: 'POST', body: body, mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' } }); } catch (x) {}
+    beacon();
   };
 
   /* pagina vista */
@@ -295,31 +316,32 @@
   };
   var campoModulo = function (el) {
     if (!el || !/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || /^(hidden|submit|button)$/i.test(el.type || '')) return null;
-    if (eRicerca(el) || /trap/.test(el.className || '') || el.name === 'sito_web') return null;
+    if (eRicerca(el) || /trap|dt-hp/.test(el.className || '') || el.name === 'sito_web' || el.name === '_honey') return null;
+    if (el.closest && el.closest('.rc-due,.ds-voce')) return null;   // domande facoltative: non sono moduli da finire
     return el.form || (el.closest && el.closest('form'));
   };
   document.addEventListener('focusin', function (e) {
     var f = campoModulo(e.target); if (!f || !consenso()) return;
-    statoModulo(f).ultimo = etichettaCampo(e.target);   // solo il cursore nel campo (anche automatico): non è ancora "iniziato"
+    statoModulo(f).ultimo = etichettaCampo(e.target);   // solo il cursore nel campo (anche automatico, es. il popup −3%): non è ancora "iniziato"
   }, true);
   document.addEventListener('input', function (e) {
     var f = campoModulo(e.target); if (!f) return;
     var m = statoModulo(f), k = etichettaCampo(e.target), v = e.target.type === 'checkbox' ? e.target.checked : String(e.target.value || '').trim();
     if (v) m.campi[k] = 1; else delete m.campi[k];
     m.ultimo = k;
-    if (v && !m.avviato && consenso()) { m.avviato = true; m.segnalato = false; dett('modulo', 'Iniziato: ' + m.nome + ' · primo campo: ' + k); }
+    if (v && !m.avviato && consenso()) { m.avviato = true; m.segnalato = false; dett('modulo', 'Iniziato: ' + m.nome); }
   }, true);
-  document.addEventListener('submit', function (e) {
-    var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso()) return;
+  window.addEventListener('submit', function (e) {   // su window, prima dei controlli del modulo: così si vedono anche gli invii bloccati
+    var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso() || /rc-due/.test(f.className)) return;
     if (f.querySelector('input[type=search]') && !f.querySelector('input[type=email],input[type=tel]')) return;
     var m = statoModulo(f), nc = Object.keys(m.campi).length;
     m.inviato = true;
     dett('modulo', 'Inviato: ' + m.nome + ' · ' + nc + ' campi compilati');
     setTimeout(function () { // il sito ha segnalato errori? (campi evidenziati o messaggio d'errore)
       if (!document.contains(f)) return;
-      var err = f.querySelectorAll('.err,[aria-invalid="true"]'), nomi = [];
-      for (var i = 0; i < err.length && nomi.length < 6; i++) if (/^(INPUT|TEXTAREA|SELECT)$/.test(err[i].tagName)) nomi.push(etichettaCampo(err[i]));
-      var msg = f.querySelector('.pa-msg:not(.ok),[role=alert]:not(.ok)'), mt = msg ? pulito(msg.textContent, 100) : '';
+      var err = f.querySelectorAll('.err,.bad,.err input,.err select,.err textarea,[aria-invalid="true"]'), nomi = [];
+      for (var i = 0; i < err.length && nomi.length < 6; i++) if (/^(INPUT|TEXTAREA|SELECT)$/.test(err[i].tagName) && err[i].type !== 'hidden') { var en = etichettaCampo(err[i]); if (nomi.indexOf(en) < 0) nomi.push(en); }
+      var msg = f.querySelector('.dt-lead-msg.err,.fr-msg.err,.dsnl-e:not(:empty),.rc-er:not([hidden]),[role=alert]:not(.ok):not([hidden])'), mt = msg ? pulito(msg.textContent, 100) : '';
       if (nomi.length || mt) { m.inviato = false; dett('modulo', 'Errore in: ' + m.nome + (nomi.length ? ' · campi: ' + nomi.join(', ') : '') + (mt ? ' · «' + mt + '»' : '')); }
     }, 2500);
   }, true);
@@ -355,6 +377,55 @@
   setInterval(function () { osservaSezioni(); abbandoni(false); }, 10000);
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') abbandoni(true); });
   addEventListener('pagehide', function () { abbandoni(true); });
+
+  /* ───────── dove le persone si bloccano (23/12/2026): sempre SOLO con il consenso ─────────
+     clic ripetuti sullo stesso punto, clic su cose che non fanno niente, errori, pagine lente, riquadri visti, sezione in cui si lascia il sito */
+  var colpi = [], giaDetto = {}, linkInterno = 0, unaVolta = function (tipo, x) { var k = tipo + '|' + percorso() + '|' + x; if (giaDetto[k]) return; giaDetto[k] = 1; dett(tipo, x); };
+  var ATTIVI = 'a[href],button,input,select,textarea,label,summary,video,iframe,[role=button],[role=tab],[role=link],[role=menuitem],[onclick],[contenteditable]';
+  document.addEventListener('click', function (e) {
+    var el = e.target; if (!el || !el.closest || !consenso() || el.closest('[aria-label="Cookie"]')) return;
+    var a = el.closest('a[href]'), t = ora(); if (a) { try { if (new URL(a.href, location.href).hostname.replace(/^www\./, '') === location.hostname.replace(/^www\./, '')) linkInterno = t; } catch (x) {} }
+    if (campoPrivato(el)) return;
+    var attivo = el.closest(ATTIVI), nome = pulito(testoDi(attivo || el), 60) || (attivo || el).tagName.toLowerCase();
+    colpi = colpi.filter(function (c) { return t - c.t < 1300 && Math.abs(c.x - e.clientX) < 30 && Math.abs(c.y - e.clientY) < 30; }); colpi.push({ t: t, x: e.clientX, y: e.clientY });
+    // più e meno, frecce delle foto: lì cliccare più volte è normale
+    if (colpi.length >= 4 && !/^[+\-−–‹›<>←→]?$/.test(nome) && !el.closest('[class*="qt"],[class*="quant"],[class*="prev"],[class*="next"],[class*="arrow"],[class*="slid"],[class*="carous"],[class*="prima-dopo"],[class*="gal"]')) { unaVolta('rabbia', '«' + nome + '»'); colpi = []; }
+    if (attivo || e.detail > 1 || String(getSelection && getSelection() || '').length) return;
+    var pare = /^(IMG|PICTURE|FIGURE|SVG)$/i.test(el.tagName); try { pare = pare || getComputedStyle(el).cursor === 'pointer'; } catch (x) {}
+    if (!pare || !window.MutationObserver) return;
+    var mosso = false, u = location.href, y = scrollY, mo = new MutationObserver(function (l) { if (l.some(function (m) { return m.type !== 'attributes' || m.oldValue !== m.target.getAttribute(m.attributeName); })) mosso = true; }); mo.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeOldValue: true });
+    setTimeout(function () { mo.disconnect(); if (!mosso && location.href === u && Math.abs(scrollY - y) < 5 && document.visibilityState === 'visible') unaVolta('vuoto', (el.tagName === 'IMG' ? 'Foto ' : '') + '«' + nome + '»'); }, 800);
+  }, true);
+  var nErr = 0;
+  addEventListener('error', function (e) {
+    try {
+      if (nErr >= 5) return; var el = e.target;
+      if (el && el.tagName === 'IMG') { var u = String(el.currentSrc || el.src || ''); if (u.indexOf(location.hostname) > 0) { nErr++; unaVolta('guasto', 'Foto che non si carica: ' + new URL(u).pathname); } return; }
+      if (e.message && String(e.filename || '').indexOf(location.hostname) > 0) { nErr++; unaVolta('guasto', pulito(e.message, 110) + ' · ' + new URL(e.filename).pathname + ':' + (e.lineno || 0)); }
+    } catch (x) {}
+  }, true);
+  /* velocità vista dalle persone: quando compare la parte principale (l), quanto aspettano dopo un clic (i), quanto la pagina si sposta da sola (c) */
+  var vel = { l: 0, i: 0, c: 0 }, velPagina = percorso(), velFatto = false;
+  try { new PerformanceObserver(function (l) { l.getEntries().forEach(function (x) { vel.l = Math.round(x.startTime); }); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) {}
+  try { new PerformanceObserver(function (l) { l.getEntries().forEach(function (x) { if (!x.hadRecentInput) vel.c += x.value; }); }).observe({ type: 'layout-shift', buffered: true }); } catch (e) {}
+  try { new PerformanceObserver(function (l) { l.getEntries().forEach(function (x) { if (x.interactionId && x.duration > vel.i) vel.i = Math.round(x.duration); }); }).observe({ type: 'event', durationThreshold: 100, buffered: true }); } catch (e) {}
+  var mandaVel = function () { if (velFatto || !vel.l || percorso() !== velPagina || !consenso()) return; velFatto = true; dett('velocita', 'l=' + vel.l + ' i=' + vel.i + ' c=' + Math.round(vel.c * 100)); };
+  /* riquadri per lasciare i dati: visti davvero (almeno un secondo)? */
+  var RIQ = [['.rc-card', 'riquadro "Ti chiamiamo noi"'], ['.rc-bot', 'pulsante "Ti chiamiamo noi"'], ['form.dt-lead,form.fr-req', 'modulo preventivo'], ['.ds-fascia', 'fascia preventivo a metà pagina'], ['.dsnl.show .dsnl-box', 'popup sconto newsletter'], ['.ds-voce', 'domanda "Hai trovato?"']], ioR = null;
+  var osservaRiq = function () {
+    if (!window.IntersectionObserver || !consenso()) return;
+    ioR = ioR || new IntersectionObserver(function (es) { es.forEach(function (x) { var el = x.target; if (x.isIntersecting) el.__pdR = setTimeout(function () { unaVolta('visto', el.__pdNome); }, 1000); else clearTimeout(el.__pdR); }); }, { threshold: 0.5 });
+    RIQ.forEach(function (q) { [].forEach.call(document.querySelectorAll(q[0]), function (el) { if (!el.__pdNome) { el.__pdNome = q[1]; ioR.observe(el); } }); });
+  };
+  setTimeout(osservaRiq, 1500); setInterval(osservaRiq, 10000);
+  /* da quale sezione si lascia il sito */
+  var uscito = false, uscita = function () {
+    if (uscito || !consenso() || ora() - linkInterno < 4000) return; uscito = true;
+    var hs = document.querySelectorAll('main h2, h2'), u = ''; for (var i = 0; i < hs.length; i++) { var b = hs[i].getBoundingClientRect(); if (b.width && b.top < innerHeight * .8 && !hs[i].closest('[aria-label="Cookie"],[role=dialog]')) u = hs[i].textContent; }
+    dett('uscita', pulito(u, 90) || 'inizio pagina');
+  };
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') mandaVel(); });
+  addEventListener('pagehide', function () { mandaVel(); uscita(); });
 
   /* posizione precisa (GPS / Wi-Fi del dispositivo), SOLO se il visitatore clicca
      "Usa la mia posizione" nei moduli con CAP/Città: compila i campi e la registra nelle statistiche. */
@@ -416,10 +487,9 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', programma); else programma();
   try { new MutationObserver(programma).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
 
-  /* ───────── richieste dei moduli: copia nel database (scheda "Richieste" della dashboard) ─────────
-     I moduli del sito (assets/js/contatto.js e fiere-richiesta.js) inviano a FormSubmit con fetch():
-     qui intercettiamo quella chiamata e ne mandiamo una copia alla funzione ds/richiesta.
-     L'email continua ad arrivare come prima; se FormSubmit non risponde la richiesta resta comunque salvata. */
+  /* ───────── richieste dei moduli: copia nel database, solo per Danova Tech e Newstands ─────────
+     Danova Stand e Danova Costruzioni mandano già le richieste direttamente alla funzione ds/richiesta (contatto.js, ds-conversioni.js, ds-richiamo.js).
+     Gli altri due siti passano ancora da FormSubmit con fetch(): intercettiamo quella chiamata e ne salviamo una copia. */
   var URL_RICHIESTA = BASE + '/richiesta';
   var copiaRichiesta = function (d) {
     try {
@@ -437,7 +507,7 @@
     } catch (e) {}
   };
   var origFetch = window.fetch;
-  if (origFetch) {
+  if (origFetch && SITO !== 'stand' && SITO !== 'costruzioni') {
     window.fetch = function (u, o) {
       try {
         var url = String(u && u.url ? u.url : u);
@@ -446,9 +516,6 @@
       return origFetch.apply(this, arguments);
     };
   }
-
-  /* ───────── più richieste: popup −3% newsletter, fascia preventivo, fumetto WhatsApp (ds-conversioni.js) ───────── */
-  if (SITO) try { var cv = document.createElement('script'); cv.src = '/assets/js/ds-conversioni.js?v=3'; cv.defer = true; (document.head || document.documentElement).appendChild(cv); } catch (e) {}
 
   /* ───────── banner cookie (statistiche dettagliate) ─────────
      Senza consenso restano solo i conteggi anonimi. La scelta vale 6 mesi. */
@@ -459,34 +526,41 @@
     return null;
   };
   var CK = {
-    it: ['Per migliorare il sito e risponderti meglio registriamo in forma anonima le pagine visitate. Se accetti, registriamo anche come navighi (clic, sezioni lette, moduli iniziati: mai quello che scrivi). Il sito funziona in ogni caso.', 'Accetta', 'Rifiuta', 'Cookie policy', '/cookie-policy/'],
+    it: ['Per migliorare il sito e risponderti meglio registriamo in forma anonima le pagine visitate. Se accetti, registriamo anche come navighi (clic, sezioni lette, moduli iniziati, difficoltà: mai quello che scrivi). Il sito funziona in ogni caso.', 'Accetta', 'Rifiuta', 'Cookie policy', '/cookie-policy/'],
     en: ['To improve the site and help you better we record the pages you visit anonymously. If you accept, we also record how you browse (clicks, sections read, forms started: never what you type). The site works either way.', 'Accept', 'Decline', 'Cookie policy', '/en/cookie-policy/'],
     de: ['Um die Website zu verbessern, erfassen wir die besuchten Seiten anonym. Wenn Sie zustimmen, erfassen wir auch, wie Sie navigieren (Klicks, gelesene Abschnitte, begonnene Formulare: nie, was Sie eingeben). Die Website funktioniert in jedem Fall.', 'Akzeptieren', 'Ablehnen', 'Cookie-Richtlinie', '/de/cookie-richtlinie/'],
     fr: ['Pour améliorer le site, nous enregistrons de façon anonyme les pages consultées. Si vous acceptez, nous enregistrons aussi votre navigation (clics, sections lues, formulaires commencés : jamais ce que vous écrivez). Le site fonctionne dans tous les cas.', 'Accepter', 'Refuser', 'Cookies', '/fr/cookies/'],
+    ro: ['Pentru a îmbunătăți site-ul înregistrăm anonim paginile vizitate. Dacă acceptați, înregistrăm și modul în care navigați (clicuri, secțiuni citite, formulare începute: niciodată ce scrieți). Site-ul funcționează oricum.', 'Accept', 'Refuz', 'Politica cookie', '/ro/politica-cookie/'],
+    sq: ['Për të përmirësuar faqen regjistrojmë në mënyrë anonime faqet e vizituara. Nëse pranoni, regjistrojmë edhe si lundroni (klikime, seksione të lexuara, formularë të nisur: kurrë atë që shkruani). Faqja funksionon gjithsesi.', 'Pranoj', 'Refuzoj', 'Politika e cookie-ve', '/sq/politika-e-cookie-ve/'],
+    hi: ['साइट को बेहतर बनाने के लिए हम देखे गए पेज गुमनाम रूप से दर्ज करते हैं। आप स्वीकार करें तो हम यह भी दर्ज करते हैं कि आप साइट कैसे इस्तेमाल करते हैं (क्लिक, पढ़े गए सेक्शन, शुरू किए गए फ़ॉर्म: आप क्या लिखते हैं, यह कभी नहीं)। साइट हर हाल में काम करती है।', 'स्वीकार करें', 'अस्वीकार करें', 'कुकी नीति', '/hi/cookie-policy/'],
+    nl: ['Om de site te verbeteren registreren we anoniem welke pagina\'s worden bezocht. Als u akkoord gaat, registreren we ook hoe u navigeert (klikken, gelezen secties, begonnen formulieren: nooit wat u typt). De site werkt in beide gevallen.', 'Accepteren', 'Weigeren', 'Cookiebeleid', '/en/cookie-policy/'],
+    pt: ['Para melhorar o site registamos de forma anónima as páginas visitadas. Se aceitar, registamos também como navega (cliques, secções lidas, formulários iniciados: nunca o que escreve). O site funciona em ambos os casos.', 'Aceitar', 'Recusar', 'Cookies', '/en/cookie-policy/'],
     es: ['Para mejorar la web registramos de forma anónima las páginas visitadas. Si aceptas, registramos también cómo navegas (clics, secciones leídas, formularios empezados: nunca lo que escribes). La web funciona igualmente.', 'Aceptar', 'Rechazar', 'Cookies', '/es/cookies/']
   };
   var ck = CK[LG] || CK.en;
-  var box = null;
+  if (SITO === 'stand' && /^(ro|sq|hi)$/.test(LG)) ck[4] = '/en/cookie-policy/';   // queste versioni ci sono solo su Danova Costruzioni
+  var box = null, CB = { costruzioni: ['#b4c9a9', '#10160e', 'rgba(180,201,169,.32)', '#cfe0c6'], tech: ['#1E6BFF', '#fff', 'rgba(77,139,255,.35)', '#a9c7ff'] }[SITO] || ['#FFC93C', '#0b0b0b', 'rgba(255,217,122,.28)', '#ffe49f'];   // colori del sito
   var chiudiBanner = function () { if (box && box.parentNode) box.parentNode.removeChild(box); box = null; };
   var decidi = function (ok) {
     var prima = leggiScelta();
     try { localStorage.setItem(KEY, JSON.stringify({ s: ok ? 'granted' : 'denied', t: Date.now(), v: 1 })); } catch (e) {}
     if (prima !== (ok ? 'granted' : 'denied')) window.dsEvento('consenso', ok ? 'ha accettato le statistiche dettagliate' : 'ha rifiutato le statistiche dettagliate');
     chiudiBanner();
-    if (ok) osservaSezioni();
+    if (ok) { osservaSezioni(); osservaRiq(); }
+    try { window.dispatchEvent(new Event('ds-cookie')); } catch (e) {}
   };
   var apriBanner = function () {
     if (box || !document.body) return;
     box = document.createElement('div');
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite'); box.setAttribute('aria-label', 'Cookie');
     box.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:400px;background:rgba(7,11,20,.97);color:#e9edf7;' +
-      'border:1px solid rgba(255,217,122,.28);border-radius:14px;padding:16px 18px;font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.45)';
+      'border:1px solid ' + CB[2] + ';border-radius:14px;padding:16px 18px;font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.45)';
     if (window.innerWidth < 760) box.style.cssText += ';left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom));max-width:none';   // sopra la barra contatti mobile
-    var bt = 'cursor:pointer;border-radius:999px;padding:9px 18px;font:600 14px Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;';
-    box.innerHTML = '<p style="margin:0 0 12px">' + ck[0] + ' <a href="' + ck[4] + '" style="color:#ffe49f;text-decoration:underline">' + ck[3] + '</a></p>' +
+    var bt = 'cursor:pointer;min-height:44px;border-radius:999px;padding:9px 18px;font:600 14px Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;';
+    box.innerHTML = '<p style="margin:0 0 12px">' + ck[0] + (SITO === 'newstand' ? '' : ' <a href="' + ck[4] + '" style="color:' + CB[3] + ';text-decoration:underline">' + ck[3] + '</a>') + '</p>' +
       '<div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">' +
       '<button type="button" data-c="0" style="' + bt + 'background:transparent;color:#e9edf7;border:1px solid rgba(255,255,255,.3)">' + ck[2] + '</button>' +
-      '<button type="button" data-c="1" style="' + bt + 'background:#FFC93C;color:#0b0b0b;border:1px solid #FFC93C">' + ck[1] + '</button></div>';
+      '<button type="button" data-c="1" style="' + bt + 'background:' + CB[0] + ';color:' + CB[1] + ';border:1px solid ' + CB[0] + '">' + ck[1] + '</button></div>';
     box.addEventListener('click', function (e) { var b = e.target.closest('button[data-c]'); if (b) decidi(b.getAttribute('data-c') === '1'); });
     document.body.appendChild(box);
   };
