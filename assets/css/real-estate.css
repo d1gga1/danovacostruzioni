@@ -1119,3 +1119,11 @@ main p a:not([class]){text-decoration:underline;text-underline-offset:2px;text-d
   .price-table tr:has(.pt-dn) td:last-child{grid-column:1/-1;font-size:13.5px;line-height:1.45}
   .price-table tr:has(.pt-dn) td:last-child::before{display:none}
 }
+
+/* 25/12/2026: foto nuove 4:3, sempre intere (niente ritaglio, niente zoom al passaggio) */
+.re-gal .re-m.r43{aspect-ratio:4/3}
+.re-gal figure:hover .re-m.r43 img{transform:none}
+/* 25/12/2026: logo in basso a destra sulle immagini di prima (le foto nuove ce l'hanno gia' dentro) */
+.re-gal .re-m:not(.r43)::after,.re-gal .re-m.v::after,.re-ba::after,.re-video::after,.pg-card .ph::after{content:"";position:absolute;right:1.8%;bottom:3%;width:clamp(76px,21.4%,150px);aspect-ratio:257/84;background:url(/assets/img/logo-angolo.webp) center/contain no-repeat;z-index:2;pointer-events:none}
+.pg-card .ph{position:relative}
+.re-video figcaption{max-width:calc(100% - 44px - clamp(76px,21.4%,150px))}
