@@ -268,12 +268,16 @@
     return '';
   };
 
+  /* shop e configuratore di Danova Costruzioni (25/12/2026): lì ogni mossa la racconta la pagina, con nome del prodotto, misure e quantità
+     (window.dsDettaglio, vedi segui.js dello shop). Qui dentro niente clic generici: sarebbero doppioni, e i "+" premuti di seguito non sono rabbia */
+  var proprio = function (el) { try { return !!(el && el.closest && el.closest('[data-ds-proprio]')); } catch (e) { return false; } };
+
   /* ogni clic */
   var ultimoClic = '', tClic = 0, nClic = 0;
   document.addEventListener('click', function (e) {
     if (nClic > 400 || !consenso()) return;
     var el = e.target && e.target.closest ? e.target.closest('a[href],button,summary,label,[role=button],[role=tab],[role=link],[role=menuitem],input[type=checkbox],input[type=radio],input[type=submit],input[type=button],img,video,[onclick],[data-p],[data-id]') : null;
-    if (!el || el.closest('[aria-label="Cookie"]')) return;
+    if (!el || el.closest('[aria-label="Cookie"]') || proprio(el)) return;
     if (el.tagName === 'A' && tipoLink(el.getAttribute('href') || '')) return;   // WhatsApp, telefono, email, PDF…: già registrati sopra
     if (el.tagName === 'LABEL') { var ci = el.querySelector('input,select,textarea') || (el.htmlFor && document.getElementById(el.htmlFor)); if (!ci || campoPrivato(ci) || ci.tagName === 'SELECT') return; el = ci; }
     if (campoPrivato(el)) return;
@@ -289,7 +293,7 @@
 
   /* scelte nei configuratori e nei menu (misure, finiture, quantità…): mai i campi di testo */
   document.addEventListener('change', function (e) {
-    var el = e.target; if (!el || !el.tagName || !consenso() || campoPrivato(el)) return;
+    var el = e.target; if (!el || !el.tagName || !consenso() || campoPrivato(el) || proprio(el)) return;
     if (el.closest && el.closest('[aria-label="Cookie"]')) return;
     var nome = etichettaCampo(el), v;
     if (el.tagName === 'SELECT') v = (el.options[el.selectedIndex] || {}).text || el.value;
@@ -316,7 +320,7 @@
   };
   var campoModulo = function (el) {
     if (!el || !/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || /^(hidden|submit|button)$/i.test(el.type || '')) return null;
-    if (eRicerca(el) || /trap|dt-hp/.test(el.className || '') || el.name === 'sito_web' || el.name === '_honey') return null;
+    if (eRicerca(el) || /trap|dt-hp/.test(el.className || '') || el.name === 'sito_web' || el.name === '_honey' || proprio(el)) return null;
     if (el.closest && el.closest('.rc-due,.ds-voce')) return null;   // domande facoltative: non sono moduli da finire
     return el.form || (el.closest && el.closest('form'));
   };
@@ -332,7 +336,7 @@
     if (v && !m.avviato && consenso()) { m.avviato = true; m.segnalato = false; dett('modulo', 'Iniziato: ' + m.nome); }
   }, true);
   window.addEventListener('submit', function (e) {   // su window, prima dei controlli del modulo: così si vedono anche gli invii bloccati
-    var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso() || /rc-due/.test(f.className)) return;
+    var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso() || /rc-due/.test(f.className) || proprio(f)) return;
     if (f.querySelector('input[type=search]') && !f.querySelector('input[type=email],input[type=tel]')) return;
     var m = statoModulo(f), nc = Object.keys(m.campi).length;
     m.inviato = true;
@@ -385,7 +389,7 @@
   document.addEventListener('click', function (e) {
     var el = e.target; if (!el || !el.closest || !consenso() || el.closest('[aria-label="Cookie"]')) return;
     var a = el.closest('a[href]'), t = ora(); if (a) { try { if (new URL(a.href, location.href).hostname.replace(/^www\./, '') === location.hostname.replace(/^www\./, '')) linkInterno = t; } catch (x) {} }
-    if (campoPrivato(el)) return;
+    if (campoPrivato(el) || proprio(el)) return;
     var attivo = el.closest(ATTIVI), nome = pulito(testoDi(attivo || el), 60) || (attivo || el).tagName.toLowerCase();
     colpi = colpi.filter(function (c) { return t - c.t < 1300 && Math.abs(c.x - e.clientX) < 30 && Math.abs(c.y - e.clientY) < 30; }); colpi.push({ t: t, x: e.clientX, y: e.clientY });
     // più e meno, frecce delle foto: lì cliccare più volte è normale
