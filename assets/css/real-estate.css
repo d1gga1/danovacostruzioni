@@ -1127,3 +1127,10 @@ main p a:not([class]){text-decoration:underline;text-underline-offset:2px;text-d
 .re-gal .re-m:not(.r43)::after,.re-gal .re-m.v::after,.re-ba::after,.re-video::after,.pg-card .ph::after{content:"";position:absolute;right:1.8%;bottom:3%;width:clamp(76px,21.4%,150px);aspect-ratio:257/84;background:url(/assets/img/logo-angolo.webp) center/contain no-repeat;z-index:2;pointer-events:none}
 .pg-card .ph{position:relative}
 .re-video figcaption{max-width:calc(100% - 44px - clamp(76px,21.4%,150px))}
+
+/* 28/12/2026: riquadro "In breve" staccato dalla riga verde e meno vuoto tra una sezione e l'altra nelle pagine interne
+   (il Centro dice che si legge il 23% della pagina: accorciarla fa vedere prezzi, foto e modulo a piu' persone). La home non cambia. */
+section.pg-breve>.wrap{padding-left:clamp(16px,2vw,26px)}
+section.pg-breve>.wrap>dl{margin:16px 0}
+.pg-crumbs~section:not(.pg-hero):not(.pg-breve):not(.pg-cta){padding-block:clamp(44px,5.6vw,84px)}
+.pg-crumbs~section .sec-head{margin-bottom:clamp(24px,3.2vw,42px)}

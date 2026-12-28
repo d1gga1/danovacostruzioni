@@ -67,7 +67,7 @@ Prezzi indicativi e non vincolanti, circa il 30% sotto le medie pubblicate per V
 - [Abbattimento barriere architettoniche | Veneto, Friuli e Lombardia](https://danovacostruzioni.it/abbattimento-barriere-architettoniche/): Abbattimento barriere architettoniche in Veneto, Friuli e Lombardia: bagno per disabili e anziani, montascale, ascensori, rampe e porte. Pratiche bonus incluse.
 - [Adeguamento sismico e consolidamento | Veneto, Friuli e Lombardia](https://danovacostruzioni.it/adeguamento-sismico-e-consolidamento/): Adeguamento e miglioramento sismico, consolidamento solai, rinforzi strutturali e vespaio aerato in Veneto, Friuli e Lombardia, con progetto, pratiche e sismabonus.
 - [Arredo hotel e contract su misura in Veneto, Friuli e Lombardia](https://danovacostruzioni.it/arredo-hotel-contract/): Arredo hotel su misura: camere, hall, ristoranti, spa ed esterni progettati, prodotti e montati per hotel, B&B e residence in Veneto, Friuli e Lombardia.
-- [Bonus ristrutturazione 2026 e 2027: 50% e 36%, regole](https://danovacostruzioni.it/bonus-ristrutturazione-2026/): Bonus ristrutturazione 2026: detrazione 50% sull’abitazione principale e 36% sugli altri immobili, tetto 96.000 €, ecobonus e bonus mobili.
+- [Bonus ristrutturazione 2027 e 2026: cosa resta, cosa cambia](https://danovacostruzioni.it/bonus-ristrutturazione-2026/): Per il 2027 restano 50% sulla prima casa e 36% sugli altri immobili, tetto 96.000 €; cambiano ecobonus (tetto unico) e bonus mobili (senza elettrodomestici). Testo approvato dalla Camera il 22/12/2026.
 - [Cabine armadio, pareti attrezzate e boiserie | Veneto, Friuli e Lombardia](https://danovacostruzioni.it/cabine-armadio-pareti-attrezzate-e-boiserie/): Cabine armadio in cartongesso o legno, pareti attrezzate TV, boiserie, armadi a muro, porte filo muro e scorrevoli in Veneto, Friuli e Lombardia. Su misura.
 - [Cambio destinazione d’uso, APE e frazionamento | Veneto](https://danovacostruzioni.it/cambio-destinazione-d-uso-e-ape/): Cambio di destinazione d’uso, frazionamento, APE, diagnosi energetica e agibilità in Veneto, Friuli e Lombardia: pratiche tecniche e lavori con un unico referente.
 - [Cappotto termico esterno e interno in Veneto, Friuli e Lombardia](https://danovacostruzioni.it/cappotto-termico/): Cappotto termico esterno e interno per case e condomini in Veneto, Friuli e Lombardia: progetto, posa certificata, finiture e pratiche per l’ecobonus 2026.
@@ -333,6 +333,13 @@ Pagine dedicate a singole lavorazioni che fanno parte di servizi più ampi: port
 - [Levigatura e lamatura parquet | Veneto, Friuli e Lombardia](https://danovacostruzioni.it/levigatura-parquet/): Levigatura, lamatura e verniciatura del parquet in Veneto, Friuli e Lombardia: graffi, macchie e legno ingrigito, con vernice o olio e sostituzione listoni.
 - [Tinteggiatura facciate e pittura esterna | Veneto, Friuli](https://danovacostruzioni.it/tinteggiatura-facciate/): Tinteggiatura di facciate di case e condomini in Veneto, Friuli e Lombardia: lavaggio, ripristino intonaco, pitture silossaniche o ai silicati, ponteggi.
 - [Linea vita per tetti | Veneto, Friuli e Lombardia](https://danovacostruzioni.it/linea-vita/): Linee vita e ancoraggi anticaduta per tetti di case, condomini e capannoni in Veneto, Friuli e Lombardia: progetto, posa certificata, fascicolo e verifiche.
+
+## Pagine aggiunte il 28/12/2026
+
+- [Bonus sicurezza 2026 e 2027: porte blindate, allarmi, grate](https://danovacostruzioni.it/bonus-sicurezza/): Bonus sicurezza: detrazione del 50% sulla prima casa e del 36% sugli altri immobili per porte blindate, allarmi, telecamere e grate. Cosa cambia nel 2027.
+- [Pavimento SPC: prezzi, pro e contro, posa | Veneto e Friuli](https://danovacostruzioni.it/pavimento-spc/): Pavimento SPC effetto legno o pietra, impermeabile e a incastro: pro e contro, prezzi, posa sopra le piastrelle e riscaldamento a pavimento.
+- [Idraulico vicino a me: Oderzo, Treviso e Pordenone | Danova](https://danovacostruzioni.it/idraulico-vicino-a-me/): Cercate un idraulico vicino? Siamo a Mansuè, tra Oderzo, Motta di Livenza, Pordenone e Treviso. Telefono e WhatsApp 24 ore su 24, costo detto prima.
+- [Cassa Edile Vicenza: contatti, orari, DURC e congruità](https://danovacostruzioni.it/guide/cassa-edile-vicenza/): Cassa Edile di Vicenza: indirizzo, telefono e orari ufficiali, a cosa serve e cosa controlla chi ristruttura casa, dal DURC alla congruità da 70.000 €.
 
 ## Tetti e coperture per città
 
